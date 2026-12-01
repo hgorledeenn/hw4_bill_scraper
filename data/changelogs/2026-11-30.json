@@ -1,0 +1,6008 @@
+{
+  "date": "2026-11-30",
+  "additions": [
+    {
+      "bill_id": "S5015",
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/S5015",
+      "action": null
+    },
+    {
+      "bill_id": "S5016",
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/S5016",
+      "action": null
+    },
+    {
+      "bill_id": "S5017",
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/S5017",
+      "action": null
+    },
+    {
+      "bill_id": "S5018",
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/S5018",
+      "action": null
+    },
+    {
+      "bill_id": "S5019",
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/S5019",
+      "action": null
+    },
+    {
+      "bill_id": "S5020",
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/S5020",
+      "action": null
+    },
+    {
+      "bill_id": "S5021",
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/S5021",
+      "action": null
+    },
+    {
+      "bill_id": "S5022",
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/S5022",
+      "action": null
+    },
+    {
+      "bill_id": "S5023",
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/S5023",
+      "action": null
+    },
+    {
+      "bill_id": "S5024",
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/S5024",
+      "action": null
+    },
+    {
+      "bill_id": "S5025",
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/S5025",
+      "action": null
+    },
+    {
+      "bill_id": "S5026",
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/S5026",
+      "action": null
+    },
+    {
+      "bill_id": "S5027",
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/S5027",
+      "action": null
+    },
+    {
+      "bill_id": "S5028",
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/S5028",
+      "action": null
+    },
+    {
+      "bill_id": "S5029",
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/S5029",
+      "action": null
+    },
+    {
+      "bill_id": "S5030",
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/S5030",
+      "action": null
+    },
+    {
+      "bill_id": "S5031",
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/S5031",
+      "action": null
+    },
+    {
+      "bill_id": "S5032",
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/S5032",
+      "action": null
+    },
+    {
+      "bill_id": "S5033",
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/S5033",
+      "action": null
+    },
+    {
+      "bill_id": "S5034",
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/S5034",
+      "action": null
+    },
+    {
+      "bill_id": "S5035",
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/S5035",
+      "action": null
+    },
+    {
+      "bill_id": "S5036",
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/S5036",
+      "action": null
+    },
+    {
+      "bill_id": "S5037",
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/S5037",
+      "action": null
+    },
+    {
+      "bill_id": "S5038",
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/S5038",
+      "action": null
+    },
+    {
+      "bill_id": "S5039",
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/S5039",
+      "action": null
+    },
+    {
+      "bill_id": "S5040",
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/S5040",
+      "action": "Introduced in the Senate, Referred to Senate Environment and Energy Committee"
+    },
+    {
+      "bill_id": "S5043",
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/S5043",
+      "action": null
+    },
+    {
+      "bill_id": "S5044",
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/S5044",
+      "action": null
+    }
+  ],
+  "deletions": [],
+  "modifications": [
+    {
+      "bill_id": "S154",
+      "changes": {
+        "content_hash": {
+          "from": "d458410d34ea50385e49af5f4b6a18da",
+          "to": "e5d54919678962d3d4d6a7d5796267ca"
+        },
+        "committee": {
+          "from": "Community and Urban Affairs",
+          "to": "2nd Reading in the Senate"
+        },
+        "current_status": {
+          "from": "SCU",
+          "to": "2RS"
+        },
+        "history": {
+          "from": [
+            {
+              "ActionDate": "1/13/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Community and Urban Affairs Committee"
+            }
+          ],
+          "to": [
+            {
+              "ActionDate": "1/13/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Community and Urban Affairs Committee"
+            },
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Reported from Senate Committee, 2nd Reading"
+            }
+          ]
+        },
+        "last_action": {
+          "from": "Introduced in the Senate, Referred to Senate Community and Urban Affairs Committee",
+          "to": "Reported from Senate Committee, 2nd Reading"
+        },
+        "last_action_date": {
+          "from": "1/13/2026",
+          "to": "11/30/2026"
+        },
+        "committee_votes": {
+          "from": [],
+          "to": [
+            {
+              "House": "SCU",
+              "Agenda_Date": "11/30/2026",
+              "Action": "r/favorably",
+              "Votes_Yes": 5,
+              "Votes_No": 0,
+              "Not_Voting": 0,
+              "Abstains": 0,
+              "Vote_Type": "Roll Call",
+              "Agenda_Date_for_Votes": "2026-11-30T10:00:00.000Z",
+              "Agenda_Type": "M",
+              "Agenda_Sequence": 0
+            }
+          ]
+        },
+        "committee_roll_calls": {
+          "from": [],
+          "to": [
+            {
+              "FullName": "Singleton, Troy",
+              "Vote": "Yes",
+              "Position": "(C)",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SCU",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Stack, Brian P.",
+              "Vote": "Yes",
+              "Position": "(V)",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SCU",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Amato, Carmen F.",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SCU",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Schepisi, Holly T.",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SCU",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Wimberly, Benjie E.",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SCU",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bill_id": "S159",
+      "changes": {
+        "content_hash": {
+          "from": "ac227f136358238627d07354283e209e",
+          "to": "71d31082da71f8d8ba2c153fdb4c73ad"
+        },
+        "committee": {
+          "from": "Transportation",
+          "to": "Budget and Appropriations"
+        },
+        "current_status": {
+          "from": "STR",
+          "to": "SBA"
+        },
+        "history": {
+          "from": [
+            {
+              "ActionDate": "1/13/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Transportation Committee"
+            }
+          ],
+          "to": [
+            {
+              "ActionDate": "1/13/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Transportation Committee"
+            },
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Reported from Senate Committee, 2nd Reading"
+            },
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Referred to Senate Budget and Appropriations Committee"
+            }
+          ]
+        },
+        "last_action": {
+          "from": "Introduced in the Senate, Referred to Senate Transportation Committee",
+          "to": "Referred to Senate Budget and Appropriations Committee"
+        },
+        "last_action_date": {
+          "from": "1/13/2026",
+          "to": "11/30/2026"
+        },
+        "cosponsors": {
+          "from": [],
+          "to": [
+            {
+              "Full_Name": "Amato, Carmen F., Jr.",
+              "SponsorDescription": " as Co-Sponsor",
+              "BioLink": "/legislative-roster/465/senator-amato"
+            }
+          ]
+        },
+        "committee_votes": {
+          "from": [],
+          "to": [
+            {
+              "House": "STR",
+              "Agenda_Date": "11/30/2026",
+              "Action": "r/favorably",
+              "Votes_Yes": 6,
+              "Votes_No": 0,
+              "Not_Voting": 0,
+              "Abstains": 0,
+              "Vote_Type": "Roll Call",
+              "Agenda_Date_for_Votes": "2026-11-30T11:00:00.000Z",
+              "Agenda_Type": "M",
+              "Agenda_Sequence": 0
+            }
+          ]
+        },
+        "committee_roll_calls": {
+          "from": [],
+          "to": [
+            {
+              "FullName": "Diegnan, Patrick J.",
+              "Vote": "Yes",
+              "Position": "(C)",
+              "AgendaDate": "2026-11-30T11:00:00.000Z",
+              "CommitteeHouse": "STR",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Mukherji, Raj",
+              "Vote": "Yes",
+              "Position": "(V)",
+              "AgendaDate": "2026-11-30T11:00:00.000Z",
+              "CommitteeHouse": "STR",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Burzichelli, John J.",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T11:00:00.000Z",
+              "CommitteeHouse": "STR",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Holzapfel, James W.",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T11:00:00.000Z",
+              "CommitteeHouse": "STR",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Timberlake, Britnee N.",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T11:00:00.000Z",
+              "CommitteeHouse": "STR",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Tiver, Latham",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T11:00:00.000Z",
+              "CommitteeHouse": "STR",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bill_id": "S308",
+      "changes": {
+        "content_hash": {
+          "from": "ac227f136358238627d07354283e209e",
+          "to": "70ae66787298d6d0b596ae6966437fc7"
+        },
+        "committee": {
+          "from": "Transportation",
+          "to": "Military and Veterans' Affairs"
+        },
+        "current_status": {
+          "from": "STR",
+          "to": "SMV"
+        },
+        "history": {
+          "from": [
+            {
+              "ActionDate": "1/13/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Transportation Committee"
+            }
+          ],
+          "to": [
+            {
+              "ActionDate": "1/13/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Transportation Committee"
+            },
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Reported from Senate Committee with Amendments, 2nd Reading"
+            },
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Referred to Senate Military and Veterans' Affairs Committee"
+            }
+          ]
+        },
+        "last_action": {
+          "from": "Introduced in the Senate, Referred to Senate Transportation Committee",
+          "to": "Referred to Senate Military and Veterans' Affairs Committee"
+        },
+        "last_action_date": {
+          "from": "1/13/2026",
+          "to": "11/30/2026"
+        },
+        "committee_votes": {
+          "from": [],
+          "to": [
+            {
+              "House": "STR",
+              "Agenda_Date": "11/30/2026",
+              "Action": "r/Sca",
+              "Votes_Yes": 6,
+              "Votes_No": 0,
+              "Not_Voting": 0,
+              "Abstains": 0,
+              "Vote_Type": "Roll Call",
+              "Agenda_Date_for_Votes": "2026-11-30T11:00:00.000Z",
+              "Agenda_Type": "M",
+              "Agenda_Sequence": 0
+            }
+          ]
+        },
+        "committee_roll_calls": {
+          "from": [],
+          "to": [
+            {
+              "FullName": "Diegnan, Patrick J.",
+              "Vote": "Yes",
+              "Position": "(C)",
+              "AgendaDate": "2026-11-30T11:00:00.000Z",
+              "CommitteeHouse": "STR",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Mukherji, Raj",
+              "Vote": "Yes",
+              "Position": "(V)",
+              "AgendaDate": "2026-11-30T11:00:00.000Z",
+              "CommitteeHouse": "STR",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Burzichelli, John J.",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T11:00:00.000Z",
+              "CommitteeHouse": "STR",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Holzapfel, James W.",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T11:00:00.000Z",
+              "CommitteeHouse": "STR",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Timberlake, Britnee N.",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T11:00:00.000Z",
+              "CommitteeHouse": "STR",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Tiver, Latham",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T11:00:00.000Z",
+              "CommitteeHouse": "STR",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bill_id": "S391",
+      "changes": {
+        "content_hash": {
+          "from": "d458410d34ea50385e49af5f4b6a18da",
+          "to": "f521634b697c8c2802abae34abf3b450"
+        },
+        "committee": {
+          "from": "Community and Urban Affairs",
+          "to": "Budget and Appropriations"
+        },
+        "current_status": {
+          "from": "SCU",
+          "to": "SBA"
+        },
+        "history": {
+          "from": [
+            {
+              "ActionDate": "1/13/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Community and Urban Affairs Committee"
+            }
+          ],
+          "to": [
+            {
+              "ActionDate": "1/13/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Community and Urban Affairs Committee"
+            },
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Reported from Senate Committee with Amendments, 2nd Reading"
+            },
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Referred to Senate Budget and Appropriations Committee"
+            }
+          ]
+        },
+        "last_action": {
+          "from": "Introduced in the Senate, Referred to Senate Community and Urban Affairs Committee",
+          "to": "Referred to Senate Budget and Appropriations Committee"
+        },
+        "last_action_date": {
+          "from": "1/13/2026",
+          "to": "11/30/2026"
+        },
+        "prime_sponsors": {
+          "from": [
+            {
+              "Full_Name": "Stack, Brian P.",
+              "SponsorDescription": " as Primary Sponsor",
+              "BioLink": "/legislative-roster/306/senator-stack"
+            }
+          ],
+          "to": [
+            {
+              "Full_Name": "Stack, Brian P.",
+              "SponsorDescription": " as Primary Sponsor",
+              "BioLink": "/legislative-roster/306/senator-stack"
+            },
+            {
+              "Full_Name": "McKnight, Angela V.",
+              "SponsorDescription": " as Primary Sponsor",
+              "BioLink": "/legislative-roster/483/senator-mcknight"
+            }
+          ]
+        },
+        "cosponsors": {
+          "from": [
+            {
+              "Full_Name": "Cryan, Joseph P.",
+              "SponsorDescription": " as Co-Sponsor",
+              "BioLink": "/legislative-roster/406/senator-cryan"
+            },
+            {
+              "Full_Name": "McKnight, Angela V.",
+              "SponsorDescription": " as Co-Sponsor",
+              "BioLink": "/legislative-roster/483/senator-mcknight"
+            },
+            {
+              "Full_Name": "Wimberly, Benjie E.",
+              "SponsorDescription": " as Co-Sponsor",
+              "BioLink": "/legislative-roster/499/senator-wimberly"
+            }
+          ],
+          "to": [
+            {
+              "Full_Name": "Cryan, Joseph P.",
+              "SponsorDescription": " as Co-Sponsor",
+              "BioLink": "/legislative-roster/406/senator-cryan"
+            },
+            {
+              "Full_Name": "Wimberly, Benjie E.",
+              "SponsorDescription": " as Co-Sponsor",
+              "BioLink": "/legislative-roster/499/senator-wimberly"
+            },
+            {
+              "Full_Name": "Timberlake, Britnee N.",
+              "SponsorDescription": " as Co-Sponsor",
+              "BioLink": "/legislative-roster/490/senator-timberlake"
+            },
+            {
+              "Full_Name": "Singleton, Troy",
+              "SponsorDescription": " as Co-Sponsor",
+              "BioLink": "/legislative-roster/395/senator-singleton"
+            }
+          ]
+        },
+        "committee_votes": {
+          "from": [],
+          "to": [
+            {
+              "House": "SCU",
+              "Agenda_Date": "11/30/2026",
+              "Action": "r/Sca",
+              "Votes_Yes": 3,
+              "Votes_No": 2,
+              "Not_Voting": 0,
+              "Abstains": 0,
+              "Vote_Type": "Roll Call",
+              "Agenda_Date_for_Votes": "2026-11-30T10:00:00.000Z",
+              "Agenda_Type": "M",
+              "Agenda_Sequence": 0
+            }
+          ]
+        },
+        "committee_roll_calls": {
+          "from": [],
+          "to": [
+            {
+              "FullName": "Singleton, Troy",
+              "Vote": "Yes",
+              "Position": "(C)",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SCU",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Stack, Brian P.",
+              "Vote": "Yes",
+              "Position": "(V)",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SCU",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Amato, Carmen F.",
+              "Vote": "No",
+              "Position": "",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SCU",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Schepisi, Holly T.",
+              "Vote": "No",
+              "Position": "",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SCU",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Wimberly, Benjie E.",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SCU",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            }
+          ]
+        },
+        "num_prime_sponsors": {
+          "from": 1,
+          "to": 2
+        }
+      }
+    },
+    {
+      "bill_id": "S486",
+      "changes": {
+        "content_hash": {
+          "from": "dfdd118182769fc6ab1830a6969ffbf4",
+          "to": "d4e654683fa39b21e0ef0cad8a255a95"
+        },
+        "committee": {
+          "from": "Education",
+          "to": "2nd Reading in the Senate"
+        },
+        "current_status": {
+          "from": "SED",
+          "to": "2RS"
+        },
+        "history": {
+          "from": [
+            {
+              "ActionDate": "1/13/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Education Committee"
+            }
+          ],
+          "to": [
+            {
+              "ActionDate": "1/13/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Education Committee"
+            },
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Reported from Senate Committee, 2nd Reading"
+            }
+          ]
+        },
+        "last_action": {
+          "from": "Introduced in the Senate, Referred to Senate Education Committee",
+          "to": "Reported from Senate Committee, 2nd Reading"
+        },
+        "last_action_date": {
+          "from": "1/13/2026",
+          "to": "11/30/2026"
+        },
+        "prime_sponsors": {
+          "from": [
+            {
+              "Full_Name": "Henry, Owen",
+              "SponsorDescription": " as Primary Sponsor",
+              "BioLink": "/legislative-roster/470/senator-henry"
+            }
+          ],
+          "to": [
+            {
+              "Full_Name": "Henry, Owen",
+              "SponsorDescription": " as Primary Sponsor",
+              "BioLink": "/legislative-roster/470/senator-henry"
+            },
+            {
+              "Full_Name": "Turner, Shirley K.",
+              "SponsorDescription": " as Primary Sponsor",
+              "BioLink": "/legislative-roster/47/senator-turner"
+            }
+          ]
+        },
+        "committee_votes": {
+          "from": [],
+          "to": [
+            {
+              "House": "SED",
+              "Agenda_Date": "11/30/2026",
+              "Action": "r/favorably",
+              "Votes_Yes": 5,
+              "Votes_No": 0,
+              "Not_Voting": 0,
+              "Abstains": 0,
+              "Vote_Type": "Roll Call",
+              "Agenda_Date_for_Votes": "2026-11-30T10:00:00.000Z",
+              "Agenda_Type": "M",
+              "Agenda_Sequence": 0
+            }
+          ]
+        },
+        "committee_roll_calls": {
+          "from": [],
+          "to": [
+            {
+              "FullName": "Gopal, Vin",
+              "Vote": "Yes",
+              "Position": "(C)",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SED",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Turner, Shirley K.",
+              "Vote": "Yes",
+              "Position": "(V)",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SED",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Corrado, Kristin M.",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SED",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Henry, Owen",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SED",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "McKnight, Angela V.",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SED",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            }
+          ]
+        },
+        "num_prime_sponsors": {
+          "from": 1,
+          "to": 2
+        }
+      }
+    },
+    {
+      "bill_id": "S496",
+      "changes": {
+        "content_hash": {
+          "from": "ac227f136358238627d07354283e209e",
+          "to": "153e5620839136141b9709f280c6d007"
+        },
+        "committee": {
+          "from": "Transportation",
+          "to": "2nd Reading in the Senate"
+        },
+        "current_status": {
+          "from": "STR",
+          "to": "2RS"
+        },
+        "history": {
+          "from": [
+            {
+              "ActionDate": "1/13/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Transportation Committee"
+            }
+          ],
+          "to": [
+            {
+              "ActionDate": "1/13/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Transportation Committee"
+            },
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Reported from Senate Committee with Amendments, 2nd Reading"
+            }
+          ]
+        },
+        "last_action": {
+          "from": "Introduced in the Senate, Referred to Senate Transportation Committee",
+          "to": "Reported from Senate Committee with Amendments, 2nd Reading"
+        },
+        "last_action_date": {
+          "from": "1/13/2026",
+          "to": "11/30/2026"
+        },
+        "committee_votes": {
+          "from": [],
+          "to": [
+            {
+              "House": "STR",
+              "Agenda_Date": "11/30/2026",
+              "Action": "r/Sca",
+              "Votes_Yes": 6,
+              "Votes_No": 0,
+              "Not_Voting": 0,
+              "Abstains": 0,
+              "Vote_Type": "Roll Call",
+              "Agenda_Date_for_Votes": "2026-11-30T11:00:00.000Z",
+              "Agenda_Type": "M",
+              "Agenda_Sequence": 0
+            }
+          ]
+        },
+        "committee_roll_calls": {
+          "from": [],
+          "to": [
+            {
+              "FullName": "Diegnan, Patrick J.",
+              "Vote": "Yes",
+              "Position": "(C)",
+              "AgendaDate": "2026-11-30T11:00:00.000Z",
+              "CommitteeHouse": "STR",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Mukherji, Raj",
+              "Vote": "Yes",
+              "Position": "(V)",
+              "AgendaDate": "2026-11-30T11:00:00.000Z",
+              "CommitteeHouse": "STR",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Burzichelli, John J.",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T11:00:00.000Z",
+              "CommitteeHouse": "STR",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Holzapfel, James W.",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T11:00:00.000Z",
+              "CommitteeHouse": "STR",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Timberlake, Britnee N.",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T11:00:00.000Z",
+              "CommitteeHouse": "STR",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Tiver, Latham",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T11:00:00.000Z",
+              "CommitteeHouse": "STR",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bill_id": "S1674",
+      "changes": {
+        "content_hash": {
+          "from": "dfdd118182769fc6ab1830a6969ffbf4",
+          "to": "bb4544e7b689cec43a3b3364246bc2c3"
+        },
+        "committee": {
+          "from": "Education",
+          "to": "Budget and Appropriations"
+        },
+        "current_status": {
+          "from": "SED",
+          "to": "SBA"
+        },
+        "history": {
+          "from": [
+            {
+              "ActionDate": "1/13/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Education Committee"
+            }
+          ],
+          "to": [
+            {
+              "ActionDate": "1/13/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Education Committee"
+            },
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Reported from Senate Committee with Amendments, 2nd Reading"
+            },
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Referred to Senate Budget and Appropriations Committee"
+            }
+          ]
+        },
+        "last_action": {
+          "from": "Introduced in the Senate, Referred to Senate Education Committee",
+          "to": "Referred to Senate Budget and Appropriations Committee"
+        },
+        "last_action_date": {
+          "from": "1/13/2026",
+          "to": "11/30/2026"
+        },
+        "cosponsors": {
+          "from": [
+            {
+              "Full_Name": "Diegnan, Patrick J., Jr.",
+              "SponsorDescription": " as Co-Sponsor",
+              "BioLink": "/legislative-roster/387/senator-diegnan"
+            },
+            {
+              "Full_Name": "Greenstein, Linda R.",
+              "SponsorDescription": " as Co-Sponsor",
+              "BioLink": "/legislative-roster/329/senator-greenstein"
+            }
+          ],
+          "to": [
+            {
+              "Full_Name": "Diegnan, Patrick J., Jr.",
+              "SponsorDescription": " as Co-Sponsor",
+              "BioLink": "/legislative-roster/387/senator-diegnan"
+            },
+            {
+              "Full_Name": "Greenstein, Linda R.",
+              "SponsorDescription": " as Co-Sponsor",
+              "BioLink": "/legislative-roster/329/senator-greenstein"
+            },
+            {
+              "Full_Name": "Singleton, Troy",
+              "SponsorDescription": " as Co-Sponsor",
+              "BioLink": "/legislative-roster/395/senator-singleton"
+            },
+            {
+              "Full_Name": "Cryan, Joseph P.",
+              "SponsorDescription": " as Co-Sponsor",
+              "BioLink": "/legislative-roster/406/senator-cryan"
+            }
+          ]
+        },
+        "committee_votes": {
+          "from": [],
+          "to": [
+            {
+              "House": "SED",
+              "Agenda_Date": "11/30/2026",
+              "Action": "r/Sca",
+              "Votes_Yes": 3,
+              "Votes_No": 2,
+              "Not_Voting": 0,
+              "Abstains": 0,
+              "Vote_Type": "Roll Call",
+              "Agenda_Date_for_Votes": "2026-11-30T10:00:00.000Z",
+              "Agenda_Type": "M",
+              "Agenda_Sequence": 0
+            }
+          ]
+        },
+        "committee_roll_calls": {
+          "from": [],
+          "to": [
+            {
+              "FullName": "Gopal, Vin",
+              "Vote": "Yes",
+              "Position": "(C)",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SED",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Turner, Shirley K.",
+              "Vote": "Yes",
+              "Position": "(V)",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SED",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Corrado, Kristin M.",
+              "Vote": "No",
+              "Position": "",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SED",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Henry, Owen",
+              "Vote": "No",
+              "Position": "",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SED",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "McKnight, Angela V.",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SED",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bill_id": "S1785",
+      "changes": {
+        "content_hash": {
+          "from": "d458410d34ea50385e49af5f4b6a18da",
+          "to": "e5d54919678962d3d4d6a7d5796267ca"
+        },
+        "committee": {
+          "from": "Community and Urban Affairs",
+          "to": "2nd Reading in the Senate"
+        },
+        "current_status": {
+          "from": "SCU",
+          "to": "2RS"
+        },
+        "history": {
+          "from": [
+            {
+              "ActionDate": "1/13/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Community and Urban Affairs Committee"
+            }
+          ],
+          "to": [
+            {
+              "ActionDate": "1/13/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Community and Urban Affairs Committee"
+            },
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Reported from Senate Committee, 2nd Reading"
+            }
+          ]
+        },
+        "last_action": {
+          "from": "Introduced in the Senate, Referred to Senate Community and Urban Affairs Committee",
+          "to": "Reported from Senate Committee, 2nd Reading"
+        },
+        "last_action_date": {
+          "from": "1/13/2026",
+          "to": "11/30/2026"
+        },
+        "committee_votes": {
+          "from": [],
+          "to": [
+            {
+              "House": "SCU",
+              "Agenda_Date": "11/30/2026",
+              "Action": "r/favorably",
+              "Votes_Yes": 5,
+              "Votes_No": 0,
+              "Not_Voting": 0,
+              "Abstains": 0,
+              "Vote_Type": "Roll Call",
+              "Agenda_Date_for_Votes": "2026-11-30T10:00:00.000Z",
+              "Agenda_Type": "M",
+              "Agenda_Sequence": 0
+            }
+          ]
+        },
+        "committee_roll_calls": {
+          "from": [],
+          "to": [
+            {
+              "FullName": "Singleton, Troy",
+              "Vote": "Yes",
+              "Position": "(C)",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SCU",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Stack, Brian P.",
+              "Vote": "Yes",
+              "Position": "(V)",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SCU",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Amato, Carmen F.",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SCU",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Schepisi, Holly T.",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SCU",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Wimberly, Benjie E.",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SCU",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bill_id": "S1793",
+      "changes": {
+        "content_hash": {
+          "from": "dfdd118182769fc6ab1830a6969ffbf4",
+          "to": "bb4544e7b689cec43a3b3364246bc2c3"
+        },
+        "committee": {
+          "from": "Education",
+          "to": "Budget and Appropriations"
+        },
+        "current_status": {
+          "from": "SED",
+          "to": "SBA"
+        },
+        "history": {
+          "from": [
+            {
+              "ActionDate": "1/13/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Education Committee"
+            }
+          ],
+          "to": [
+            {
+              "ActionDate": "1/13/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Education Committee"
+            },
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Reported from Senate Committee with Amendments, 2nd Reading"
+            },
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Referred to Senate Budget and Appropriations Committee"
+            }
+          ]
+        },
+        "last_action": {
+          "from": "Introduced in the Senate, Referred to Senate Education Committee",
+          "to": "Referred to Senate Budget and Appropriations Committee"
+        },
+        "last_action_date": {
+          "from": "1/13/2026",
+          "to": "11/30/2026"
+        },
+        "committee_votes": {
+          "from": [],
+          "to": [
+            {
+              "House": "SED",
+              "Agenda_Date": "11/30/2026",
+              "Action": "r/Sca",
+              "Votes_Yes": 3,
+              "Votes_No": 2,
+              "Not_Voting": 0,
+              "Abstains": 0,
+              "Vote_Type": "Roll Call",
+              "Agenda_Date_for_Votes": "2026-11-30T10:00:00.000Z",
+              "Agenda_Type": "M",
+              "Agenda_Sequence": 0
+            }
+          ]
+        },
+        "committee_roll_calls": {
+          "from": [],
+          "to": [
+            {
+              "FullName": "Gopal, Vin",
+              "Vote": "Yes",
+              "Position": "(C)",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SED",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Turner, Shirley K.",
+              "Vote": "Yes",
+              "Position": "(V)",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SED",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Corrado, Kristin M.",
+              "Vote": "No",
+              "Position": "",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SED",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Henry, Owen",
+              "Vote": "No",
+              "Position": "",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SED",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "McKnight, Angela V.",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SED",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bill_id": "S2320",
+      "changes": {
+        "content_hash": {
+          "from": "dfdd118182769fc6ab1830a6969ffbf4",
+          "to": "2489e87dc96cec3353ee3f7203d5ebee"
+        },
+        "committee": {
+          "from": "Education",
+          "to": "Budget and Appropriations"
+        },
+        "current_status": {
+          "from": "SED",
+          "to": "SBA"
+        },
+        "history": {
+          "from": [
+            {
+              "ActionDate": "1/13/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Education Committee"
+            }
+          ],
+          "to": [
+            {
+              "ActionDate": "1/13/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Education Committee"
+            },
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Reported from Senate Committee, 2nd Reading"
+            },
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Referred to Senate Budget and Appropriations Committee"
+            }
+          ]
+        },
+        "last_action": {
+          "from": "Introduced in the Senate, Referred to Senate Education Committee",
+          "to": "Referred to Senate Budget and Appropriations Committee"
+        },
+        "last_action_date": {
+          "from": "1/13/2026",
+          "to": "11/30/2026"
+        },
+        "committee_votes": {
+          "from": [],
+          "to": [
+            {
+              "House": "SED",
+              "Agenda_Date": "11/30/2026",
+              "Action": "r/favorably",
+              "Votes_Yes": 5,
+              "Votes_No": 0,
+              "Not_Voting": 0,
+              "Abstains": 0,
+              "Vote_Type": "Roll Call",
+              "Agenda_Date_for_Votes": "2026-11-30T10:00:00.000Z",
+              "Agenda_Type": "M",
+              "Agenda_Sequence": 0
+            }
+          ]
+        },
+        "committee_roll_calls": {
+          "from": [],
+          "to": [
+            {
+              "FullName": "Gopal, Vin",
+              "Vote": "Yes",
+              "Position": "(C)",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SED",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Turner, Shirley K.",
+              "Vote": "Yes",
+              "Position": "(V)",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SED",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Corrado, Kristin M.",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SED",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Henry, Owen",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SED",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "McKnight, Angela V.",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SED",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bill_id": "S2631",
+      "changes": {
+        "content_hash": {
+          "from": "d458410d34ea50385e49af5f4b6a18da",
+          "to": "3ea35f95e1a6a43c3b968e14af714833"
+        },
+        "committee": {
+          "from": "Community and Urban Affairs",
+          "to": "Budget and Appropriations"
+        },
+        "current_status": {
+          "from": "SCU",
+          "to": "SBA"
+        },
+        "history": {
+          "from": [
+            {
+              "ActionDate": "1/13/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Community and Urban Affairs Committee"
+            }
+          ],
+          "to": [
+            {
+              "ActionDate": "1/13/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Community and Urban Affairs Committee"
+            },
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Reported from Senate Committee, 2nd Reading"
+            },
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Referred to Senate Budget and Appropriations Committee"
+            }
+          ]
+        },
+        "last_action": {
+          "from": "Introduced in the Senate, Referred to Senate Community and Urban Affairs Committee",
+          "to": "Referred to Senate Budget and Appropriations Committee"
+        },
+        "last_action_date": {
+          "from": "1/13/2026",
+          "to": "11/30/2026"
+        },
+        "committee_votes": {
+          "from": [],
+          "to": [
+            {
+              "House": "SCU",
+              "Agenda_Date": "11/30/2026",
+              "Action": "r/favorably",
+              "Votes_Yes": 5,
+              "Votes_No": 0,
+              "Not_Voting": 0,
+              "Abstains": 0,
+              "Vote_Type": "Roll Call",
+              "Agenda_Date_for_Votes": "2026-11-30T10:00:00.000Z",
+              "Agenda_Type": "M",
+              "Agenda_Sequence": 0
+            }
+          ]
+        },
+        "committee_roll_calls": {
+          "from": [],
+          "to": [
+            {
+              "FullName": "Singleton, Troy",
+              "Vote": "Yes",
+              "Position": "(C)",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SCU",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Stack, Brian P.",
+              "Vote": "Yes",
+              "Position": "(V)",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SCU",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Amato, Carmen F.",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SCU",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Schepisi, Holly T.",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SCU",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Wimberly, Benjie E.",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SCU",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bill_id": "S2931",
+      "changes": {
+        "content_hash": {
+          "from": "ac227f136358238627d07354283e209e",
+          "to": "a778f13eb0575ecfcc6b96bb5e342df9"
+        },
+        "committee": {
+          "from": "Transportation",
+          "to": "Labor"
+        },
+        "current_status": {
+          "from": "STR",
+          "to": "SLA"
+        },
+        "history": {
+          "from": [
+            {
+              "ActionDate": "1/13/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Transportation Committee"
+            }
+          ],
+          "to": [
+            {
+              "ActionDate": "1/13/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Transportation Committee"
+            },
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Reported from Senate Committee with Amendments, 2nd Reading"
+            },
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Referred to Senate Labor Committee"
+            }
+          ]
+        },
+        "last_action": {
+          "from": "Introduced in the Senate, Referred to Senate Transportation Committee",
+          "to": "Referred to Senate Labor Committee"
+        },
+        "last_action_date": {
+          "from": "1/13/2026",
+          "to": "11/30/2026"
+        },
+        "committee_votes": {
+          "from": [],
+          "to": [
+            {
+              "House": "STR",
+              "Agenda_Date": "11/30/2026",
+              "Action": "r/Sca",
+              "Votes_Yes": 6,
+              "Votes_No": 0,
+              "Not_Voting": 0,
+              "Abstains": 0,
+              "Vote_Type": "Roll Call",
+              "Agenda_Date_for_Votes": "2026-11-30T11:00:00.000Z",
+              "Agenda_Type": "M",
+              "Agenda_Sequence": 0
+            }
+          ]
+        },
+        "committee_roll_calls": {
+          "from": [],
+          "to": [
+            {
+              "FullName": "Diegnan, Patrick J.",
+              "Vote": "Yes",
+              "Position": "(C)",
+              "AgendaDate": "2026-11-30T11:00:00.000Z",
+              "CommitteeHouse": "STR",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Mukherji, Raj",
+              "Vote": "Yes",
+              "Position": "(V)",
+              "AgendaDate": "2026-11-30T11:00:00.000Z",
+              "CommitteeHouse": "STR",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Burzichelli, John J.",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T11:00:00.000Z",
+              "CommitteeHouse": "STR",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Holzapfel, James W.",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T11:00:00.000Z",
+              "CommitteeHouse": "STR",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Timberlake, Britnee N.",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T11:00:00.000Z",
+              "CommitteeHouse": "STR",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Tiver, Latham",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T11:00:00.000Z",
+              "CommitteeHouse": "STR",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bill_id": "S3028",
+      "changes": {
+        "content_hash": {
+          "from": "d458410d34ea50385e49af5f4b6a18da",
+          "to": "083b65206840678fb2096a7aa56ed6c3"
+        },
+        "committee": {
+          "from": "Community and Urban Affairs",
+          "to": "Combined with another Bill"
+        },
+        "current_status": {
+          "from": "SCU",
+          "to": "COMB"
+        },
+        "history": {
+          "from": [
+            {
+              "ActionDate": "1/13/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Community and Urban Affairs Committee"
+            }
+          ],
+          "to": [
+            {
+              "ActionDate": "1/13/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Community and Urban Affairs Committee"
+            },
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Combined with S4491 (SCS)"
+            }
+          ]
+        },
+        "last_action": {
+          "from": "Introduced in the Senate, Referred to Senate Community and Urban Affairs Committee",
+          "to": "Combined with S4491 (SCS)"
+        },
+        "last_action_date": {
+          "from": "1/13/2026",
+          "to": "11/30/2026"
+        },
+        "committee_votes": {
+          "from": [],
+          "to": [
+            {
+              "House": "SCU",
+              "Agenda_Date": "11/30/2026",
+              "Action": "r/SCS",
+              "Votes_Yes": 5,
+              "Votes_No": 0,
+              "Not_Voting": 0,
+              "Abstains": 0,
+              "Vote_Type": "Roll Call",
+              "Agenda_Date_for_Votes": "2026-11-30T10:00:00.000Z",
+              "Agenda_Type": "M",
+              "Agenda_Sequence": 0
+            }
+          ]
+        },
+        "committee_roll_calls": {
+          "from": [],
+          "to": [
+            {
+              "FullName": "Singleton, Troy",
+              "Vote": "Yes",
+              "Position": "(C)",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SCU",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Stack, Brian P.",
+              "Vote": "Yes",
+              "Position": "(V)",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SCU",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Amato, Carmen F.",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SCU",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Schepisi, Holly T.",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SCU",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Wimberly, Benjie E.",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SCU",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bill_id": "S3655",
+      "changes": {
+        "content_hash": {
+          "from": "03d9fbcc4e9e70ad6de7632a66435b78",
+          "to": "5ccd5d4c2e25e8e844a27652d0d59893"
+        },
+        "committee": {
+          "from": "Community and Urban Affairs",
+          "to": "2nd Reading in the Senate"
+        },
+        "current_status": {
+          "from": "SCU",
+          "to": "2RS"
+        },
+        "identical_bill": {
+          "from": "A4103",
+          "to": "A4103 (1R)"
+        },
+        "history": {
+          "from": [
+            {
+              "ActionDate": "2/24/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Community and Urban Affairs Committee"
+            }
+          ],
+          "to": [
+            {
+              "ActionDate": "2/24/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Community and Urban Affairs Committee"
+            },
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Reported from Senate Committee with Amendments, 2nd Reading"
+            }
+          ]
+        },
+        "last_action": {
+          "from": "Introduced in the Senate, Referred to Senate Community and Urban Affairs Committee",
+          "to": "Reported from Senate Committee with Amendments, 2nd Reading"
+        },
+        "last_action_date": {
+          "from": "2/24/2026",
+          "to": "11/30/2026"
+        },
+        "committee_votes": {
+          "from": [],
+          "to": [
+            {
+              "House": "SCU",
+              "Agenda_Date": "11/30/2026",
+              "Action": "r/Sca",
+              "Votes_Yes": 5,
+              "Votes_No": 0,
+              "Not_Voting": 0,
+              "Abstains": 0,
+              "Vote_Type": "Roll Call",
+              "Agenda_Date_for_Votes": "2026-11-30T10:00:00.000Z",
+              "Agenda_Type": "M",
+              "Agenda_Sequence": 0
+            }
+          ]
+        },
+        "committee_roll_calls": {
+          "from": [],
+          "to": [
+            {
+              "FullName": "Singleton, Troy",
+              "Vote": "Yes",
+              "Position": "(C)",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SCU",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Stack, Brian P.",
+              "Vote": "Yes",
+              "Position": "(V)",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SCU",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Amato, Carmen F.",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SCU",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Schepisi, Holly T.",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SCU",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Wimberly, Benjie E.",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SCU",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bill_id": "S3735",
+      "changes": {
+        "content_hash": {
+          "from": "33611fb87bc64753014e58e192089fe5",
+          "to": "0a16f80359264a842c3d69f874e5d5f6"
+        },
+        "committee": {
+          "from": "Community and Urban Affairs",
+          "to": "Budget and Appropriations"
+        },
+        "current_status": {
+          "from": "SCU",
+          "to": "SBA"
+        },
+        "history": {
+          "from": [
+            {
+              "ActionDate": "3/5/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Community and Urban Affairs Committee"
+            }
+          ],
+          "to": [
+            {
+              "ActionDate": "3/5/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Community and Urban Affairs Committee"
+            },
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Reported from Senate Committee, 2nd Reading"
+            },
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Referred to Senate Budget and Appropriations Committee"
+            }
+          ]
+        },
+        "last_action": {
+          "from": "Introduced in the Senate, Referred to Senate Community and Urban Affairs Committee",
+          "to": "Referred to Senate Budget and Appropriations Committee"
+        },
+        "last_action_date": {
+          "from": "3/5/2026",
+          "to": "11/30/2026"
+        },
+        "committee_votes": {
+          "from": [],
+          "to": [
+            {
+              "House": "SCU",
+              "Agenda_Date": "11/30/2026",
+              "Action": "r/favorably",
+              "Votes_Yes": 5,
+              "Votes_No": 0,
+              "Not_Voting": 0,
+              "Abstains": 0,
+              "Vote_Type": "Roll Call",
+              "Agenda_Date_for_Votes": "2026-11-30T10:00:00.000Z",
+              "Agenda_Type": "M",
+              "Agenda_Sequence": 0
+            }
+          ]
+        },
+        "committee_roll_calls": {
+          "from": [],
+          "to": [
+            {
+              "FullName": "Singleton, Troy",
+              "Vote": "Yes",
+              "Position": "(C)",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SCU",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Stack, Brian P.",
+              "Vote": "Yes",
+              "Position": "(V)",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SCU",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Amato, Carmen F.",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SCU",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Schepisi, Holly T.",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SCU",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Wimberly, Benjie E.",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SCU",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bill_id": "S4251",
+      "changes": {
+        "content_hash": {
+          "from": "91c0090e63c2b1156b25af246ebd26f3",
+          "to": "549f8a4345dd7cfc28a44beb07d654f9"
+        },
+        "committee": {
+          "from": "Community and Urban Affairs",
+          "to": "Budget and Appropriations"
+        },
+        "current_status": {
+          "from": "SCU",
+          "to": "SBA"
+        },
+        "history": {
+          "from": [
+            {
+              "ActionDate": "5/14/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Community and Urban Affairs Committee"
+            }
+          ],
+          "to": [
+            {
+              "ActionDate": "5/14/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Community and Urban Affairs Committee"
+            },
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Reported from Senate Committee, 2nd Reading"
+            },
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Referred to Senate Budget and Appropriations Committee"
+            }
+          ]
+        },
+        "last_action": {
+          "from": "Introduced in the Senate, Referred to Senate Community and Urban Affairs Committee",
+          "to": "Referred to Senate Budget and Appropriations Committee"
+        },
+        "last_action_date": {
+          "from": "5/14/2026",
+          "to": "11/30/2026"
+        },
+        "committee_votes": {
+          "from": [],
+          "to": [
+            {
+              "House": "SCU",
+              "Agenda_Date": "11/30/2026",
+              "Action": "r/favorably",
+              "Votes_Yes": 5,
+              "Votes_No": 0,
+              "Not_Voting": 0,
+              "Abstains": 0,
+              "Vote_Type": "Roll Call",
+              "Agenda_Date_for_Votes": "2026-11-30T10:00:00.000Z",
+              "Agenda_Type": "M",
+              "Agenda_Sequence": 0
+            }
+          ]
+        },
+        "committee_roll_calls": {
+          "from": [],
+          "to": [
+            {
+              "FullName": "Singleton, Troy",
+              "Vote": "Yes",
+              "Position": "(C)",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SCU",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Stack, Brian P.",
+              "Vote": "Yes",
+              "Position": "(V)",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SCU",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Amato, Carmen F.",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SCU",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Schepisi, Holly T.",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SCU",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Wimberly, Benjie E.",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SCU",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bill_id": "S4456",
+      "changes": {
+        "content_hash": {
+          "from": "c1f8e3d358b907bc60c4722101da4492",
+          "to": "241aac1e2c138d161a13c38cb1fa27e7"
+        },
+        "committee": {
+          "from": "Education",
+          "to": "2nd Reading in the Senate"
+        },
+        "current_status": {
+          "from": "SED",
+          "to": "2RS"
+        },
+        "history": {
+          "from": [
+            {
+              "ActionDate": "6/15/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Education Committee"
+            }
+          ],
+          "to": [
+            {
+              "ActionDate": "6/15/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Education Committee"
+            },
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Reported from Senate Committee, 2nd Reading"
+            }
+          ]
+        },
+        "last_action": {
+          "from": "Introduced in the Senate, Referred to Senate Education Committee",
+          "to": "Reported from Senate Committee, 2nd Reading"
+        },
+        "last_action_date": {
+          "from": "6/15/2026",
+          "to": "11/30/2026"
+        },
+        "cosponsors": {
+          "from": [],
+          "to": [
+            {
+              "Full_Name": "Corrado, Kristin M.",
+              "SponsorDescription": " as Co-Sponsor",
+              "BioLink": "/legislative-roster/392/senator-corrado"
+            }
+          ]
+        },
+        "committee_votes": {
+          "from": [],
+          "to": [
+            {
+              "House": "SED",
+              "Agenda_Date": "11/30/2026",
+              "Action": "r/favorably",
+              "Votes_Yes": 5,
+              "Votes_No": 0,
+              "Not_Voting": 0,
+              "Abstains": 0,
+              "Vote_Type": "Roll Call",
+              "Agenda_Date_for_Votes": "2026-11-30T10:00:00.000Z",
+              "Agenda_Type": "M",
+              "Agenda_Sequence": 0
+            }
+          ]
+        },
+        "committee_roll_calls": {
+          "from": [],
+          "to": [
+            {
+              "FullName": "Gopal, Vin",
+              "Vote": "Yes",
+              "Position": "(C)",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SED",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Turner, Shirley K.",
+              "Vote": "Yes",
+              "Position": "(V)",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SED",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Corrado, Kristin M.",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SED",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Henry, Owen",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SED",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "McKnight, Angela V.",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SED",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bill_id": "S4473",
+      "changes": {
+        "content_hash": {
+          "from": "865adfb131a869632f81c8aa20dd89e7",
+          "to": "3bb11e7e7b7ba663f69953d73aa98bd8"
+        },
+        "committee": {
+          "from": "Education",
+          "to": "2nd Reading in the Senate"
+        },
+        "current_status": {
+          "from": "SED",
+          "to": "2RS"
+        },
+        "history": {
+          "from": [
+            {
+              "ActionDate": "6/18/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Education Committee"
+            }
+          ],
+          "to": [
+            {
+              "ActionDate": "6/18/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Education Committee"
+            },
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Reported from Senate Committee, 2nd Reading"
+            }
+          ]
+        },
+        "last_action": {
+          "from": "Introduced in the Senate, Referred to Senate Education Committee",
+          "to": "Reported from Senate Committee, 2nd Reading"
+        },
+        "last_action_date": {
+          "from": "6/18/2026",
+          "to": "11/30/2026"
+        },
+        "prime_sponsors": {
+          "from": [
+            {
+              "Full_Name": "Corrado, Kristin M.",
+              "SponsorDescription": " as Primary Sponsor",
+              "BioLink": "/legislative-roster/392/senator-corrado"
+            }
+          ],
+          "to": [
+            {
+              "Full_Name": "Corrado, Kristin M.",
+              "SponsorDescription": " as Primary Sponsor",
+              "BioLink": "/legislative-roster/392/senator-corrado"
+            },
+            {
+              "Full_Name": "Testa, Michael L., Jr.",
+              "SponsorDescription": " as Primary Sponsor",
+              "BioLink": "/legislative-roster/424/senator-testa"
+            }
+          ]
+        },
+        "committee_votes": {
+          "from": [],
+          "to": [
+            {
+              "House": "SED",
+              "Agenda_Date": "11/30/2026",
+              "Action": "r/favorably",
+              "Votes_Yes": 5,
+              "Votes_No": 0,
+              "Not_Voting": 0,
+              "Abstains": 0,
+              "Vote_Type": "Roll Call",
+              "Agenda_Date_for_Votes": "2026-11-30T10:00:00.000Z",
+              "Agenda_Type": "M",
+              "Agenda_Sequence": 0
+            }
+          ]
+        },
+        "committee_roll_calls": {
+          "from": [],
+          "to": [
+            {
+              "FullName": "Gopal, Vin",
+              "Vote": "Yes",
+              "Position": "(C)",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SED",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Turner, Shirley K.",
+              "Vote": "Yes",
+              "Position": "(V)",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SED",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Corrado, Kristin M.",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SED",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Henry, Owen",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SED",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "McKnight, Angela V.",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SED",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            }
+          ]
+        },
+        "num_prime_sponsors": {
+          "from": null,
+          "to": 2
+        }
+      }
+    },
+    {
+      "bill_id": "S4481",
+      "changes": {
+        "content_hash": {
+          "from": "654beee9ac0e221118a7d19c5cc9e458",
+          "to": "d510a02a75099d307fc2529de91f5394"
+        },
+        "committee": {
+          "from": "Transportation",
+          "to": "Budget and Appropriations"
+        },
+        "current_status": {
+          "from": "STR",
+          "to": "SBA"
+        },
+        "history": {
+          "from": [
+            {
+              "ActionDate": "6/22/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Transportation Committee"
+            }
+          ],
+          "to": [
+            {
+              "ActionDate": "6/22/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Transportation Committee"
+            },
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Reported from Senate Committee, 2nd Reading"
+            },
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Referred to Senate Budget and Appropriations Committee"
+            }
+          ]
+        },
+        "last_action": {
+          "from": "Introduced in the Senate, Referred to Senate Transportation Committee",
+          "to": "Referred to Senate Budget and Appropriations Committee"
+        },
+        "last_action_date": {
+          "from": "6/22/2026",
+          "to": "11/30/2026"
+        },
+        "committee_votes": {
+          "from": [],
+          "to": [
+            {
+              "House": "STR",
+              "Agenda_Date": "11/30/2026",
+              "Action": "r/favorably",
+              "Votes_Yes": 6,
+              "Votes_No": 0,
+              "Not_Voting": 0,
+              "Abstains": 0,
+              "Vote_Type": "Roll Call",
+              "Agenda_Date_for_Votes": "2026-11-30T11:00:00.000Z",
+              "Agenda_Type": "M",
+              "Agenda_Sequence": 0
+            }
+          ]
+        },
+        "committee_roll_calls": {
+          "from": [],
+          "to": [
+            {
+              "FullName": "Diegnan, Patrick J.",
+              "Vote": "Yes",
+              "Position": "(C)",
+              "AgendaDate": "2026-11-30T11:00:00.000Z",
+              "CommitteeHouse": "STR",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Mukherji, Raj",
+              "Vote": "Yes",
+              "Position": "(V)",
+              "AgendaDate": "2026-11-30T11:00:00.000Z",
+              "CommitteeHouse": "STR",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Burzichelli, John J.",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T11:00:00.000Z",
+              "CommitteeHouse": "STR",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Holzapfel, James W.",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T11:00:00.000Z",
+              "CommitteeHouse": "STR",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Timberlake, Britnee N.",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T11:00:00.000Z",
+              "CommitteeHouse": "STR",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Tiver, Latham",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T11:00:00.000Z",
+              "CommitteeHouse": "STR",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bill_id": "S4491",
+      "changes": {
+        "content_hash": {
+          "from": "f28325536f84a5f0565c174cc170e031",
+          "to": "08bb2615b2544e0dd0fc42d632425282"
+        },
+        "committee": {
+          "from": "Community and Urban Affairs",
+          "to": "2nd Reading in the Senate"
+        },
+        "current_status": {
+          "from": "SCU",
+          "to": "2RS"
+        },
+        "identical_bill": {
+          "from": "S4552  ",
+          "to": "A5384"
+        },
+        "history": {
+          "from": [
+            {
+              "ActionDate": "6/22/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Community and Urban Affairs Committee"
+            }
+          ],
+          "to": [
+            {
+              "ActionDate": "6/22/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Community and Urban Affairs Committee"
+            },
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Reported from Senate Committee as a Substitute, 2nd Reading"
+            }
+          ]
+        },
+        "last_action": {
+          "from": "Introduced in the Senate, Referred to Senate Community and Urban Affairs Committee",
+          "to": "Reported from Senate Committee as a Substitute, 2nd Reading"
+        },
+        "last_action_date": {
+          "from": "6/22/2026",
+          "to": "11/30/2026"
+        },
+        "committee_votes": {
+          "from": [],
+          "to": [
+            {
+              "House": "SCU",
+              "Agenda_Date": "11/30/2026",
+              "Action": "r/SCS",
+              "Votes_Yes": 5,
+              "Votes_No": 0,
+              "Not_Voting": 0,
+              "Abstains": 0,
+              "Vote_Type": "Roll Call",
+              "Agenda_Date_for_Votes": "2026-11-30T10:00:00.000Z",
+              "Agenda_Type": "M",
+              "Agenda_Sequence": 0
+            }
+          ]
+        },
+        "committee_roll_calls": {
+          "from": [],
+          "to": [
+            {
+              "FullName": "Singleton, Troy",
+              "Vote": "Yes",
+              "Position": "(C)",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SCU",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Stack, Brian P.",
+              "Vote": "Yes",
+              "Position": "(V)",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SCU",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Amato, Carmen F.",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SCU",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Schepisi, Holly T.",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SCU",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Wimberly, Benjie E.",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SCU",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bill_id": "S4497",
+      "changes": {
+        "content_hash": {
+          "from": "654beee9ac0e221118a7d19c5cc9e458",
+          "to": "bc4015911695d24913046eeb87f68a86"
+        },
+        "committee": {
+          "from": "Transportation",
+          "to": "Budget and Appropriations"
+        },
+        "current_status": {
+          "from": "STR",
+          "to": "SBA"
+        },
+        "history": {
+          "from": [
+            {
+              "ActionDate": "6/22/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Transportation Committee"
+            }
+          ],
+          "to": [
+            {
+              "ActionDate": "6/22/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Transportation Committee"
+            },
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Reported from Senate Committee with Amendments, 2nd Reading"
+            },
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Referred to Senate Budget and Appropriations Committee"
+            }
+          ]
+        },
+        "last_action": {
+          "from": "Introduced in the Senate, Referred to Senate Transportation Committee",
+          "to": "Referred to Senate Budget and Appropriations Committee"
+        },
+        "last_action_date": {
+          "from": "6/22/2026",
+          "to": "11/30/2026"
+        },
+        "committee_votes": {
+          "from": [],
+          "to": [
+            {
+              "House": "STR",
+              "Agenda_Date": "11/30/2026",
+              "Action": "r/Sca",
+              "Votes_Yes": 6,
+              "Votes_No": 0,
+              "Not_Voting": 0,
+              "Abstains": 0,
+              "Vote_Type": "Roll Call",
+              "Agenda_Date_for_Votes": "2026-11-30T11:00:00.000Z",
+              "Agenda_Type": "M",
+              "Agenda_Sequence": 0
+            }
+          ]
+        },
+        "committee_roll_calls": {
+          "from": [],
+          "to": [
+            {
+              "FullName": "Diegnan, Patrick J.",
+              "Vote": "Yes",
+              "Position": "(C)",
+              "AgendaDate": "2026-11-30T11:00:00.000Z",
+              "CommitteeHouse": "STR",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Mukherji, Raj",
+              "Vote": "Yes",
+              "Position": "(V)",
+              "AgendaDate": "2026-11-30T11:00:00.000Z",
+              "CommitteeHouse": "STR",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Burzichelli, John J.",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T11:00:00.000Z",
+              "CommitteeHouse": "STR",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Holzapfel, James W.",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T11:00:00.000Z",
+              "CommitteeHouse": "STR",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Timberlake, Britnee N.",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T11:00:00.000Z",
+              "CommitteeHouse": "STR",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Tiver, Latham",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T11:00:00.000Z",
+              "CommitteeHouse": "STR",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bill_id": "S4604",
+      "changes": {
+        "content_hash": {
+          "from": "4e844f93fbdb5019ee98160fccbe7c16",
+          "to": "b13539e0a4c4e15da3d6d23ca5c7a271"
+        },
+        "committee": {
+          "from": "Community and Urban Affairs",
+          "to": "Budget and Appropriations"
+        },
+        "current_status": {
+          "from": "SCU",
+          "to": "SBA"
+        },
+        "fiscal_note": {
+          "from": null,
+          "to": "This bill has been certified by OLS for a fiscal note."
+        },
+        "history": {
+          "from": [
+            {
+              "ActionDate": "9/28/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Community and Urban Affairs Committee"
+            }
+          ],
+          "to": [
+            {
+              "ActionDate": "9/28/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Community and Urban Affairs Committee"
+            },
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Reported from Senate Committee, 2nd Reading"
+            },
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Referred to Senate Budget and Appropriations Committee"
+            }
+          ]
+        },
+        "last_action": {
+          "from": "Introduced in the Senate, Referred to Senate Community and Urban Affairs Committee",
+          "to": "Referred to Senate Budget and Appropriations Committee"
+        },
+        "last_action_date": {
+          "from": "9/28/2026",
+          "to": "11/30/2026"
+        },
+        "documents": {
+          "from": [],
+          "to": [
+            {
+              "Description": "Introduced",
+              "DocumentComment": "",
+              "Number_Of_Pages": 5,
+              "HTML_Link": "/Bills/2026/S5000/4604_I1.HTM",
+              "PDFLink": "/Bills/2026/S5000/4604_I1.PDF"
+            }
+          ]
+        },
+        "committee_votes": {
+          "from": [],
+          "to": [
+            {
+              "House": "SCU",
+              "Agenda_Date": "11/30/2026",
+              "Action": "r/favorably",
+              "Votes_Yes": 5,
+              "Votes_No": 0,
+              "Not_Voting": 0,
+              "Abstains": 0,
+              "Vote_Type": "Roll Call",
+              "Agenda_Date_for_Votes": "2026-11-30T10:00:00.000Z",
+              "Agenda_Type": "M",
+              "Agenda_Sequence": 0
+            }
+          ]
+        },
+        "committee_roll_calls": {
+          "from": [],
+          "to": [
+            {
+              "FullName": "Singleton, Troy",
+              "Vote": "Yes",
+              "Position": "(C)",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SCU",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Stack, Brian P.",
+              "Vote": "Yes",
+              "Position": "(V)",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SCU",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Amato, Carmen F.",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SCU",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Schepisi, Holly T.",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SCU",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Wimberly, Benjie E.",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SCU",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bill_id": "S4640",
+      "changes": {
+        "content_hash": {
+          "from": "a0de55f2e7e3d4649f77f53aba14878a",
+          "to": "ea10c27557e93af4e9a13fc1c945ffcc"
+        },
+        "committee": {
+          "from": "Transportation",
+          "to": "Budget and Appropriations"
+        },
+        "current_status": {
+          "from": "STR",
+          "to": "SBA"
+        },
+        "identical_bill": {
+          "from": null,
+          "to": "A5751"
+        },
+        "history": {
+          "from": [
+            {
+              "ActionDate": "9/28/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Transportation Committee"
+            }
+          ],
+          "to": [
+            {
+              "ActionDate": "9/28/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Transportation Committee"
+            },
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Reported from Senate Committee as a Substitute, 2nd Reading"
+            },
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Referred to Senate Budget and Appropriations Committee"
+            }
+          ]
+        },
+        "last_action": {
+          "from": "Introduced in the Senate, Referred to Senate Transportation Committee",
+          "to": "Referred to Senate Budget and Appropriations Committee"
+        },
+        "last_action_date": {
+          "from": "9/28/2026",
+          "to": "11/30/2026"
+        },
+        "prime_sponsors": {
+          "from": [
+            {
+              "Full_Name": "Mukherji, Raj",
+              "SponsorDescription": " as Primary Sponsor",
+              "BioLink": "/legislative-roster/485/senator-mukherji"
+            }
+          ],
+          "to": [
+            {
+              "Full_Name": "Mukherji, Raj",
+              "SponsorDescription": " as Primary Sponsor",
+              "BioLink": "/legislative-roster/485/senator-mukherji"
+            },
+            {
+              "Full_Name": "Timberlake, Britnee N.",
+              "SponsorDescription": " as Primary Sponsor",
+              "BioLink": "/legislative-roster/490/senator-timberlake"
+            }
+          ]
+        },
+        "committee_votes": {
+          "from": [],
+          "to": [
+            {
+              "House": "STR",
+              "Agenda_Date": "11/30/2026",
+              "Action": "r/SCS",
+              "Votes_Yes": 4,
+              "Votes_No": 2,
+              "Not_Voting": 0,
+              "Abstains": 0,
+              "Vote_Type": "Roll Call",
+              "Agenda_Date_for_Votes": "2026-11-30T11:00:00.000Z",
+              "Agenda_Type": "M",
+              "Agenda_Sequence": 0
+            }
+          ]
+        },
+        "committee_roll_calls": {
+          "from": [],
+          "to": [
+            {
+              "FullName": "Diegnan, Patrick J.",
+              "Vote": "Yes",
+              "Position": "(C)",
+              "AgendaDate": "2026-11-30T11:00:00.000Z",
+              "CommitteeHouse": "STR",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Mukherji, Raj",
+              "Vote": "Yes",
+              "Position": "(V)",
+              "AgendaDate": "2026-11-30T11:00:00.000Z",
+              "CommitteeHouse": "STR",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Burzichelli, John J.",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T11:00:00.000Z",
+              "CommitteeHouse": "STR",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Holzapfel, James W.",
+              "Vote": "No",
+              "Position": "",
+              "AgendaDate": "2026-11-30T11:00:00.000Z",
+              "CommitteeHouse": "STR",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Timberlake, Britnee N.",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T11:00:00.000Z",
+              "CommitteeHouse": "STR",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Tiver, Latham",
+              "Vote": "No",
+              "Position": "",
+              "AgendaDate": "2026-11-30T11:00:00.000Z",
+              "CommitteeHouse": "STR",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            }
+          ]
+        },
+        "num_prime_sponsors": {
+          "from": null,
+          "to": 2
+        }
+      }
+    },
+    {
+      "bill_id": "S4694",
+      "changes": {
+        "content_hash": {
+          "from": "6a83ca4e2df01f04725c8ecfd11153fd",
+          "to": "9ad12b98e00682ff87ad3f41ccfd9b5b"
+        },
+        "committee": {
+          "from": "Transportation",
+          "to": "Budget and Appropriations"
+        },
+        "current_status": {
+          "from": "STR",
+          "to": "SBA"
+        },
+        "fiscal_note": {
+          "from": null,
+          "to": "This bill has been certified by OLS for a fiscal note."
+        },
+        "history": {
+          "from": [
+            {
+              "ActionDate": "10/1/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Transportation Committee"
+            }
+          ],
+          "to": [
+            {
+              "ActionDate": "10/1/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Transportation Committee"
+            },
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Reported from Senate Committee, 2nd Reading"
+            },
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Referred to Senate Budget and Appropriations Committee"
+            }
+          ]
+        },
+        "last_action": {
+          "from": "Introduced in the Senate, Referred to Senate Transportation Committee",
+          "to": "Referred to Senate Budget and Appropriations Committee"
+        },
+        "last_action_date": {
+          "from": "10/1/2026",
+          "to": "11/30/2026"
+        },
+        "cosponsors": {
+          "from": [],
+          "to": [
+            {
+              "Full_Name": "Diegnan, Patrick J., Jr.",
+              "SponsorDescription": " as Co-Sponsor",
+              "BioLink": "/legislative-roster/387/senator-diegnan"
+            }
+          ]
+        },
+        "documents": {
+          "from": [],
+          "to": [
+            {
+              "Description": "Introduced",
+              "DocumentComment": "",
+              "Number_Of_Pages": 4,
+              "HTML_Link": "/Bills/2026/S5000/4694_I1.HTM",
+              "PDFLink": "/Bills/2026/S5000/4694_I1.PDF"
+            }
+          ]
+        },
+        "committee_votes": {
+          "from": [],
+          "to": [
+            {
+              "House": "STR",
+              "Agenda_Date": "11/30/2026",
+              "Action": "r/favorably",
+              "Votes_Yes": 6,
+              "Votes_No": 0,
+              "Not_Voting": 0,
+              "Abstains": 0,
+              "Vote_Type": "Roll Call",
+              "Agenda_Date_for_Votes": "2026-11-30T11:00:00.000Z",
+              "Agenda_Type": "M",
+              "Agenda_Sequence": 0
+            }
+          ]
+        },
+        "committee_roll_calls": {
+          "from": [],
+          "to": [
+            {
+              "FullName": "Diegnan, Patrick J.",
+              "Vote": "Yes",
+              "Position": "(C)",
+              "AgendaDate": "2026-11-30T11:00:00.000Z",
+              "CommitteeHouse": "STR",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Mukherji, Raj",
+              "Vote": "Yes",
+              "Position": "(V)",
+              "AgendaDate": "2026-11-30T11:00:00.000Z",
+              "CommitteeHouse": "STR",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Burzichelli, John J.",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T11:00:00.000Z",
+              "CommitteeHouse": "STR",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Holzapfel, James W.",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T11:00:00.000Z",
+              "CommitteeHouse": "STR",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Timberlake, Britnee N.",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T11:00:00.000Z",
+              "CommitteeHouse": "STR",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Tiver, Latham",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T11:00:00.000Z",
+              "CommitteeHouse": "STR",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            }
+          ]
+        },
+        "num_prime_sponsors": {
+          "from": null,
+          "to": 2
+        }
+      }
+    },
+    {
+      "bill_id": "S4703",
+      "changes": {
+        "content_hash": {
+          "from": "77558a37bc025cc5480e177a29232866",
+          "to": "76fd4bb6d80d97d25aa8a1233e8beed5"
+        },
+        "committee": {
+          "from": "Education",
+          "to": "2nd Reading in the Senate"
+        },
+        "current_status": {
+          "from": "SED",
+          "to": "2RS"
+        },
+        "fiscal_note": {
+          "from": null,
+          "to": "This bill has not been certified by OLS for a fiscal note."
+        },
+        "history": {
+          "from": [
+            {
+              "ActionDate": "10/1/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Education Committee"
+            }
+          ],
+          "to": [
+            {
+              "ActionDate": "10/1/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Education Committee"
+            },
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Reported from Senate Committee as a Substitute, 2nd Reading"
+            }
+          ]
+        },
+        "last_action": {
+          "from": "Introduced in the Senate, Referred to Senate Education Committee",
+          "to": "Reported from Senate Committee as a Substitute, 2nd Reading"
+        },
+        "last_action_date": {
+          "from": "10/1/2026",
+          "to": "11/30/2026"
+        },
+        "prime_sponsors": {
+          "from": [
+            {
+              "Full_Name": "Mukherji, Raj",
+              "SponsorDescription": " as Primary Sponsor",
+              "BioLink": "/legislative-roster/485/senator-mukherji"
+            }
+          ],
+          "to": [
+            {
+              "Full_Name": "Mukherji, Raj",
+              "SponsorDescription": " as Primary Sponsor",
+              "BioLink": "/legislative-roster/485/senator-mukherji"
+            },
+            {
+              "Full_Name": "Scutari, Nicholas P.",
+              "SponsorDescription": " as Primary Sponsor",
+              "BioLink": "/legislative-roster/237/senator-scutari"
+            }
+          ]
+        },
+        "cosponsors": {
+          "from": [],
+          "to": [
+            {
+              "Full_Name": "Turner, Shirley K.",
+              "SponsorDescription": " as Co-Sponsor",
+              "BioLink": "/legislative-roster/47/senator-turner"
+            }
+          ]
+        },
+        "documents": {
+          "from": [],
+          "to": [
+            {
+              "Description": "Introduced",
+              "DocumentComment": "",
+              "Number_Of_Pages": 4,
+              "HTML_Link": "/Bills/2026/S5000/4703_I1.HTM",
+              "PDFLink": "/Bills/2026/S5000/4703_I1.PDF"
+            }
+          ]
+        },
+        "committee_votes": {
+          "from": [],
+          "to": [
+            {
+              "House": "SED",
+              "Agenda_Date": "11/30/2026",
+              "Action": "r/SCS",
+              "Votes_Yes": 5,
+              "Votes_No": 0,
+              "Not_Voting": 0,
+              "Abstains": 0,
+              "Vote_Type": "Roll Call",
+              "Agenda_Date_for_Votes": "2026-11-30T10:00:00.000Z",
+              "Agenda_Type": "M",
+              "Agenda_Sequence": 0
+            }
+          ]
+        },
+        "committee_roll_calls": {
+          "from": [],
+          "to": [
+            {
+              "FullName": "Gopal, Vin",
+              "Vote": "Yes",
+              "Position": "(C)",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SED",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Turner, Shirley K.",
+              "Vote": "Yes",
+              "Position": "(V)",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SED",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Corrado, Kristin M.",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SED",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Henry, Owen",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SED",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "McKnight, Angela V.",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SED",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            }
+          ]
+        },
+        "num_prime_sponsors": {
+          "from": null,
+          "to": 2
+        }
+      }
+    },
+    {
+      "bill_id": "S4716",
+      "changes": {
+        "content_hash": {
+          "from": "91d1e69d5794a72b6fac7a3f2e651da1",
+          "to": "6719aa8a120d119af4df3c8629f6cea9"
+        },
+        "committee": {
+          "from": "Education",
+          "to": "Budget and Appropriations"
+        },
+        "current_status": {
+          "from": "SED",
+          "to": "SBA"
+        },
+        "history": {
+          "from": [
+            {
+              "ActionDate": "10/5/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Education Committee"
+            }
+          ],
+          "to": [
+            {
+              "ActionDate": "10/5/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Education Committee"
+            },
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Reported from Senate Committee with Amendments, 2nd Reading"
+            },
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Referred to Senate Budget and Appropriations Committee"
+            }
+          ]
+        },
+        "last_action": {
+          "from": "Introduced in the Senate, Referred to Senate Education Committee",
+          "to": "Referred to Senate Budget and Appropriations Committee"
+        },
+        "last_action_date": {
+          "from": "10/5/2026",
+          "to": "11/30/2026"
+        },
+        "committee_votes": {
+          "from": [],
+          "to": [
+            {
+              "House": "SED",
+              "Agenda_Date": "11/30/2026",
+              "Action": "r/Sca",
+              "Votes_Yes": 5,
+              "Votes_No": 0,
+              "Not_Voting": 0,
+              "Abstains": 0,
+              "Vote_Type": "Roll Call",
+              "Agenda_Date_for_Votes": "2026-11-30T10:00:00.000Z",
+              "Agenda_Type": "M",
+              "Agenda_Sequence": 0
+            }
+          ]
+        },
+        "committee_roll_calls": {
+          "from": [],
+          "to": [
+            {
+              "FullName": "Gopal, Vin",
+              "Vote": "Yes",
+              "Position": "(C)",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SED",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Turner, Shirley K.",
+              "Vote": "Yes",
+              "Position": "(V)",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SED",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Corrado, Kristin M.",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SED",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Henry, Owen",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SED",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "McKnight, Angela V.",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SED",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            }
+          ]
+        },
+        "num_prime_sponsors": {
+          "from": null,
+          "to": 1
+        }
+      }
+    },
+    {
+      "bill_id": "S4717",
+      "changes": {
+        "content_hash": {
+          "from": "91d1e69d5794a72b6fac7a3f2e651da1",
+          "to": "6719aa8a120d119af4df3c8629f6cea9"
+        },
+        "committee": {
+          "from": "Education",
+          "to": "Budget and Appropriations"
+        },
+        "current_status": {
+          "from": "SED",
+          "to": "SBA"
+        },
+        "history": {
+          "from": [
+            {
+              "ActionDate": "10/5/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Education Committee"
+            }
+          ],
+          "to": [
+            {
+              "ActionDate": "10/5/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Education Committee"
+            },
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Reported from Senate Committee with Amendments, 2nd Reading"
+            },
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Referred to Senate Budget and Appropriations Committee"
+            }
+          ]
+        },
+        "last_action": {
+          "from": "Introduced in the Senate, Referred to Senate Education Committee",
+          "to": "Referred to Senate Budget and Appropriations Committee"
+        },
+        "last_action_date": {
+          "from": "10/5/2026",
+          "to": "11/30/2026"
+        },
+        "prime_sponsors": {
+          "from": [
+            {
+              "Full_Name": "Gopal, Vin",
+              "SponsorDescription": " as Primary Sponsor",
+              "BioLink": "/legislative-roster/405/senator-gopal"
+            }
+          ],
+          "to": [
+            {
+              "Full_Name": "Gopal, Vin",
+              "SponsorDescription": " as Primary Sponsor",
+              "BioLink": "/legislative-roster/405/senator-gopal"
+            },
+            {
+              "Full_Name": "McKnight, Angela V.",
+              "SponsorDescription": " as Primary Sponsor",
+              "BioLink": "/legislative-roster/483/senator-mcknight"
+            }
+          ]
+        },
+        "committee_votes": {
+          "from": [],
+          "to": [
+            {
+              "House": "SED",
+              "Agenda_Date": "11/30/2026",
+              "Action": "r/Sca",
+              "Votes_Yes": 5,
+              "Votes_No": 0,
+              "Not_Voting": 0,
+              "Abstains": 0,
+              "Vote_Type": "Roll Call",
+              "Agenda_Date_for_Votes": "2026-11-30T10:00:00.000Z",
+              "Agenda_Type": "M",
+              "Agenda_Sequence": 0
+            }
+          ]
+        },
+        "committee_roll_calls": {
+          "from": [],
+          "to": [
+            {
+              "FullName": "Gopal, Vin",
+              "Vote": "Yes",
+              "Position": "(C)",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SED",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Turner, Shirley K.",
+              "Vote": "Yes",
+              "Position": "(V)",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SED",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Corrado, Kristin M.",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SED",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Henry, Owen",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SED",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "McKnight, Angela V.",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SED",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            }
+          ]
+        },
+        "num_prime_sponsors": {
+          "from": null,
+          "to": 2
+        }
+      }
+    },
+    {
+      "bill_id": "S4785",
+      "changes": {
+        "content_hash": {
+          "from": "255f692f9afe8bffa1c20ac5c020e64f",
+          "to": "3bfdd98540fb7f440d3c38e4270e14c3"
+        },
+        "committee": {
+          "from": "Community and Urban Affairs",
+          "to": "2nd Reading in the Senate"
+        },
+        "current_status": {
+          "from": "SCU",
+          "to": "2RS"
+        },
+        "history": {
+          "from": [
+            {
+              "ActionDate": "10/5/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Community and Urban Affairs Committee"
+            }
+          ],
+          "to": [
+            {
+              "ActionDate": "10/5/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Community and Urban Affairs Committee"
+            },
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Reported from Senate Committee, 2nd Reading"
+            }
+          ]
+        },
+        "last_action": {
+          "from": "Introduced in the Senate, Referred to Senate Community and Urban Affairs Committee",
+          "to": "Reported from Senate Committee, 2nd Reading"
+        },
+        "last_action_date": {
+          "from": "10/5/2026",
+          "to": "11/30/2026"
+        },
+        "committee_votes": {
+          "from": [],
+          "to": [
+            {
+              "House": "SCU",
+              "Agenda_Date": "11/30/2026",
+              "Action": "r/favorably",
+              "Votes_Yes": 3,
+              "Votes_No": 0,
+              "Not_Voting": 0,
+              "Abstains": 2,
+              "Vote_Type": "Roll Call",
+              "Agenda_Date_for_Votes": "2026-11-30T10:00:00.000Z",
+              "Agenda_Type": "M",
+              "Agenda_Sequence": 0
+            }
+          ]
+        },
+        "committee_roll_calls": {
+          "from": [],
+          "to": [
+            {
+              "FullName": "Singleton, Troy",
+              "Vote": "Yes",
+              "Position": "(C)",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SCU",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Stack, Brian P.",
+              "Vote": "Yes",
+              "Position": "(V)",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SCU",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Amato, Carmen F.",
+              "Vote": "Abstain",
+              "Position": "",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SCU",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Schepisi, Holly T.",
+              "Vote": "Abstain",
+              "Position": "",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SCU",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Wimberly, Benjie E.",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SCU",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bill_id": "S4801",
+      "changes": {
+        "content_hash": {
+          "from": "4ebcfa035584555673d57279f51efff6",
+          "to": "72aa7683eb100b8d7f495d8e03cdbf78"
+        },
+        "committee": {
+          "from": "Education",
+          "to": "Budget and Appropriations"
+        },
+        "current_status": {
+          "from": "SED",
+          "to": "SBA"
+        },
+        "fiscal_note": {
+          "from": null,
+          "to": "This bill has been certified by OLS for a fiscal note."
+        },
+        "identical_bill": {
+          "from": null,
+          "to": "A5701"
+        },
+        "history": {
+          "from": [
+            {
+              "ActionDate": "10/8/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Education Committee"
+            }
+          ],
+          "to": [
+            {
+              "ActionDate": "10/8/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Education Committee"
+            },
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Reported from Senate Committee with Amendments, 2nd Reading"
+            },
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Referred to Senate Budget and Appropriations Committee"
+            }
+          ]
+        },
+        "last_action": {
+          "from": "Introduced in the Senate, Referred to Senate Education Committee",
+          "to": "Referred to Senate Budget and Appropriations Committee"
+        },
+        "last_action_date": {
+          "from": "10/8/2026",
+          "to": "11/30/2026"
+        },
+        "documents": {
+          "from": [],
+          "to": [
+            {
+              "Description": "Introduced",
+              "DocumentComment": "",
+              "Number_Of_Pages": 15,
+              "HTML_Link": "/Bills/2026/S5000/4801_I1.HTM",
+              "PDFLink": "/Bills/2026/S5000/4801_I1.PDF"
+            }
+          ]
+        },
+        "committee_votes": {
+          "from": [],
+          "to": [
+            {
+              "House": "SED",
+              "Agenda_Date": "11/30/2026",
+              "Action": "r/Sca",
+              "Votes_Yes": 3,
+              "Votes_No": 0,
+              "Not_Voting": 0,
+              "Abstains": 2,
+              "Vote_Type": "Roll Call",
+              "Agenda_Date_for_Votes": "2026-11-30T10:00:00.000Z",
+              "Agenda_Type": "M",
+              "Agenda_Sequence": 0
+            }
+          ]
+        },
+        "committee_roll_calls": {
+          "from": [],
+          "to": [
+            {
+              "FullName": "Gopal, Vin",
+              "Vote": "Yes",
+              "Position": "(C)",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SED",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Turner, Shirley K.",
+              "Vote": "Yes",
+              "Position": "(V)",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SED",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Corrado, Kristin M.",
+              "Vote": "Abstain",
+              "Position": "",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SED",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Henry, Owen",
+              "Vote": "Abstain",
+              "Position": "",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SED",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "McKnight, Angela V.",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SED",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bill_id": "S4966",
+      "changes": {
+        "content_hash": {
+          "from": "83ab822392f7515ebeb4a48e7a57970d",
+          "to": "3f4485913a942eb022f71f28c73eae88"
+        },
+        "committee": {
+          "from": "Transportation",
+          "to": "2nd Reading in the Senate"
+        },
+        "current_status": {
+          "from": "STR",
+          "to": "2RS"
+        },
+        "history": {
+          "from": [
+            {
+              "ActionDate": "11/23/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Transportation Committee"
+            }
+          ],
+          "to": [
+            {
+              "ActionDate": "11/23/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Transportation Committee"
+            },
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Reported from Senate Committee, 2nd Reading"
+            }
+          ]
+        },
+        "last_action": {
+          "from": "Introduced in the Senate, Referred to Senate Transportation Committee",
+          "to": "Reported from Senate Committee, 2nd Reading"
+        },
+        "last_action_date": {
+          "from": "11/23/2026",
+          "to": "11/30/2026"
+        },
+        "documents": {
+          "from": [],
+          "to": [
+            {
+              "Description": "Introduced",
+              "DocumentComment": "",
+              "Number_Of_Pages": 10,
+              "HTML_Link": "/Bills/2026/S5000/4966_I1.HTM",
+              "PDFLink": "/Bills/2026/S5000/4966_I1.PDF"
+            }
+          ]
+        },
+        "committee_votes": {
+          "from": [],
+          "to": [
+            {
+              "House": "STR",
+              "Agenda_Date": "11/30/2026",
+              "Action": "r/favorably",
+              "Votes_Yes": 6,
+              "Votes_No": 0,
+              "Not_Voting": 0,
+              "Abstains": 0,
+              "Vote_Type": "Roll Call",
+              "Agenda_Date_for_Votes": "2026-11-30T11:00:00.000Z",
+              "Agenda_Type": "M",
+              "Agenda_Sequence": 0
+            }
+          ]
+        },
+        "committee_roll_calls": {
+          "from": [],
+          "to": [
+            {
+              "FullName": "Diegnan, Patrick J.",
+              "Vote": "Yes",
+              "Position": "(C)",
+              "AgendaDate": "2026-11-30T11:00:00.000Z",
+              "CommitteeHouse": "STR",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Mukherji, Raj",
+              "Vote": "Yes",
+              "Position": "(V)",
+              "AgendaDate": "2026-11-30T11:00:00.000Z",
+              "CommitteeHouse": "STR",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Burzichelli, John J.",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T11:00:00.000Z",
+              "CommitteeHouse": "STR",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Holzapfel, James W.",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T11:00:00.000Z",
+              "CommitteeHouse": "STR",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Timberlake, Britnee N.",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T11:00:00.000Z",
+              "CommitteeHouse": "STR",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Tiver, Latham",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T11:00:00.000Z",
+              "CommitteeHouse": "STR",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bill_id": "S4967",
+      "changes": {
+        "content_hash": {
+          "from": "d41d8cd98f00b204e9800998ecf8427e",
+          "to": "1be3222b5e62e1c4bd1991117849e267"
+        },
+        "committee": {
+          "from": "",
+          "to": "Economic Growth"
+        },
+        "current_status": {
+          "from": null,
+          "to": "SEG"
+        },
+        "history": {
+          "from": [],
+          "to": [
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Economic Growth Committee"
+            }
+          ]
+        },
+        "last_action": {
+          "from": null,
+          "to": "Introduced in the Senate, Referred to Senate Economic Growth Committee"
+        },
+        "last_action_date": {
+          "from": null,
+          "to": "11/30/2026"
+        }
+      }
+    },
+    {
+      "bill_id": "S4968",
+      "changes": {
+        "content_hash": {
+          "from": "d41d8cd98f00b204e9800998ecf8427e",
+          "to": "a5b6953c4a1e510947434bf453e07dc0"
+        },
+        "committee": {
+          "from": "",
+          "to": "Law and Public Safety"
+        },
+        "current_status": {
+          "from": null,
+          "to": "SLP"
+        },
+        "history": {
+          "from": [],
+          "to": [
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Law and Public Safety Committee"
+            }
+          ]
+        },
+        "last_action": {
+          "from": null,
+          "to": "Introduced in the Senate, Referred to Senate Law and Public Safety Committee"
+        },
+        "last_action_date": {
+          "from": null,
+          "to": "11/30/2026"
+        }
+      }
+    },
+    {
+      "bill_id": "S4969",
+      "changes": {
+        "content_hash": {
+          "from": "d41d8cd98f00b204e9800998ecf8427e",
+          "to": "cec38655ee305aa9738b83cacd4a17a4"
+        },
+        "committee": {
+          "from": "",
+          "to": "Judiciary"
+        },
+        "current_status": {
+          "from": null,
+          "to": "SJU"
+        },
+        "fiscal_note": {
+          "from": null,
+          "to": "This bill has not been certified by OLS for a fiscal note."
+        },
+        "history": {
+          "from": [],
+          "to": [
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Judiciary Committee"
+            }
+          ]
+        },
+        "last_action": {
+          "from": null,
+          "to": "Introduced in the Senate, Referred to Senate Judiciary Committee"
+        },
+        "last_action_date": {
+          "from": null,
+          "to": "11/30/2026"
+        }
+      }
+    },
+    {
+      "bill_id": "S4970",
+      "changes": {
+        "content_hash": {
+          "from": "d41d8cd98f00b204e9800998ecf8427e",
+          "to": "920e889bbea660f804935d611436f868"
+        },
+        "committee": {
+          "from": "",
+          "to": "State Government, Wagering, Tourism & Historic Preservation"
+        },
+        "current_status": {
+          "from": null,
+          "to": "SSG"
+        },
+        "history": {
+          "from": [],
+          "to": [
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate State Government, Wagering, Tourism & Historic Preservation Committee"
+            }
+          ]
+        },
+        "last_action": {
+          "from": null,
+          "to": "Introduced in the Senate, Referred to Senate State Government, Wagering, Tourism & Historic Preservation Committee"
+        },
+        "last_action_date": {
+          "from": null,
+          "to": "11/30/2026"
+        },
+        "cosponsors": {
+          "from": [],
+          "to": [
+            {
+              "Full_Name": "Corrado, Kristin M.",
+              "SponsorDescription": " as Co-Sponsor",
+              "BioLink": "/legislative-roster/392/senator-corrado"
+            },
+            {
+              "Full_Name": "Amato, Carmen F., Jr.",
+              "SponsorDescription": " as Co-Sponsor",
+              "BioLink": "/legislative-roster/465/senator-amato"
+            }
+          ]
+        },
+        "num_prime_sponsors": {
+          "from": null,
+          "to": 2
+        }
+      }
+    },
+    {
+      "bill_id": "S4971",
+      "changes": {
+        "content_hash": {
+          "from": "d41d8cd98f00b204e9800998ecf8427e",
+          "to": "920e889bbea660f804935d611436f868"
+        },
+        "committee": {
+          "from": "",
+          "to": "State Government, Wagering, Tourism & Historic Preservation"
+        },
+        "current_status": {
+          "from": null,
+          "to": "SSG"
+        },
+        "history": {
+          "from": [],
+          "to": [
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate State Government, Wagering, Tourism & Historic Preservation Committee"
+            }
+          ]
+        },
+        "last_action": {
+          "from": null,
+          "to": "Introduced in the Senate, Referred to Senate State Government, Wagering, Tourism & Historic Preservation Committee"
+        },
+        "last_action_date": {
+          "from": null,
+          "to": "11/30/2026"
+        },
+        "cosponsors": {
+          "from": [],
+          "to": [
+            {
+              "Full_Name": "Corrado, Kristin M.",
+              "SponsorDescription": " as Co-Sponsor",
+              "BioLink": "/legislative-roster/392/senator-corrado"
+            },
+            {
+              "Full_Name": "Amato, Carmen F., Jr.",
+              "SponsorDescription": " as Co-Sponsor",
+              "BioLink": "/legislative-roster/465/senator-amato"
+            }
+          ]
+        },
+        "num_prime_sponsors": {
+          "from": null,
+          "to": 2
+        }
+      }
+    },
+    {
+      "bill_id": "S4972",
+      "changes": {
+        "content_hash": {
+          "from": "d41d8cd98f00b204e9800998ecf8427e",
+          "to": "920e889bbea660f804935d611436f868"
+        },
+        "committee": {
+          "from": "",
+          "to": "State Government, Wagering, Tourism & Historic Preservation"
+        },
+        "current_status": {
+          "from": null,
+          "to": "SSG"
+        },
+        "history": {
+          "from": [],
+          "to": [
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate State Government, Wagering, Tourism & Historic Preservation Committee"
+            }
+          ]
+        },
+        "last_action": {
+          "from": null,
+          "to": "Introduced in the Senate, Referred to Senate State Government, Wagering, Tourism & Historic Preservation Committee"
+        },
+        "last_action_date": {
+          "from": null,
+          "to": "11/30/2026"
+        },
+        "cosponsors": {
+          "from": [],
+          "to": [
+            {
+              "Full_Name": "Corrado, Kristin M.",
+              "SponsorDescription": " as Co-Sponsor",
+              "BioLink": "/legislative-roster/392/senator-corrado"
+            },
+            {
+              "Full_Name": "Amato, Carmen F., Jr.",
+              "SponsorDescription": " as Co-Sponsor",
+              "BioLink": "/legislative-roster/465/senator-amato"
+            },
+            {
+              "Full_Name": "Greenstein, Linda R.",
+              "SponsorDescription": " as Co-Sponsor",
+              "BioLink": "/legislative-roster/329/senator-greenstein"
+            }
+          ]
+        },
+        "num_prime_sponsors": {
+          "from": null,
+          "to": 2
+        }
+      }
+    },
+    {
+      "bill_id": "S4973",
+      "changes": {
+        "content_hash": {
+          "from": "d41d8cd98f00b204e9800998ecf8427e",
+          "to": "920e889bbea660f804935d611436f868"
+        },
+        "committee": {
+          "from": "",
+          "to": "State Government, Wagering, Tourism & Historic Preservation"
+        },
+        "current_status": {
+          "from": null,
+          "to": "SSG"
+        },
+        "history": {
+          "from": [],
+          "to": [
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate State Government, Wagering, Tourism & Historic Preservation Committee"
+            }
+          ]
+        },
+        "last_action": {
+          "from": null,
+          "to": "Introduced in the Senate, Referred to Senate State Government, Wagering, Tourism & Historic Preservation Committee"
+        },
+        "last_action_date": {
+          "from": null,
+          "to": "11/30/2026"
+        },
+        "cosponsors": {
+          "from": [],
+          "to": [
+            {
+              "Full_Name": "Corrado, Kristin M.",
+              "SponsorDescription": " as Co-Sponsor",
+              "BioLink": "/legislative-roster/392/senator-corrado"
+            },
+            {
+              "Full_Name": "Amato, Carmen F., Jr.",
+              "SponsorDescription": " as Co-Sponsor",
+              "BioLink": "/legislative-roster/465/senator-amato"
+            }
+          ]
+        },
+        "num_prime_sponsors": {
+          "from": null,
+          "to": 2
+        }
+      }
+    },
+    {
+      "bill_id": "S4974",
+      "changes": {
+        "content_hash": {
+          "from": "d41d8cd98f00b204e9800998ecf8427e",
+          "to": "2f57462f2ec59d478b2b97804b3dc4b2"
+        },
+        "committee": {
+          "from": "",
+          "to": "Transportation"
+        },
+        "current_status": {
+          "from": null,
+          "to": "STR"
+        },
+        "fiscal_note": {
+          "from": null,
+          "to": "This bill has not been certified by OLS for a fiscal note."
+        },
+        "history": {
+          "from": [],
+          "to": [
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Transportation Committee"
+            }
+          ]
+        },
+        "last_action": {
+          "from": null,
+          "to": "Introduced in the Senate, Referred to Senate Transportation Committee"
+        },
+        "last_action_date": {
+          "from": null,
+          "to": "11/30/2026"
+        },
+        "cosponsors": {
+          "from": [],
+          "to": [
+            {
+              "Full_Name": "Space, Parker",
+              "SponsorDescription": " as Co-Sponsor",
+              "BioLink": "/legislative-roster/473/senator-space"
+            }
+          ]
+        },
+        "num_prime_sponsors": {
+          "from": null,
+          "to": 1
+        }
+      }
+    },
+    {
+      "bill_id": "S4975",
+      "changes": {
+        "content_hash": {
+          "from": "d41d8cd98f00b204e9800998ecf8427e",
+          "to": "7dc0a1a48790984a5af4c1fb6225541a"
+        },
+        "committee": {
+          "from": "",
+          "to": "Education"
+        },
+        "current_status": {
+          "from": null,
+          "to": "SED"
+        },
+        "fiscal_note": {
+          "from": null,
+          "to": "This bill has not been certified by OLS for a fiscal note."
+        },
+        "history": {
+          "from": [],
+          "to": [
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Education Committee"
+            }
+          ]
+        },
+        "last_action": {
+          "from": null,
+          "to": "Introduced in the Senate, Referred to Senate Education Committee"
+        },
+        "last_action_date": {
+          "from": null,
+          "to": "11/30/2026"
+        }
+      }
+    },
+    {
+      "bill_id": "S4976",
+      "changes": {
+        "content_hash": {
+          "from": "d41d8cd98f00b204e9800998ecf8427e",
+          "to": "a5b6953c4a1e510947434bf453e07dc0"
+        },
+        "committee": {
+          "from": "",
+          "to": "Law and Public Safety"
+        },
+        "current_status": {
+          "from": null,
+          "to": "SLP"
+        },
+        "fiscal_note": {
+          "from": null,
+          "to": "This bill has not been certified by OLS for a fiscal note."
+        },
+        "history": {
+          "from": [],
+          "to": [
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Law and Public Safety Committee"
+            }
+          ]
+        },
+        "last_action": {
+          "from": null,
+          "to": "Introduced in the Senate, Referred to Senate Law and Public Safety Committee"
+        },
+        "last_action_date": {
+          "from": null,
+          "to": "11/30/2026"
+        }
+      }
+    },
+    {
+      "bill_id": "S4977",
+      "changes": {
+        "content_hash": {
+          "from": "d41d8cd98f00b204e9800998ecf8427e",
+          "to": "72bbf2f7711e419b67f2a09b8207d72d"
+        },
+        "committee": {
+          "from": "",
+          "to": "Budget and Appropriations"
+        },
+        "current_status": {
+          "from": null,
+          "to": "SBA"
+        },
+        "history": {
+          "from": [],
+          "to": [
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Budget and Appropriations Committee"
+            }
+          ]
+        },
+        "last_action": {
+          "from": null,
+          "to": "Introduced in the Senate, Referred to Senate Budget and Appropriations Committee"
+        },
+        "last_action_date": {
+          "from": null,
+          "to": "11/30/2026"
+        }
+      }
+    },
+    {
+      "bill_id": "S4978",
+      "changes": {
+        "content_hash": {
+          "from": "d41d8cd98f00b204e9800998ecf8427e",
+          "to": "b29d288a723caafc472435e17d07e6e7"
+        },
+        "committee": {
+          "from": "",
+          "to": "Commerce"
+        },
+        "current_status": {
+          "from": null,
+          "to": "SCM"
+        },
+        "history": {
+          "from": [],
+          "to": [
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Commerce Committee"
+            }
+          ]
+        },
+        "last_action": {
+          "from": null,
+          "to": "Introduced in the Senate, Referred to Senate Commerce Committee"
+        },
+        "last_action_date": {
+          "from": null,
+          "to": "11/30/2026"
+        }
+      }
+    },
+    {
+      "bill_id": "S4979",
+      "changes": {
+        "content_hash": {
+          "from": "d41d8cd98f00b204e9800998ecf8427e",
+          "to": "7dc0a1a48790984a5af4c1fb6225541a"
+        },
+        "committee": {
+          "from": "",
+          "to": "Education"
+        },
+        "current_status": {
+          "from": null,
+          "to": "SED"
+        },
+        "fiscal_note": {
+          "from": null,
+          "to": "This bill has not been certified by OLS for a fiscal note."
+        },
+        "history": {
+          "from": [],
+          "to": [
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Education Committee"
+            }
+          ]
+        },
+        "last_action": {
+          "from": null,
+          "to": "Introduced in the Senate, Referred to Senate Education Committee"
+        },
+        "last_action_date": {
+          "from": null,
+          "to": "11/30/2026"
+        }
+      }
+    },
+    {
+      "bill_id": "S4980",
+      "changes": {
+        "content_hash": {
+          "from": "d41d8cd98f00b204e9800998ecf8427e",
+          "to": "faff0d46eb10c4a54488344e656b83c5"
+        },
+        "committee": {
+          "from": "",
+          "to": "Environment and Energy"
+        },
+        "current_status": {
+          "from": null,
+          "to": "SEN"
+        },
+        "fiscal_note": {
+          "from": null,
+          "to": "This bill has been certified by OLS for a fiscal note."
+        },
+        "history": {
+          "from": [],
+          "to": [
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Environment and Energy Committee"
+            }
+          ]
+        },
+        "last_action": {
+          "from": null,
+          "to": "Introduced in the Senate, Referred to Senate Environment and Energy Committee"
+        },
+        "last_action_date": {
+          "from": null,
+          "to": "11/30/2026"
+        }
+      }
+    },
+    {
+      "bill_id": "S4981",
+      "changes": {
+        "content_hash": {
+          "from": "d41d8cd98f00b204e9800998ecf8427e",
+          "to": "a5b6953c4a1e510947434bf453e07dc0"
+        },
+        "committee": {
+          "from": "",
+          "to": "Law and Public Safety"
+        },
+        "current_status": {
+          "from": null,
+          "to": "SLP"
+        },
+        "history": {
+          "from": [],
+          "to": [
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Law and Public Safety Committee"
+            }
+          ]
+        },
+        "last_action": {
+          "from": null,
+          "to": "Introduced in the Senate, Referred to Senate Law and Public Safety Committee"
+        },
+        "last_action_date": {
+          "from": null,
+          "to": "11/30/2026"
+        }
+      }
+    },
+    {
+      "bill_id": "S4982",
+      "changes": {
+        "content_hash": {
+          "from": "d41d8cd98f00b204e9800998ecf8427e",
+          "to": "7dc0a1a48790984a5af4c1fb6225541a"
+        },
+        "committee": {
+          "from": "",
+          "to": "Education"
+        },
+        "current_status": {
+          "from": null,
+          "to": "SED"
+        },
+        "history": {
+          "from": [],
+          "to": [
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Education Committee"
+            }
+          ]
+        },
+        "last_action": {
+          "from": null,
+          "to": "Introduced in the Senate, Referred to Senate Education Committee"
+        },
+        "last_action_date": {
+          "from": null,
+          "to": "11/30/2026"
+        }
+      }
+    },
+    {
+      "bill_id": "S4983",
+      "changes": {
+        "content_hash": {
+          "from": "d41d8cd98f00b204e9800998ecf8427e",
+          "to": "2e86a1cc045aa11ffa1eaf190936ad96"
+        },
+        "committee": {
+          "from": "",
+          "to": "Higher Education"
+        },
+        "current_status": {
+          "from": null,
+          "to": "SHI"
+        },
+        "fiscal_note": {
+          "from": null,
+          "to": "This bill has been certified by OLS for a fiscal note."
+        },
+        "history": {
+          "from": [],
+          "to": [
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Higher Education Committee"
+            }
+          ]
+        },
+        "last_action": {
+          "from": null,
+          "to": "Introduced in the Senate, Referred to Senate Higher Education Committee"
+        },
+        "last_action_date": {
+          "from": null,
+          "to": "11/30/2026"
+        }
+      }
+    },
+    {
+      "bill_id": "S4984",
+      "changes": {
+        "content_hash": {
+          "from": "d41d8cd98f00b204e9800998ecf8427e",
+          "to": "2e86a1cc045aa11ffa1eaf190936ad96"
+        },
+        "committee": {
+          "from": "",
+          "to": "Higher Education"
+        },
+        "current_status": {
+          "from": null,
+          "to": "SHI"
+        },
+        "fiscal_note": {
+          "from": null,
+          "to": "This bill has been certified by OLS for a fiscal note."
+        },
+        "history": {
+          "from": [],
+          "to": [
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Higher Education Committee"
+            }
+          ]
+        },
+        "last_action": {
+          "from": null,
+          "to": "Introduced in the Senate, Referred to Senate Higher Education Committee"
+        },
+        "last_action_date": {
+          "from": null,
+          "to": "11/30/2026"
+        }
+      }
+    },
+    {
+      "bill_id": "S4985",
+      "changes": {
+        "content_hash": {
+          "from": "d41d8cd98f00b204e9800998ecf8427e",
+          "to": "11d5a87167910e020e055aacb6fc152e"
+        },
+        "committee": {
+          "from": "",
+          "to": "Health, Human Services and Senior Citizens"
+        },
+        "current_status": {
+          "from": null,
+          "to": "SHH"
+        },
+        "fiscal_note": {
+          "from": null,
+          "to": "This bill has been certified by OLS for a fiscal note."
+        },
+        "history": {
+          "from": [],
+          "to": [
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Health, Human Services and Senior Citizens Committee"
+            }
+          ]
+        },
+        "last_action": {
+          "from": null,
+          "to": "Introduced in the Senate, Referred to Senate Health, Human Services and Senior Citizens Committee"
+        },
+        "last_action_date": {
+          "from": null,
+          "to": "11/30/2026"
+        }
+      }
+    },
+    {
+      "bill_id": "S4986",
+      "changes": {
+        "content_hash": {
+          "from": "d41d8cd98f00b204e9800998ecf8427e",
+          "to": "a5b6953c4a1e510947434bf453e07dc0"
+        },
+        "committee": {
+          "from": "",
+          "to": "Law and Public Safety"
+        },
+        "current_status": {
+          "from": null,
+          "to": "SLP"
+        },
+        "fiscal_note": {
+          "from": null,
+          "to": "This bill has not been certified by OLS for a fiscal note."
+        },
+        "history": {
+          "from": [],
+          "to": [
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Law and Public Safety Committee"
+            }
+          ]
+        },
+        "last_action": {
+          "from": null,
+          "to": "Introduced in the Senate, Referred to Senate Law and Public Safety Committee"
+        },
+        "last_action_date": {
+          "from": null,
+          "to": "11/30/2026"
+        }
+      }
+    },
+    {
+      "bill_id": "S4987",
+      "changes": {
+        "content_hash": {
+          "from": "d41d8cd98f00b204e9800998ecf8427e",
+          "to": "11d5a87167910e020e055aacb6fc152e"
+        },
+        "committee": {
+          "from": "",
+          "to": "Health, Human Services and Senior Citizens"
+        },
+        "current_status": {
+          "from": null,
+          "to": "SHH"
+        },
+        "fiscal_note": {
+          "from": null,
+          "to": "This bill has been certified by OLS for a fiscal note."
+        },
+        "history": {
+          "from": [],
+          "to": [
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Health, Human Services and Senior Citizens Committee"
+            }
+          ]
+        },
+        "last_action": {
+          "from": null,
+          "to": "Introduced in the Senate, Referred to Senate Health, Human Services and Senior Citizens Committee"
+        },
+        "last_action_date": {
+          "from": null,
+          "to": "11/30/2026"
+        }
+      }
+    },
+    {
+      "bill_id": "S4988",
+      "changes": {
+        "content_hash": {
+          "from": "d41d8cd98f00b204e9800998ecf8427e",
+          "to": "11d5a87167910e020e055aacb6fc152e"
+        },
+        "committee": {
+          "from": "",
+          "to": "Health, Human Services and Senior Citizens"
+        },
+        "current_status": {
+          "from": null,
+          "to": "SHH"
+        },
+        "fiscal_note": {
+          "from": null,
+          "to": "This bill has been certified by OLS for a fiscal note."
+        },
+        "history": {
+          "from": [],
+          "to": [
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Health, Human Services and Senior Citizens Committee"
+            }
+          ]
+        },
+        "last_action": {
+          "from": null,
+          "to": "Introduced in the Senate, Referred to Senate Health, Human Services and Senior Citizens Committee"
+        },
+        "last_action_date": {
+          "from": null,
+          "to": "11/30/2026"
+        }
+      }
+    },
+    {
+      "bill_id": "S4989",
+      "changes": {
+        "content_hash": {
+          "from": "d41d8cd98f00b204e9800998ecf8427e",
+          "to": "7dc0a1a48790984a5af4c1fb6225541a"
+        },
+        "committee": {
+          "from": "",
+          "to": "Education"
+        },
+        "current_status": {
+          "from": null,
+          "to": "SED"
+        },
+        "fiscal_note": {
+          "from": null,
+          "to": "This bill has not been certified by OLS for a fiscal note."
+        },
+        "history": {
+          "from": [],
+          "to": [
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Education Committee"
+            }
+          ]
+        },
+        "last_action": {
+          "from": null,
+          "to": "Introduced in the Senate, Referred to Senate Education Committee"
+        },
+        "last_action_date": {
+          "from": null,
+          "to": "11/30/2026"
+        },
+        "prime_sponsors": {
+          "from": [
+            {
+              "Full_Name": "Wimberly, Benjie E.",
+              "SponsorDescription": " as Primary Sponsor",
+              "BioLink": "/legislative-roster/499/senator-wimberly"
+            }
+          ],
+          "to": [
+            {
+              "Full_Name": "Wimberly, Benjie E.",
+              "SponsorDescription": " as Primary Sponsor",
+              "BioLink": "/legislative-roster/499/senator-wimberly"
+            },
+            {
+              "Full_Name": "Greenstein, Linda R.",
+              "SponsorDescription": " as Primary Sponsor",
+              "BioLink": "/legislative-roster/329/senator-greenstein"
+            }
+          ]
+        },
+        "num_prime_sponsors": {
+          "from": null,
+          "to": 2
+        }
+      }
+    },
+    {
+      "bill_id": "S4990",
+      "changes": {
+        "content_hash": {
+          "from": "d41d8cd98f00b204e9800998ecf8427e",
+          "to": "44a036c556d54ab5fa78bf4943934c35"
+        },
+        "committee": {
+          "from": "",
+          "to": "Community and Urban Affairs"
+        },
+        "current_status": {
+          "from": null,
+          "to": "SCU"
+        },
+        "fiscal_note": {
+          "from": null,
+          "to": "This bill has not been certified by OLS for a fiscal note."
+        },
+        "history": {
+          "from": [],
+          "to": [
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Community and Urban Affairs Committee"
+            }
+          ]
+        },
+        "last_action": {
+          "from": null,
+          "to": "Introduced in the Senate, Referred to Senate Community and Urban Affairs Committee"
+        },
+        "last_action_date": {
+          "from": null,
+          "to": "11/30/2026"
+        }
+      }
+    },
+    {
+      "bill_id": "S4991",
+      "changes": {
+        "content_hash": {
+          "from": "d41d8cd98f00b204e9800998ecf8427e",
+          "to": "44a036c556d54ab5fa78bf4943934c35"
+        },
+        "committee": {
+          "from": "",
+          "to": "Community and Urban Affairs"
+        },
+        "current_status": {
+          "from": null,
+          "to": "SCU"
+        },
+        "fiscal_note": {
+          "from": null,
+          "to": "This bill has been certified by OLS for a fiscal note."
+        },
+        "history": {
+          "from": [],
+          "to": [
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Community and Urban Affairs Committee"
+            }
+          ]
+        },
+        "last_action": {
+          "from": null,
+          "to": "Introduced in the Senate, Referred to Senate Community and Urban Affairs Committee"
+        },
+        "last_action_date": {
+          "from": null,
+          "to": "11/30/2026"
+        }
+      }
+    },
+    {
+      "bill_id": "S4992",
+      "changes": {
+        "content_hash": {
+          "from": "d41d8cd98f00b204e9800998ecf8427e",
+          "to": "2e86a1cc045aa11ffa1eaf190936ad96"
+        },
+        "committee": {
+          "from": "",
+          "to": "Higher Education"
+        },
+        "current_status": {
+          "from": null,
+          "to": "SHI"
+        },
+        "fiscal_note": {
+          "from": null,
+          "to": "This bill has not been certified by OLS for a fiscal note."
+        },
+        "history": {
+          "from": [],
+          "to": [
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Higher Education Committee"
+            }
+          ]
+        },
+        "last_action": {
+          "from": null,
+          "to": "Introduced in the Senate, Referred to Senate Higher Education Committee"
+        },
+        "last_action_date": {
+          "from": null,
+          "to": "11/30/2026"
+        }
+      }
+    },
+    {
+      "bill_id": "S4993",
+      "changes": {
+        "content_hash": {
+          "from": "d41d8cd98f00b204e9800998ecf8427e",
+          "to": "2f57462f2ec59d478b2b97804b3dc4b2"
+        },
+        "committee": {
+          "from": "",
+          "to": "Transportation"
+        },
+        "current_status": {
+          "from": null,
+          "to": "STR"
+        },
+        "history": {
+          "from": [],
+          "to": [
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Transportation Committee"
+            }
+          ]
+        },
+        "last_action": {
+          "from": null,
+          "to": "Introduced in the Senate, Referred to Senate Transportation Committee"
+        },
+        "last_action_date": {
+          "from": null,
+          "to": "11/30/2026"
+        }
+      }
+    },
+    {
+      "bill_id": "S4994",
+      "changes": {
+        "content_hash": {
+          "from": "d41d8cd98f00b204e9800998ecf8427e",
+          "to": "b29d288a723caafc472435e17d07e6e7"
+        },
+        "committee": {
+          "from": "",
+          "to": "Commerce"
+        },
+        "current_status": {
+          "from": null,
+          "to": "SCM"
+        },
+        "history": {
+          "from": [],
+          "to": [
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Commerce Committee"
+            }
+          ]
+        },
+        "last_action": {
+          "from": null,
+          "to": "Introduced in the Senate, Referred to Senate Commerce Committee"
+        },
+        "last_action_date": {
+          "from": null,
+          "to": "11/30/2026"
+        }
+      }
+    },
+    {
+      "bill_id": "S4995",
+      "changes": {
+        "content_hash": {
+          "from": "d41d8cd98f00b204e9800998ecf8427e",
+          "to": "a5b6953c4a1e510947434bf453e07dc0"
+        },
+        "committee": {
+          "from": "",
+          "to": "Law and Public Safety"
+        },
+        "current_status": {
+          "from": null,
+          "to": "SLP"
+        },
+        "history": {
+          "from": [],
+          "to": [
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Law and Public Safety Committee"
+            }
+          ]
+        },
+        "last_action": {
+          "from": null,
+          "to": "Introduced in the Senate, Referred to Senate Law and Public Safety Committee"
+        },
+        "last_action_date": {
+          "from": null,
+          "to": "11/30/2026"
+        }
+      }
+    },
+    {
+      "bill_id": "S4996",
+      "changes": {
+        "content_hash": {
+          "from": "d41d8cd98f00b204e9800998ecf8427e",
+          "to": "920e889bbea660f804935d611436f868"
+        },
+        "committee": {
+          "from": "",
+          "to": "State Government, Wagering, Tourism & Historic Preservation"
+        },
+        "current_status": {
+          "from": null,
+          "to": "SSG"
+        },
+        "history": {
+          "from": [],
+          "to": [
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate State Government, Wagering, Tourism & Historic Preservation Committee"
+            }
+          ]
+        },
+        "last_action": {
+          "from": null,
+          "to": "Introduced in the Senate, Referred to Senate State Government, Wagering, Tourism & Historic Preservation Committee"
+        },
+        "last_action_date": {
+          "from": null,
+          "to": "11/30/2026"
+        }
+      }
+    },
+    {
+      "bill_id": "S4997",
+      "changes": {
+        "content_hash": {
+          "from": "d41d8cd98f00b204e9800998ecf8427e",
+          "to": "a5b6953c4a1e510947434bf453e07dc0"
+        },
+        "committee": {
+          "from": "",
+          "to": "Law and Public Safety"
+        },
+        "current_status": {
+          "from": null,
+          "to": "SLP"
+        },
+        "history": {
+          "from": [],
+          "to": [
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Law and Public Safety Committee"
+            }
+          ]
+        },
+        "last_action": {
+          "from": null,
+          "to": "Introduced in the Senate, Referred to Senate Law and Public Safety Committee"
+        },
+        "last_action_date": {
+          "from": null,
+          "to": "11/30/2026"
+        }
+      }
+    },
+    {
+      "bill_id": "S4998",
+      "changes": {
+        "content_hash": {
+          "from": "d41d8cd98f00b204e9800998ecf8427e",
+          "to": "cec38655ee305aa9738b83cacd4a17a4"
+        },
+        "committee": {
+          "from": "",
+          "to": "Judiciary"
+        },
+        "current_status": {
+          "from": null,
+          "to": "SJU"
+        },
+        "history": {
+          "from": [],
+          "to": [
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Judiciary Committee"
+            }
+          ]
+        },
+        "last_action": {
+          "from": null,
+          "to": "Introduced in the Senate, Referred to Senate Judiciary Committee"
+        },
+        "last_action_date": {
+          "from": null,
+          "to": "11/30/2026"
+        }
+      }
+    },
+    {
+      "bill_id": "S4999",
+      "changes": {
+        "content_hash": {
+          "from": "d41d8cd98f00b204e9800998ecf8427e",
+          "to": "1be3222b5e62e1c4bd1991117849e267"
+        },
+        "committee": {
+          "from": "",
+          "to": "Economic Growth"
+        },
+        "current_status": {
+          "from": null,
+          "to": "SEG"
+        },
+        "history": {
+          "from": [],
+          "to": [
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Economic Growth Committee"
+            }
+          ]
+        },
+        "last_action": {
+          "from": null,
+          "to": "Introduced in the Senate, Referred to Senate Economic Growth Committee"
+        },
+        "last_action_date": {
+          "from": null,
+          "to": "11/30/2026"
+        }
+      }
+    },
+    {
+      "bill_id": "S5000",
+      "changes": {
+        "content_hash": {
+          "from": "d41d8cd98f00b204e9800998ecf8427e",
+          "to": "920e889bbea660f804935d611436f868"
+        },
+        "committee": {
+          "from": "",
+          "to": "State Government, Wagering, Tourism & Historic Preservation"
+        },
+        "current_status": {
+          "from": null,
+          "to": "SSG"
+        },
+        "history": {
+          "from": [],
+          "to": [
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate State Government, Wagering, Tourism & Historic Preservation Committee"
+            }
+          ]
+        },
+        "last_action": {
+          "from": null,
+          "to": "Introduced in the Senate, Referred to Senate State Government, Wagering, Tourism & Historic Preservation Committee"
+        },
+        "last_action_date": {
+          "from": null,
+          "to": "11/30/2026"
+        }
+      }
+    },
+    {
+      "bill_id": "S5001",
+      "changes": {
+        "content_hash": {
+          "from": "d41d8cd98f00b204e9800998ecf8427e",
+          "to": "a5b6953c4a1e510947434bf453e07dc0"
+        },
+        "committee": {
+          "from": "",
+          "to": "Law and Public Safety"
+        },
+        "current_status": {
+          "from": null,
+          "to": "SLP"
+        },
+        "history": {
+          "from": [],
+          "to": [
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Law and Public Safety Committee"
+            }
+          ]
+        },
+        "last_action": {
+          "from": null,
+          "to": "Introduced in the Senate, Referred to Senate Law and Public Safety Committee"
+        },
+        "last_action_date": {
+          "from": null,
+          "to": "11/30/2026"
+        }
+      }
+    },
+    {
+      "bill_id": "S5002",
+      "changes": {
+        "content_hash": {
+          "from": "d41d8cd98f00b204e9800998ecf8427e",
+          "to": "44a036c556d54ab5fa78bf4943934c35"
+        },
+        "committee": {
+          "from": "",
+          "to": "Community and Urban Affairs"
+        },
+        "current_status": {
+          "from": null,
+          "to": "SCU"
+        },
+        "history": {
+          "from": [],
+          "to": [
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Community and Urban Affairs Committee"
+            }
+          ]
+        },
+        "last_action": {
+          "from": null,
+          "to": "Introduced in the Senate, Referred to Senate Community and Urban Affairs Committee"
+        },
+        "last_action_date": {
+          "from": null,
+          "to": "11/30/2026"
+        }
+      }
+    },
+    {
+      "bill_id": "S5004",
+      "changes": {
+        "content_hash": {
+          "from": "d41d8cd98f00b204e9800998ecf8427e",
+          "to": "44a036c556d54ab5fa78bf4943934c35"
+        },
+        "committee": {
+          "from": "",
+          "to": "Community and Urban Affairs"
+        },
+        "current_status": {
+          "from": null,
+          "to": "SCU"
+        },
+        "fiscal_note": {
+          "from": null,
+          "to": "This bill has been certified by OLS for a fiscal note."
+        },
+        "history": {
+          "from": [],
+          "to": [
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Community and Urban Affairs Committee"
+            }
+          ]
+        },
+        "last_action": {
+          "from": null,
+          "to": "Introduced in the Senate, Referred to Senate Community and Urban Affairs Committee"
+        },
+        "last_action_date": {
+          "from": null,
+          "to": "11/30/2026"
+        }
+      }
+    },
+    {
+      "bill_id": "S5005",
+      "changes": {
+        "content_hash": {
+          "from": "d41d8cd98f00b204e9800998ecf8427e",
+          "to": "44a036c556d54ab5fa78bf4943934c35"
+        },
+        "committee": {
+          "from": "",
+          "to": "Community and Urban Affairs"
+        },
+        "current_status": {
+          "from": null,
+          "to": "SCU"
+        },
+        "fiscal_note": {
+          "from": null,
+          "to": "This bill has been certified by OLS for a fiscal note."
+        },
+        "history": {
+          "from": [],
+          "to": [
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Community and Urban Affairs Committee"
+            }
+          ]
+        },
+        "last_action": {
+          "from": null,
+          "to": "Introduced in the Senate, Referred to Senate Community and Urban Affairs Committee"
+        },
+        "last_action_date": {
+          "from": null,
+          "to": "11/30/2026"
+        }
+      }
+    },
+    {
+      "bill_id": "S5006",
+      "changes": {
+        "content_hash": {
+          "from": "d41d8cd98f00b204e9800998ecf8427e",
+          "to": "2e86a1cc045aa11ffa1eaf190936ad96"
+        },
+        "committee": {
+          "from": "",
+          "to": "Higher Education"
+        },
+        "current_status": {
+          "from": null,
+          "to": "SHI"
+        },
+        "fiscal_note": {
+          "from": null,
+          "to": "This bill has been certified by OLS for a fiscal note."
+        },
+        "history": {
+          "from": [],
+          "to": [
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Higher Education Committee"
+            }
+          ]
+        },
+        "last_action": {
+          "from": null,
+          "to": "Introduced in the Senate, Referred to Senate Higher Education Committee"
+        },
+        "last_action_date": {
+          "from": null,
+          "to": "11/30/2026"
+        }
+      }
+    },
+    {
+      "bill_id": "S5007",
+      "changes": {
+        "content_hash": {
+          "from": "d41d8cd98f00b204e9800998ecf8427e",
+          "to": "faff0d46eb10c4a54488344e656b83c5"
+        },
+        "committee": {
+          "from": "",
+          "to": "Environment and Energy"
+        },
+        "current_status": {
+          "from": null,
+          "to": "SEN"
+        },
+        "history": {
+          "from": [],
+          "to": [
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Environment and Energy Committee"
+            }
+          ]
+        },
+        "last_action": {
+          "from": null,
+          "to": "Introduced in the Senate, Referred to Senate Environment and Energy Committee"
+        },
+        "last_action_date": {
+          "from": null,
+          "to": "11/30/2026"
+        }
+      }
+    },
+    {
+      "bill_id": "S5008",
+      "changes": {
+        "content_hash": {
+          "from": "d41d8cd98f00b204e9800998ecf8427e",
+          "to": "faff0d46eb10c4a54488344e656b83c5"
+        },
+        "committee": {
+          "from": "",
+          "to": "Environment and Energy"
+        },
+        "current_status": {
+          "from": null,
+          "to": "SEN"
+        },
+        "history": {
+          "from": [],
+          "to": [
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Environment and Energy Committee"
+            }
+          ]
+        },
+        "last_action": {
+          "from": null,
+          "to": "Introduced in the Senate, Referred to Senate Environment and Energy Committee"
+        },
+        "last_action_date": {
+          "from": null,
+          "to": "11/30/2026"
+        },
+        "prime_sponsors": {
+          "from": [
+            {
+              "Full_Name": "Singleton, Troy",
+              "SponsorDescription": " as Primary Sponsor",
+              "BioLink": "/legislative-roster/395/senator-singleton"
+            }
+          ],
+          "to": [
+            {
+              "Full_Name": "Singleton, Troy",
+              "SponsorDescription": " as Primary Sponsor",
+              "BioLink": "/legislative-roster/395/senator-singleton"
+            },
+            {
+              "Full_Name": "Tiver, Latham",
+              "SponsorDescription": " as Primary Sponsor",
+              "BioLink": "/legislative-roster/464/senator-tiver"
+            }
+          ]
+        },
+        "num_prime_sponsors": {
+          "from": null,
+          "to": 2
+        }
+      }
+    },
+    {
+      "bill_id": "S5009",
+      "changes": {
+        "content_hash": {
+          "from": "d41d8cd98f00b204e9800998ecf8427e",
+          "to": "faff0d46eb10c4a54488344e656b83c5"
+        },
+        "committee": {
+          "from": "",
+          "to": "Environment and Energy"
+        },
+        "current_status": {
+          "from": null,
+          "to": "SEN"
+        },
+        "history": {
+          "from": [],
+          "to": [
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Environment and Energy Committee"
+            }
+          ]
+        },
+        "last_action": {
+          "from": null,
+          "to": "Introduced in the Senate, Referred to Senate Environment and Energy Committee"
+        },
+        "last_action_date": {
+          "from": null,
+          "to": "11/30/2026"
+        }
+      }
+    },
+    {
+      "bill_id": "S5010",
+      "changes": {
+        "content_hash": {
+          "from": "d41d8cd98f00b204e9800998ecf8427e",
+          "to": "faff0d46eb10c4a54488344e656b83c5"
+        },
+        "committee": {
+          "from": "",
+          "to": "Environment and Energy"
+        },
+        "current_status": {
+          "from": null,
+          "to": "SEN"
+        },
+        "history": {
+          "from": [],
+          "to": [
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Environment and Energy Committee"
+            }
+          ]
+        },
+        "last_action": {
+          "from": null,
+          "to": "Introduced in the Senate, Referred to Senate Environment and Energy Committee"
+        },
+        "last_action_date": {
+          "from": null,
+          "to": "11/30/2026"
+        },
+        "prime_sponsors": {
+          "from": [
+            {
+              "Full_Name": "McKnight, Angela V.",
+              "SponsorDescription": " as Primary Sponsor",
+              "BioLink": "/legislative-roster/483/senator-mcknight"
+            }
+          ],
+          "to": [
+            {
+              "Full_Name": "McKnight, Angela V.",
+              "SponsorDescription": " as Primary Sponsor",
+              "BioLink": "/legislative-roster/483/senator-mcknight"
+            },
+            {
+              "Full_Name": "Holzapfel, James W.",
+              "SponsorDescription": " as Primary Sponsor",
+              "BioLink": "/legislative-roster/334/senator-holzapfel"
+            }
+          ]
+        },
+        "num_prime_sponsors": {
+          "from": null,
+          "to": 2
+        }
+      }
+    },
+    {
+      "bill_id": "S5011",
+      "changes": {
+        "content_hash": {
+          "from": "d41d8cd98f00b204e9800998ecf8427e",
+          "to": "a5b6953c4a1e510947434bf453e07dc0"
+        },
+        "committee": {
+          "from": "",
+          "to": "Law and Public Safety"
+        },
+        "current_status": {
+          "from": null,
+          "to": "SLP"
+        },
+        "fiscal_note": {
+          "from": null,
+          "to": "This bill has not been certified by OLS for a fiscal note."
+        },
+        "history": {
+          "from": [],
+          "to": [
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Law and Public Safety Committee"
+            }
+          ]
+        },
+        "last_action": {
+          "from": null,
+          "to": "Introduced in the Senate, Referred to Senate Law and Public Safety Committee"
+        },
+        "last_action_date": {
+          "from": null,
+          "to": "11/30/2026"
+        }
+      }
+    },
+    {
+      "bill_id": "S5012",
+      "changes": {
+        "content_hash": {
+          "from": "cfa1af59207be3cdb83f15e3275512ef",
+          "to": "7e031f071ed580e7e7868283543b9ee7"
+        },
+        "committee": {
+          "from": "Education",
+          "to": "2nd Reading in the Senate"
+        },
+        "current_status": {
+          "from": "SED",
+          "to": "2RS"
+        },
+        "fiscal_note": {
+          "from": null,
+          "to": "This bill has not been certified by OLS for a fiscal note."
+        },
+        "history": {
+          "from": [
+            {
+              "ActionDate": "11/23/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Education Committee"
+            }
+          ],
+          "to": [
+            {
+              "ActionDate": "11/23/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Education Committee"
+            },
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Reported from Senate Committee, 2nd Reading"
+            }
+          ]
+        },
+        "last_action": {
+          "from": "Introduced in the Senate, Referred to Senate Education Committee",
+          "to": "Reported from Senate Committee, 2nd Reading"
+        },
+        "last_action_date": {
+          "from": "11/23/2026",
+          "to": "11/30/2026"
+        },
+        "committee_votes": {
+          "from": [],
+          "to": [
+            {
+              "House": "SED",
+              "Agenda_Date": "11/30/2026",
+              "Action": "r/favorably",
+              "Votes_Yes": 3,
+              "Votes_No": 0,
+              "Not_Voting": 0,
+              "Abstains": 2,
+              "Vote_Type": "Roll Call",
+              "Agenda_Date_for_Votes": "2026-11-30T10:00:00.000Z",
+              "Agenda_Type": "M",
+              "Agenda_Sequence": 0
+            }
+          ]
+        },
+        "committee_roll_calls": {
+          "from": [],
+          "to": [
+            {
+              "FullName": "Gopal, Vin",
+              "Vote": "Yes",
+              "Position": "(C)",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SED",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Turner, Shirley K.",
+              "Vote": "Yes",
+              "Position": "(V)",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SED",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Corrado, Kristin M.",
+              "Vote": "Abstain",
+              "Position": "",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SED",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Henry, Owen",
+              "Vote": "Abstain",
+              "Position": "",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SED",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "McKnight, Angela V.",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SED",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bill_id": "S5013",
+      "changes": {
+        "content_hash": {
+          "from": "cfa1af59207be3cdb83f15e3275512ef",
+          "to": "4a55ea7935c7f3629450149ce8e50623"
+        },
+        "committee": {
+          "from": "Education",
+          "to": "2nd Reading in the Senate"
+        },
+        "current_status": {
+          "from": "SED",
+          "to": "2RS"
+        },
+        "fiscal_note": {
+          "from": null,
+          "to": "This bill has not been certified by OLS for a fiscal note."
+        },
+        "history": {
+          "from": [
+            {
+              "ActionDate": "11/23/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Education Committee"
+            }
+          ],
+          "to": [
+            {
+              "ActionDate": "11/23/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Education Committee"
+            },
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Reported from Senate Committee with Amendments, 2nd Reading"
+            }
+          ]
+        },
+        "last_action": {
+          "from": "Introduced in the Senate, Referred to Senate Education Committee",
+          "to": "Reported from Senate Committee with Amendments, 2nd Reading"
+        },
+        "last_action_date": {
+          "from": "11/23/2026",
+          "to": "11/30/2026"
+        },
+        "committee_votes": {
+          "from": [],
+          "to": [
+            {
+              "House": "SED",
+              "Agenda_Date": "11/30/2026",
+              "Action": "r/Sca",
+              "Votes_Yes": 3,
+              "Votes_No": 2,
+              "Not_Voting": 0,
+              "Abstains": 0,
+              "Vote_Type": "Roll Call",
+              "Agenda_Date_for_Votes": "2026-11-30T10:00:00.000Z",
+              "Agenda_Type": "M",
+              "Agenda_Sequence": 0
+            }
+          ]
+        },
+        "committee_roll_calls": {
+          "from": [],
+          "to": [
+            {
+              "FullName": "Gopal, Vin",
+              "Vote": "Yes",
+              "Position": "(C)",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SED",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Turner, Shirley K.",
+              "Vote": "Yes",
+              "Position": "(V)",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SED",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Corrado, Kristin M.",
+              "Vote": "No",
+              "Position": "",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SED",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "Henry, Owen",
+              "Vote": "No",
+              "Position": "",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SED",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            },
+            {
+              "FullName": "McKnight, Angela V.",
+              "Vote": "Yes",
+              "Position": "",
+              "AgendaDate": "2026-11-30T10:00:00.000Z",
+              "CommitteeHouse": "SED",
+              "AgendaType": "M",
+              "AgendaSequence": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bill_id": "S5014",
+      "changes": {
+        "content_hash": {
+          "from": "d41d8cd98f00b204e9800998ecf8427e",
+          "to": "cec38655ee305aa9738b83cacd4a17a4"
+        },
+        "committee": {
+          "from": "",
+          "to": "Judiciary"
+        },
+        "current_status": {
+          "from": null,
+          "to": "SJU"
+        },
+        "history": {
+          "from": [],
+          "to": [
+            {
+              "ActionDate": "11/30/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Judiciary Committee"
+            }
+          ]
+        },
+        "last_action": {
+          "from": null,
+          "to": "Introduced in the Senate, Referred to Senate Judiciary Committee"
+        },
+        "last_action_date": {
+          "from": null,
+          "to": "11/30/2026"
+        }
+      }
+    }
+  ]
+}
