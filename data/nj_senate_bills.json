@@ -396924,6 +396924,104 @@
     "governor_action": null
   },
   {
+    "content_hash": "faff0d46eb10c4a54488344e656b83c5",
+    "bill_id": "S5041",
+    "session": 2026,
+    "url": "https://www.njleg.state.nj.us/bill-search/2026/S5041",
+    "synopsis": "Appropriates $7,663,000 to DEP from constitutionally dedicated CBT revenues for grants to certain nonprofit entities to develop lands for recreation and conservation purposes, and for certain administistrative expenses. ",
+    "committee": "Environment and Energy",
+    "current_status": "SEN",
+    "fiscal_note": "This bill has not been certified by OLS for a fiscal note.",
+    "identical_bill": null,
+    "last_session_bill": null,
+    "history": [
+      {
+        "ActionDate": "11/30/2026",
+        "HistoryAction": "Introduced in the Senate, Referred to Senate Environment and Energy Committee"
+      }
+    ],
+    "last_action": "Introduced in the Senate, Referred to Senate Environment and Energy Committee",
+    "last_action_date": "11/30/2026",
+    "prime_sponsors": [
+      {
+        "Full_Name": "McKeon, John F.",
+        "SponsorDescription": " as Primary Sponsor",
+        "BioLink": "/legislative-roster/478/senator-mckeon"
+      },
+      {
+        "Full_Name": "Tiver, Latham",
+        "SponsorDescription": " as Primary Sponsor",
+        "BioLink": "/legislative-roster/464/senator-tiver"
+      }
+    ],
+    "cosponsors": [],
+    "documents": [
+      {
+        "Description": "Introduced",
+        "DocumentComment": "",
+        "Number_Of_Pages": 3,
+        "HTML_Link": "/Bills/2026/S5500/5041_I1.HTM",
+        "PDFLink": "/Bills/2026/S5500/5041_I1.PDF"
+      }
+    ],
+    "committee_votes": [],
+    "floor_votes": [],
+    "committee_roll_calls": [],
+    "floor_roll_calls": [],
+    "bill_type": "S",
+    "num_prime_sponsors": null,
+    "governor_action": null
+  },
+  {
+    "content_hash": "faff0d46eb10c4a54488344e656b83c5",
+    "bill_id": "S5042",
+    "session": 2026,
+    "url": "https://www.njleg.state.nj.us/bill-search/2026/S5042",
+    "synopsis": "Appropriates $38.15 million from consitutionally dedicated CBT revenues to DEP for State acquisition of lands for recreation and conservation purposes, including Blue Acres projects, and Green Acres and Blue Acres Program administrative costs.",
+    "committee": "Environment and Energy",
+    "current_status": "SEN",
+    "fiscal_note": "This bill has not been certified by OLS for a fiscal note.",
+    "identical_bill": null,
+    "last_session_bill": null,
+    "history": [
+      {
+        "ActionDate": "11/30/2026",
+        "HistoryAction": "Introduced in the Senate, Referred to Senate Environment and Energy Committee"
+      }
+    ],
+    "last_action": "Introduced in the Senate, Referred to Senate Environment and Energy Committee",
+    "last_action_date": "11/30/2026",
+    "prime_sponsors": [
+      {
+        "Full_Name": "Greenstein, Linda R.",
+        "SponsorDescription": " as Primary Sponsor",
+        "BioLink": "/legislative-roster/329/senator-greenstein"
+      },
+      {
+        "Full_Name": "Corrado, Kristin M.",
+        "SponsorDescription": " as Primary Sponsor",
+        "BioLink": "/legislative-roster/392/senator-corrado"
+      }
+    ],
+    "cosponsors": [],
+    "documents": [
+      {
+        "Description": "Introduced",
+        "DocumentComment": "",
+        "Number_Of_Pages": 30,
+        "HTML_Link": "/Bills/2026/S5500/5042_I1.HTM",
+        "PDFLink": "/Bills/2026/S5500/5042_I1.PDF"
+      }
+    ],
+    "committee_votes": [],
+    "floor_votes": [],
+    "committee_roll_calls": [],
+    "floor_roll_calls": [],
+    "bill_type": "S",
+    "num_prime_sponsors": null,
+    "governor_action": null
+  },
+  {
     "content_hash": "d41d8cd98f00b204e9800998ecf8427e",
     "bill_id": "S5043",
     "session": 2026,
@@ -396969,6 +397067,296 @@
         "Full_Name": "Turner, Shirley K.",
         "SponsorDescription": " as Primary Sponsor",
         "BioLink": "/legislative-roster/47/senator-turner"
+      }
+    ],
+    "cosponsors": [],
+    "documents": [],
+    "committee_votes": [],
+    "floor_votes": [],
+    "committee_roll_calls": [],
+    "floor_roll_calls": [],
+    "bill_type": "S",
+    "num_prime_sponsors": null,
+    "governor_action": null
+  },
+  {
+    "content_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "bill_id": "S5045",
+    "session": 2026,
+    "url": "https://www.njleg.state.nj.us/bill-search/2026/S5045",
+    "synopsis": "Revises law on data brokers and disclosure of personal information.",
+    "committee": "",
+    "current_status": null,
+    "fiscal_note": null,
+    "identical_bill": null,
+    "last_session_bill": null,
+    "history": [],
+    "prime_sponsors": [
+      {
+        "Full_Name": "McKeon, John F.",
+        "SponsorDescription": " as Primary Sponsor",
+        "BioLink": "/legislative-roster/478/senator-mckeon"
+      }
+    ],
+    "cosponsors": [],
+    "documents": [],
+    "committee_votes": [],
+    "floor_votes": [],
+    "committee_roll_calls": [],
+    "floor_roll_calls": [],
+    "bill_type": "S",
+    "num_prime_sponsors": null,
+    "governor_action": null
+  },
+  {
+    "content_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "bill_id": "S5046",
+    "session": 2026,
+    "url": "https://www.njleg.state.nj.us/bill-search/2026/S5046",
+    "synopsis": "Requires AOC to provide law enforcement agencies immediate access to domestic violence central registry. ",
+    "committee": "",
+    "current_status": null,
+    "fiscal_note": null,
+    "identical_bill": "A5398",
+    "last_session_bill": null,
+    "history": [],
+    "prime_sponsors": [
+      {
+        "Full_Name": "McKnight, Angela V.",
+        "SponsorDescription": " as Primary Sponsor",
+        "BioLink": "/legislative-roster/483/senator-mcknight"
+      }
+    ],
+    "cosponsors": [],
+    "documents": [],
+    "committee_votes": [],
+    "floor_votes": [],
+    "committee_roll_calls": [],
+    "floor_roll_calls": [],
+    "bill_type": "S",
+    "num_prime_sponsors": null,
+    "governor_action": null
+  },
+  {
+    "content_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "bill_id": "S5047",
+    "session": 2026,
+    "url": "https://www.njleg.state.nj.us/bill-search/2026/S5047",
+    "synopsis": "Increases penalty for domestic violence offense; increases domestic violence-related unpaid employment leave.",
+    "committee": "",
+    "current_status": null,
+    "fiscal_note": null,
+    "identical_bill": "A5414",
+    "last_session_bill": null,
+    "history": [],
+    "prime_sponsors": [
+      {
+        "Full_Name": "McKnight, Angela V.",
+        "SponsorDescription": " as Primary Sponsor",
+        "BioLink": "/legislative-roster/483/senator-mcknight"
+      }
+    ],
+    "cosponsors": [],
+    "documents": [],
+    "committee_votes": [],
+    "floor_votes": [],
+    "committee_roll_calls": [],
+    "floor_roll_calls": [],
+    "bill_type": "S",
+    "num_prime_sponsors": null,
+    "governor_action": null
+  },
+  {
+    "content_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "bill_id": "S5048",
+    "session": 2026,
+    "url": "https://www.njleg.state.nj.us/bill-search/2026/S5048",
+    "synopsis": "Establishes Integrated Domestic Violence Court program Statewide; makes appropriation.",
+    "committee": "",
+    "current_status": null,
+    "fiscal_note": null,
+    "identical_bill": "A5402 w/c",
+    "last_session_bill": null,
+    "history": [],
+    "prime_sponsors": [
+      {
+        "Full_Name": "McKnight, Angela V.",
+        "SponsorDescription": " as Primary Sponsor",
+        "BioLink": "/legislative-roster/483/senator-mcknight"
+      }
+    ],
+    "cosponsors": [],
+    "documents": [],
+    "committee_votes": [],
+    "floor_votes": [],
+    "committee_roll_calls": [],
+    "floor_roll_calls": [],
+    "bill_type": "S",
+    "num_prime_sponsors": null,
+    "governor_action": null
+  },
+  {
+    "content_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "bill_id": "S5049",
+    "session": 2026,
+    "url": "https://www.njleg.state.nj.us/bill-search/2026/S5049",
+    "synopsis": "Establishes High-Risk Domestic Violence Response Program and requires certain training for law enforcement officers; appropriates $2 million.",
+    "committee": "",
+    "current_status": null,
+    "fiscal_note": null,
+    "identical_bill": "A5400",
+    "last_session_bill": null,
+    "history": [],
+    "prime_sponsors": [
+      {
+        "Full_Name": "McKnight, Angela V.",
+        "SponsorDescription": " as Primary Sponsor",
+        "BioLink": "/legislative-roster/483/senator-mcknight"
+      }
+    ],
+    "cosponsors": [],
+    "documents": [],
+    "committee_votes": [],
+    "floor_votes": [],
+    "committee_roll_calls": [],
+    "floor_roll_calls": [],
+    "bill_type": "S",
+    "num_prime_sponsors": null,
+    "governor_action": null
+  },
+  {
+    "content_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "bill_id": "S5050",
+    "session": 2026,
+    "url": "https://www.njleg.state.nj.us/bill-search/2026/S5050",
+    "synopsis": "Makes certain debt adjusters eligible for licensing to conduct business in State.",
+    "committee": "",
+    "current_status": null,
+    "fiscal_note": null,
+    "identical_bill": "A5792",
+    "last_session_bill": null,
+    "history": [],
+    "prime_sponsors": [
+      {
+        "Full_Name": "McKnight, Angela V.",
+        "SponsorDescription": " as Primary Sponsor",
+        "BioLink": "/legislative-roster/483/senator-mcknight"
+      }
+    ],
+    "cosponsors": [],
+    "documents": [],
+    "committee_votes": [],
+    "floor_votes": [],
+    "committee_roll_calls": [],
+    "floor_roll_calls": [],
+    "bill_type": "S",
+    "num_prime_sponsors": null,
+    "governor_action": null
+  },
+  {
+    "content_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "bill_id": "S5051",
+    "session": 2026,
+    "url": "https://www.njleg.state.nj.us/bill-search/2026/S5051",
+    "synopsis": "Prohibits denial of health benefits coverage for prescription drugs based on accelerated FDA approval.",
+    "committee": "",
+    "current_status": null,
+    "fiscal_note": null,
+    "identical_bill": "A5789",
+    "last_session_bill": null,
+    "history": [],
+    "prime_sponsors": [
+      {
+        "Full_Name": "McKnight, Angela V.",
+        "SponsorDescription": " as Primary Sponsor",
+        "BioLink": "/legislative-roster/483/senator-mcknight"
+      }
+    ],
+    "cosponsors": [],
+    "documents": [],
+    "committee_votes": [],
+    "floor_votes": [],
+    "committee_roll_calls": [],
+    "floor_roll_calls": [],
+    "bill_type": "S",
+    "num_prime_sponsors": null,
+    "governor_action": null
+  },
+  {
+    "content_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "bill_id": "S5052",
+    "session": 2026,
+    "url": "https://www.njleg.state.nj.us/bill-search/2026/S5052",
+    "synopsis": "Concerns observation and evaluation of nontenured teaching staff members.",
+    "committee": "",
+    "current_status": null,
+    "fiscal_note": null,
+    "identical_bill": null,
+    "last_session_bill": null,
+    "history": [],
+    "prime_sponsors": [
+      {
+        "Full_Name": "McKnight, Angela V.",
+        "SponsorDescription": " as Primary Sponsor",
+        "BioLink": "/legislative-roster/483/senator-mcknight"
+      }
+    ],
+    "cosponsors": [],
+    "documents": [],
+    "committee_votes": [],
+    "floor_votes": [],
+    "committee_roll_calls": [],
+    "floor_roll_calls": [],
+    "bill_type": "S",
+    "num_prime_sponsors": null,
+    "governor_action": null
+  },
+  {
+    "content_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "bill_id": "S5053",
+    "session": 2026,
+    "url": "https://www.njleg.state.nj.us/bill-search/2026/S5053",
+    "synopsis": "Requires State agencies to file notice of intent for proposed rules with certain economic impacts.",
+    "committee": "",
+    "current_status": null,
+    "fiscal_note": null,
+    "identical_bill": "A5734",
+    "last_session_bill": null,
+    "history": [],
+    "prime_sponsors": [
+      {
+        "Full_Name": "Scutari, Nicholas P.",
+        "SponsorDescription": " as Primary Sponsor",
+        "BioLink": "/legislative-roster/237/senator-scutari"
+      }
+    ],
+    "cosponsors": [],
+    "documents": [],
+    "committee_votes": [],
+    "floor_votes": [],
+    "committee_roll_calls": [],
+    "floor_roll_calls": [],
+    "bill_type": "S",
+    "num_prime_sponsors": null,
+    "governor_action": null
+  },
+  {
+    "content_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "bill_id": "S5054",
+    "session": 2026,
+    "url": "https://www.njleg.state.nj.us/bill-search/2026/S5054",
+    "synopsis": "Authorizes licensed third-party permit professionals to issue certain permits at discretion of DOT.",
+    "committee": "",
+    "current_status": null,
+    "fiscal_note": null,
+    "identical_bill": "A5714",
+    "last_session_bill": null,
+    "history": [],
+    "prime_sponsors": [
+      {
+        "Full_Name": "Scutari, Nicholas P.",
+        "SponsorDescription": " as Primary Sponsor",
+        "BioLink": "/legislative-roster/237/senator-scutari"
       }
     ],
     "cosponsors": [],
