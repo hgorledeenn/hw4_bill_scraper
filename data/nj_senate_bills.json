@@ -19977,13 +19977,13 @@
     "governor_action": null
   },
   {
-    "content_hash": "b34daa8cb3b6dd58f07d8a5fe22dad12",
+    "content_hash": "154a079f7c6b9b5de2f4ba833a31dd5c",
     "bill_id": "S325",
     "session": 2026,
     "url": "https://www.njleg.state.nj.us/bill-search/2026/S325",
     "synopsis": "Establishes Rural Broadband Infrastructure Grant Program in EDA; appropriates $2.5 million in federal funds.",
-    "committee": "Economic Growth",
-    "current_status": "SEG",
+    "committee": "Budget and Appropriations",
+    "current_status": "SBA",
     "fiscal_note": "This bill has been certified by OLS for a fiscal note.",
     "identical_bill": "A3648",
     "last_session_bill": "S732 A136",
@@ -19991,10 +19991,18 @@
       {
         "ActionDate": "1/13/2026",
         "HistoryAction": "Introduced in the Senate, Referred to Senate Economic Growth Committee"
+      },
+      {
+        "ActionDate": "12/7/2026",
+        "HistoryAction": "Reported from Senate Committee with Amendments, 2nd Reading"
+      },
+      {
+        "ActionDate": "12/7/2026",
+        "HistoryAction": "Referred to Senate Budget and Appropriations Committee"
       }
     ],
-    "last_action": "Introduced in the Senate, Referred to Senate Economic Growth Committee",
-    "last_action_date": "1/13/2026",
+    "last_action": "Referred to Senate Budget and Appropriations Committee",
+    "last_action_date": "12/7/2026",
     "prime_sponsors": [
       {
         "Full_Name": "Steinhardt, Douglas J.",
@@ -20023,9 +20031,69 @@
         "PDFLink": "/Bills/2026/S0500/325_I1.PDF"
       }
     ],
-    "committee_votes": [],
+    "committee_votes": [
+      {
+        "House": "SEG",
+        "Agenda_Date": "12/7/2026",
+        "Action": "r/Sca",
+        "Votes_Yes": 5,
+        "Votes_No": 0,
+        "Not_Voting": 0,
+        "Abstains": 0,
+        "Vote_Type": "Roll Call",
+        "Agenda_Date_for_Votes": "2026-12-07T10:30:00.000Z",
+        "Agenda_Type": "M",
+        "Agenda_Sequence": 0
+      }
+    ],
     "floor_votes": [],
-    "committee_roll_calls": [],
+    "committee_roll_calls": [
+      {
+        "FullName": "Cruz-Perez, Nilsa I.",
+        "Vote": "Yes",
+        "Position": "(C)",
+        "AgendaDate": "2026-12-07T10:30:00.000Z",
+        "CommitteeHouse": "SEG",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Turner, Shirley K.",
+        "Vote": "Yes",
+        "Position": "(V)",
+        "AgendaDate": "2026-12-07T10:30:00.000Z",
+        "CommitteeHouse": "SEG",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Corrado, Kristin M.",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:30:00.000Z",
+        "CommitteeHouse": "SEG",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Pennacchio, Joseph",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:30:00.000Z",
+        "CommitteeHouse": "SEG",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Timberlake, Britnee N.",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:30:00.000Z",
+        "CommitteeHouse": "SEG",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      }
+    ],
     "floor_roll_calls": [],
     "bill_type": "S",
     "num_prime_sponsors": 2,
@@ -27704,13 +27772,13 @@
     "governor_action": null
   },
   {
-    "content_hash": "7817af99b730c30e8dfa6de35b095e05",
+    "content_hash": "ff00abd6a1c2e18f0a592553512f7783",
     "bill_id": "S428",
     "session": 2026,
     "url": "https://www.njleg.state.nj.us/bill-search/2026/S428",
     "synopsis": "Permits municipalities to place lien on fire-damaged property's insurance proceeds in certain instances and requires fire and explosion insurance coverage for certain individuals.",
-    "committee": "Commerce",
-    "current_status": "SCM",
+    "committee": "2nd Reading in the Senate",
+    "current_status": "2RS",
     "fiscal_note": "This bill has not been certified by OLS for a fiscal note.",
     "identical_bill": "A493",
     "last_session_bill": "S306 A5030",
@@ -27718,10 +27786,14 @@
       {
         "ActionDate": "1/13/2026",
         "HistoryAction": "Introduced in the Senate, Referred to Senate Commerce Committee"
+      },
+      {
+        "ActionDate": "12/7/2026",
+        "HistoryAction": "Reported from Senate Committee, 2nd Reading"
       }
     ],
-    "last_action": "Introduced in the Senate, Referred to Senate Commerce Committee",
-    "last_action_date": "1/13/2026",
+    "last_action": "Reported from Senate Committee, 2nd Reading",
+    "last_action_date": "12/7/2026",
     "prime_sponsors": [
       {
         "Full_Name": "Stack, Brian P.",
@@ -27739,9 +27811,69 @@
         "PDFLink": "/Bills/2026/S0500/428_I1.PDF"
       }
     ],
-    "committee_votes": [],
+    "committee_votes": [
+      {
+        "House": "SCM",
+        "Agenda_Date": "12/7/2026",
+        "Action": "r/favorably",
+        "Votes_Yes": 3,
+        "Votes_No": 1,
+        "Not_Voting": 0,
+        "Abstains": 1,
+        "Vote_Type": "Roll Call",
+        "Agenda_Date_for_Votes": "2026-12-07T10:00:00.000Z",
+        "Agenda_Type": "M",
+        "Agenda_Sequence": 0
+      }
+    ],
     "floor_votes": [],
-    "committee_roll_calls": [],
+    "committee_roll_calls": [
+      {
+        "FullName": "Lagana, Joseph A.",
+        "Vote": "Yes",
+        "Position": "(C)",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SCM",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Cryan, Joseph P.",
+        "Vote": "Yes",
+        "Position": "(V)",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SCM",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Bramnick, Jon M.",
+        "Vote": "No",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SCM",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Johnson, Gordon M.",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SCM",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Singer, Robert W.",
+        "Vote": "Abstain",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SCM",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      }
+    ],
     "floor_roll_calls": [],
     "bill_type": "S",
     "num_prime_sponsors": 1,
@@ -70222,24 +70354,28 @@
     "governor_action": null
   },
   {
-    "content_hash": "b34daa8cb3b6dd58f07d8a5fe22dad12",
+    "content_hash": "b59f3607faa050ba3f5d278bcdd4c716",
     "bill_id": "S1083",
     "session": 2026,
     "url": "https://www.njleg.state.nj.us/bill-search/2026/S1083",
     "synopsis": "Requires school meal service providers, when procuring local and regional foods for students, to give purchasing preference to foods produced by in-State farmers and other food producers located within 100 miles of destination school.",
-    "committee": "Economic Growth",
-    "current_status": "SEG",
+    "committee": "2nd Reading in the Senate",
+    "current_status": "2RS",
     "fiscal_note": "This bill has not been certified by OLS for a fiscal note.",
-    "identical_bill": null,
+    "identical_bill": "A2513",
     "last_session_bill": "S4031 A5093",
     "history": [
       {
         "ActionDate": "1/13/2026",
         "HistoryAction": "Introduced in the Senate, Referred to Senate Economic Growth Committee"
+      },
+      {
+        "ActionDate": "12/7/2026",
+        "HistoryAction": "Reported from Senate Committee with Amendments, 2nd Reading"
       }
     ],
-    "last_action": "Introduced in the Senate, Referred to Senate Economic Growth Committee",
-    "last_action_date": "1/13/2026",
+    "last_action": "Reported from Senate Committee with Amendments, 2nd Reading",
+    "last_action_date": "12/7/2026",
     "prime_sponsors": [
       {
         "Full_Name": "Cruz-Perez, Nilsa I.",
@@ -70262,9 +70398,69 @@
         "PDFLink": "/Bills/2026/S1500/1083_I1.PDF"
       }
     ],
-    "committee_votes": [],
+    "committee_votes": [
+      {
+        "House": "SEG",
+        "Agenda_Date": "12/7/2026",
+        "Action": "r/Sca",
+        "Votes_Yes": 5,
+        "Votes_No": 0,
+        "Not_Voting": 0,
+        "Abstains": 0,
+        "Vote_Type": "Roll Call",
+        "Agenda_Date_for_Votes": "2026-12-07T10:30:00.000Z",
+        "Agenda_Type": "M",
+        "Agenda_Sequence": 0
+      }
+    ],
     "floor_votes": [],
-    "committee_roll_calls": [],
+    "committee_roll_calls": [
+      {
+        "FullName": "Cruz-Perez, Nilsa I.",
+        "Vote": "Yes",
+        "Position": "(C)",
+        "AgendaDate": "2026-12-07T10:30:00.000Z",
+        "CommitteeHouse": "SEG",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Turner, Shirley K.",
+        "Vote": "Yes",
+        "Position": "(V)",
+        "AgendaDate": "2026-12-07T10:30:00.000Z",
+        "CommitteeHouse": "SEG",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Corrado, Kristin M.",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:30:00.000Z",
+        "CommitteeHouse": "SEG",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Pennacchio, Joseph",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:30:00.000Z",
+        "CommitteeHouse": "SEG",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Timberlake, Britnee N.",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:30:00.000Z",
+        "CommitteeHouse": "SEG",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      }
+    ],
     "floor_roll_calls": [],
     "bill_type": "S",
     "num_prime_sponsors": 2,
@@ -83055,13 +83251,13 @@
     "governor_action": null
   },
   {
-    "content_hash": "a2956d045c0295e6be5a35f287afcac3",
+    "content_hash": "b918499ce1b783b8bc34041ad5e9b78b",
     "bill_id": "S1253",
     "session": 2026,
     "url": "https://www.njleg.state.nj.us/bill-search/2026/S1253",
     "synopsis": "Concerns eligibility for unemployment benefits.",
-    "committee": "Labor",
-    "current_status": "ALA",
+    "committee": "2nd Reading in the Assembly",
+    "current_status": "2RA",
     "fiscal_note": "This bill has not been certified by OLS for a fiscal note.",
     "identical_bill": "A3549",
     "last_session_bill": "S2852 (1R) A2772",
@@ -83081,10 +83277,14 @@
       {
         "ActionDate": "2/24/2026",
         "HistoryAction": "Received in the Assembly, Referred to Assembly Labor Committee"
+      },
+      {
+        "ActionDate": "12/7/2026",
+        "HistoryAction": "Reported out of Assembly Committee, 2nd Reading"
       }
     ],
-    "last_action": "Received in the Assembly, Referred to Assembly Labor Committee",
-    "last_action_date": "2/24/2026",
+    "last_action": "Reported out of Assembly Committee, 2nd Reading",
+    "last_action_date": "12/7/2026",
     "prime_sponsors": [
       {
         "Full_Name": "Greenstein, Linda R.",
@@ -83145,6 +83345,19 @@
         "Agenda_Date_for_Votes": "2026-02-05T11:00:00.000Z",
         "Agenda_Type": "M",
         "Agenda_Sequence": 0
+      },
+      {
+        "House": "ALA",
+        "Agenda_Date": "12/7/2026",
+        "Action": "r/favorably",
+        "Votes_Yes": 7,
+        "Votes_No": 1,
+        "Not_Voting": 2,
+        "Abstains": 0,
+        "Vote_Type": "Roll Call",
+        "Agenda_Date_for_Votes": "2026-12-07T10:00:00.000Z",
+        "Agenda_Type": "M",
+        "Agenda_Sequence": 0
       }
     ],
     "floor_votes": [
@@ -83174,11 +83387,74 @@
         "AgendaSequence": 0
       },
       {
+        "FullName": "Verrelli, Anthony S.",
+        "Vote": "Yes",
+        "Position": "(C)",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "ALA",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
         "FullName": "Zwicker, Andrew",
         "Vote": "Yes",
         "Position": "(V)",
         "AgendaDate": "2026-02-05T11:00:00.000Z",
         "CommitteeHouse": "SLA",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Egan, Kevin P.",
+        "Vote": "Not Voting",
+        "Position": "(V)",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "ALA",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Barlas, Al",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "ALA",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Bergen, Brian",
+        "Vote": "No",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "ALA",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Danielsen, Joe",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "ALA",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Drulis, Mitchelle",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "ALA",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Guardian, Donald A.",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "ALA",
         "AgendaType": "M",
         "AgendaSequence": 0
       },
@@ -83201,11 +83477,38 @@
         "AgendaSequence": 0
       },
       {
+        "FullName": "Rodriguez, Ed",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "ALA",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
         "FullName": "Steinhardt, Douglas J.",
         "Vote": "Yes",
         "Position": "",
         "AgendaDate": "2026-02-05T11:00:00.000Z",
         "CommitteeHouse": "SLA",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Sweeney, Marisa",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "ALA",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Tully, Chris",
+        "Vote": "Not Voting",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "ALA",
         "AgendaType": "M",
         "AgendaSequence": 0
       }
@@ -98621,13 +98924,13 @@
     "governor_action": null
   },
   {
-    "content_hash": "7817af99b730c30e8dfa6de35b095e05",
+    "content_hash": "ff00abd6a1c2e18f0a592553512f7783",
     "bill_id": "S1387",
     "session": 2026,
     "url": "https://www.njleg.state.nj.us/bill-search/2026/S1387",
     "synopsis": "Requires calculation of national average time needed to approve applications for initial credential in profession or occupation and use of average time as standard in New Jersey.",
-    "committee": "Commerce",
-    "current_status": "SCM",
+    "committee": "2nd Reading in the Senate",
+    "current_status": "2RS",
     "fiscal_note": "This bill has not been certified by OLS for a fiscal note.",
     "identical_bill": "A3055",
     "last_session_bill": "S1480 A2361",
@@ -98635,10 +98938,14 @@
       {
         "ActionDate": "1/13/2026",
         "HistoryAction": "Introduced in the Senate, Referred to Senate Commerce Committee"
+      },
+      {
+        "ActionDate": "12/7/2026",
+        "HistoryAction": "Reported from Senate Committee, 2nd Reading"
       }
     ],
-    "last_action": "Introduced in the Senate, Referred to Senate Commerce Committee",
-    "last_action_date": "1/13/2026",
+    "last_action": "Reported from Senate Committee, 2nd Reading",
+    "last_action_date": "12/7/2026",
     "prime_sponsors": [
       {
         "Full_Name": "Lagana, Joseph A.",
@@ -98661,9 +98968,69 @@
         "PDFLink": "/Bills/2026/S1500/1387_I1.PDF"
       }
     ],
-    "committee_votes": [],
+    "committee_votes": [
+      {
+        "House": "SCM",
+        "Agenda_Date": "12/7/2026",
+        "Action": "r/favorably",
+        "Votes_Yes": 5,
+        "Votes_No": 0,
+        "Not_Voting": 0,
+        "Abstains": 0,
+        "Vote_Type": "Roll Call",
+        "Agenda_Date_for_Votes": "2026-12-07T10:00:00.000Z",
+        "Agenda_Type": "M",
+        "Agenda_Sequence": 0
+      }
+    ],
     "floor_votes": [],
-    "committee_roll_calls": [],
+    "committee_roll_calls": [
+      {
+        "FullName": "Lagana, Joseph A.",
+        "Vote": "Yes",
+        "Position": "(C)",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SCM",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Cryan, Joseph P.",
+        "Vote": "Yes",
+        "Position": "(V)",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SCM",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Bramnick, Jon M.",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SCM",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Johnson, Gordon M.",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SCM",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Singer, Robert W.",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SCM",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      }
+    ],
     "floor_roll_calls": [],
     "bill_type": "S",
     "num_prime_sponsors": 2,
@@ -115085,13 +115452,13 @@
     "governor_action": null
   },
   {
-    "content_hash": "8770164ff47a36441dc418f6f1d4e7e1",
+    "content_hash": "dd8e2d2bda423cef35689ebe6001723d",
     "bill_id": "S1576",
     "session": 2026,
     "url": "https://www.njleg.state.nj.us/bill-search/2026/S1576",
     "synopsis": "Increases personal needs allowance to $140 for low-income persons residing in certain facilities.",
-    "committee": "2nd Reading in the Senate",
-    "current_status": "2RS",
+    "committee": "Budget and Appropriations",
+    "current_status": "SBA",
     "fiscal_note": "This bill has been certified by OLS for a fiscal note.",
     "identical_bill": "A2691 (1R)",
     "last_session_bill": "S3319 A3908",
@@ -115103,10 +115470,14 @@
       {
         "ActionDate": "12/3/2026",
         "HistoryAction": "Reported from Senate Committee, 2nd Reading"
+      },
+      {
+        "ActionDate": "12/7/2026",
+        "HistoryAction": "Referred to Senate Budget and Appropriations Committee"
       }
     ],
-    "last_action": "Reported from Senate Committee, 2nd Reading",
-    "last_action_date": "12/3/2026",
+    "last_action": "Referred to Senate Budget and Appropriations Committee",
+    "last_action_date": "12/7/2026",
     "prime_sponsors": [
       {
         "Full_Name": "Amato, Carmen F., Jr.",
@@ -157113,13 +157484,13 @@
     "governor_action": null
   },
   {
-    "content_hash": "7edcf84222ade9531aca2ac08182a53a",
+    "content_hash": "398312bd3de89474e09723c600c53753",
     "bill_id": "S2223",
     "session": 2026,
     "url": "https://www.njleg.state.nj.us/bill-search/2026/S2223",
     "synopsis": "Requires institutions of higher education to adopt affirmative consent standard and other policies regarding sexual assault, domestic violence, dating violence, and stalking.",
-    "committee": "Higher Education",
-    "current_status": "SHI",
+    "committee": "Combined with another Bill",
+    "current_status": "COMB",
     "fiscal_note": "This bill has not been certified by OLS for a fiscal note.",
     "identical_bill": null,
     "last_session_bill": "S2219",
@@ -157127,18 +157498,38 @@
       {
         "ActionDate": "1/13/2026",
         "HistoryAction": "Introduced in the Senate, Referred to Senate Higher Education Committee"
+      },
+      {
+        "ActionDate": "12/7/2026",
+        "HistoryAction": "Combined with S5006 (SCS)"
       }
     ],
-    "last_action": "Introduced in the Senate, Referred to Senate Higher Education Committee",
-    "last_action_date": "1/13/2026",
+    "last_action": "Combined with S5006 (SCS)",
+    "last_action_date": "12/7/2026",
     "prime_sponsors": [
       {
         "Full_Name": "Ruiz, M. Teresa",
         "SponsorDescription": " as Primary Sponsor",
         "BioLink": "/legislative-roster/287/senator-ruiz"
+      },
+      {
+        "Full_Name": "Turner, Shirley K.",
+        "SponsorDescription": " as Primary Sponsor",
+        "BioLink": "/legislative-roster/47/senator-turner"
       }
     ],
-    "cosponsors": [],
+    "cosponsors": [
+      {
+        "Full_Name": "McKnight, Angela V.",
+        "SponsorDescription": " as Co-Sponsor",
+        "BioLink": "/legislative-roster/483/senator-mcknight"
+      },
+      {
+        "Full_Name": "Cryan, Joseph P.",
+        "SponsorDescription": " as Co-Sponsor",
+        "BioLink": "/legislative-roster/406/senator-cryan"
+      }
+    ],
     "documents": [
       {
         "Description": "Introduced",
@@ -157148,12 +157539,72 @@
         "PDFLink": "/Bills/2026/S2500/2223_I1.PDF"
       }
     ],
-    "committee_votes": [],
+    "committee_votes": [
+      {
+        "House": "SHI",
+        "Agenda_Date": "12/7/2026",
+        "Action": "r/SCS",
+        "Votes_Yes": 4,
+        "Votes_No": 0,
+        "Not_Voting": 1,
+        "Abstains": 0,
+        "Vote_Type": "Roll Call",
+        "Agenda_Date_for_Votes": "2026-12-07T13:00:00.000Z",
+        "Agenda_Type": "M",
+        "Agenda_Sequence": 0
+      }
+    ],
     "floor_votes": [],
-    "committee_roll_calls": [],
+    "committee_roll_calls": [
+      {
+        "FullName": "Cryan, Joseph P.",
+        "Vote": "Yes",
+        "Position": "(C)",
+        "AgendaDate": "2026-12-07T13:00:00.000Z",
+        "CommitteeHouse": "SHI",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Zwicker, Andrew",
+        "Vote": "Yes",
+        "Position": "(V)",
+        "AgendaDate": "2026-12-07T13:00:00.000Z",
+        "CommitteeHouse": "SHI",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Amato, Carmen F.",
+        "Vote": "Not Voting",
+        "Position": "",
+        "AgendaDate": "2026-12-07T13:00:00.000Z",
+        "CommitteeHouse": "SHI",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Moriarty, Paul D.",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T13:00:00.000Z",
+        "CommitteeHouse": "SHI",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Singer, Robert W.",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T13:00:00.000Z",
+        "CommitteeHouse": "SHI",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      }
+    ],
     "floor_roll_calls": [],
     "bill_type": "S",
-    "num_prime_sponsors": 1,
+    "num_prime_sponsors": 2,
     "governor_action": null
   },
   {
@@ -186944,13 +187395,13 @@
     "governor_action": null
   },
   {
-    "content_hash": "b34daa8cb3b6dd58f07d8a5fe22dad12",
+    "content_hash": "39a451887a335f36751cb4fcb1220ccc",
     "bill_id": "S2611",
     "session": 2026,
     "url": "https://www.njleg.state.nj.us/bill-search/2026/S2611",
     "synopsis": "Establishes program to incentivize hiring and continued employment of individuals with developmental disabilities.",
-    "committee": "Economic Growth",
-    "current_status": "SEG",
+    "committee": "Budget and Appropriations",
+    "current_status": "SBA",
     "fiscal_note": "This bill has been certified by OLS for a fiscal note.",
     "identical_bill": null,
     "last_session_bill": "S2604",
@@ -186958,10 +187409,18 @@
       {
         "ActionDate": "1/13/2026",
         "HistoryAction": "Introduced in the Senate, Referred to Senate Economic Growth Committee"
+      },
+      {
+        "ActionDate": "12/7/2026",
+        "HistoryAction": "Reported from Senate Committee, 2nd Reading"
+      },
+      {
+        "ActionDate": "12/7/2026",
+        "HistoryAction": "Referred to Senate Budget and Appropriations Committee"
       }
     ],
-    "last_action": "Introduced in the Senate, Referred to Senate Economic Growth Committee",
-    "last_action_date": "1/13/2026",
+    "last_action": "Referred to Senate Budget and Appropriations Committee",
+    "last_action_date": "12/7/2026",
     "prime_sponsors": [
       {
         "Full_Name": "Gopal, Vin",
@@ -186985,9 +187444,69 @@
         "PDFLink": "/Bills/2026/S3000/2611_I1.PDF"
       }
     ],
-    "committee_votes": [],
+    "committee_votes": [
+      {
+        "House": "SEG",
+        "Agenda_Date": "12/7/2026",
+        "Action": "r/favorably",
+        "Votes_Yes": 5,
+        "Votes_No": 0,
+        "Not_Voting": 0,
+        "Abstains": 0,
+        "Vote_Type": "Roll Call",
+        "Agenda_Date_for_Votes": "2026-12-07T10:30:00.000Z",
+        "Agenda_Type": "M",
+        "Agenda_Sequence": 0
+      }
+    ],
     "floor_votes": [],
-    "committee_roll_calls": [],
+    "committee_roll_calls": [
+      {
+        "FullName": "Cruz-Perez, Nilsa I.",
+        "Vote": "Yes",
+        "Position": "(C)",
+        "AgendaDate": "2026-12-07T10:30:00.000Z",
+        "CommitteeHouse": "SEG",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Turner, Shirley K.",
+        "Vote": "Yes",
+        "Position": "(V)",
+        "AgendaDate": "2026-12-07T10:30:00.000Z",
+        "CommitteeHouse": "SEG",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Corrado, Kristin M.",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:30:00.000Z",
+        "CommitteeHouse": "SEG",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Pennacchio, Joseph",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:30:00.000Z",
+        "CommitteeHouse": "SEG",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Timberlake, Britnee N.",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:30:00.000Z",
+        "CommitteeHouse": "SEG",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      }
+    ],
     "floor_roll_calls": [],
     "bill_type": "S",
     "num_prime_sponsors": 1,
@@ -226835,13 +227354,13 @@
     "governor_action": null
   },
   {
-    "content_hash": "636300b33640af30447953d10a5330ff",
+    "content_hash": "1ddf030c9cf01a35a6392b238e6c928b",
     "bill_id": "S3158",
     "session": 2026,
     "url": "https://www.njleg.state.nj.us/bill-search/2026/S3158",
     "synopsis": "Requires State to provide recipients of State tax refunds, unemployment insurance benefits and State employee compensation certain payment options.",
-    "committee": "Labor",
-    "current_status": "ALA",
+    "committee": "Appropriations",
+    "current_status": "AAP",
     "fiscal_note": "This bill has been certified by OLS for a fiscal note.",
     "identical_bill": "A600",
     "last_session_bill": "S2791 A2918",
@@ -226869,10 +227388,14 @@
       {
         "ActionDate": "6/18/2026",
         "HistoryAction": "Received in the Assembly, Referred to Assembly Labor Committee"
+      },
+      {
+        "ActionDate": "12/7/2026",
+        "HistoryAction": "Reported and Referred to Assembly Appropriations Committee"
       }
     ],
-    "last_action": "Received in the Assembly, Referred to Assembly Labor Committee",
-    "last_action_date": "6/18/2026",
+    "last_action": "Reported and Referred to Assembly Appropriations Committee",
+    "last_action_date": "12/7/2026",
     "prime_sponsors": [
       {
         "Full_Name": "Scutari, Nicholas P.",
@@ -226895,13 +227418,6 @@
         "PDFLink": "/Bills/2026/S3500/3158_I1.PDF"
       },
       {
-        "Description": "Technical Review Of Prefiled Bill",
-        "DocumentComment": "SLA 2/5/26 TR",
-        "Number_Of_Pages": 2,
-        "HTML_Link": "/Bills/2026/S3500/3158_T1.HTM",
-        "PDFLink": "/Bills/2026/S3500/3158_T1.PDF"
-      },
-      {
         "Description": "Statement",
         "DocumentComment": "SLA 2/5/26",
         "Number_Of_Pages": 2,
@@ -226921,6 +227437,13 @@
         "Number_Of_Pages": 2,
         "HTML_Link": "/Bills/2026/S3500/3158_S2.HTM",
         "PDFLink": "/Bills/2026/S3500/3158_S2.PDF"
+      },
+      {
+        "Description": "Technical Review Of Prefiled Bill",
+        "DocumentComment": "SLA 2/5/26 TR",
+        "Number_Of_Pages": 2,
+        "HTML_Link": "/Bills/2026/S3500/3158_T1.HTM",
+        "PDFLink": "/Bills/2026/S3500/3158_T1.PDF"
       }
     ],
     "committee_votes": [
@@ -226947,6 +227470,19 @@
         "Abstains": 0,
         "Vote_Type": "Roll Call",
         "Agenda_Date_for_Votes": "2026-06-04T13:00:00.000Z",
+        "Agenda_Type": "M",
+        "Agenda_Sequence": 0
+      },
+      {
+        "House": "ALA",
+        "Agenda_Date": "12/7/2026",
+        "Action": "r/favorably",
+        "Votes_Yes": 8,
+        "Votes_No": 0,
+        "Not_Voting": 2,
+        "Abstains": 0,
+        "Vote_Type": "Roll Call",
+        "Agenda_Date_for_Votes": "2026-12-07T10:00:00.000Z",
         "Agenda_Type": "M",
         "Agenda_Sequence": 0
       }
@@ -226987,6 +227523,24 @@
         "AgendaSequence": 0
       },
       {
+        "FullName": "Verrelli, Anthony S.",
+        "Vote": "Yes",
+        "Position": "(C)",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "ALA",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Egan, Kevin P.",
+        "Vote": "Not Voting",
+        "Position": "(V)",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "ALA",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
         "FullName": "Zwicker, Andrew",
         "Vote": "Yes",
         "Position": "(V)",
@@ -227010,6 +227564,24 @@
         "Position": "",
         "AgendaDate": "2026-06-04T13:00:00.000Z",
         "CommitteeHouse": "SBA",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Barlas, Al",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "ALA",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Bergen, Brian",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "ALA",
         "AgendaType": "M",
         "AgendaSequence": 0
       },
@@ -227041,11 +227613,38 @@
         "AgendaSequence": 0
       },
       {
+        "FullName": "Danielsen, Joe",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "ALA",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
         "FullName": "Diegnan, Patrick J.",
         "Vote": "Yes",
         "Position": "",
         "AgendaDate": "2026-06-04T13:00:00.000Z",
         "CommitteeHouse": "SBA",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Drulis, Mitchelle",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "ALA",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Guardian, Donald A.",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "ALA",
         "AgendaType": "M",
         "AgendaSequence": 0
       },
@@ -227086,6 +227685,15 @@
         "AgendaSequence": 0
       },
       {
+        "FullName": "Rodriguez, Ed",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "ALA",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
         "FullName": "Ruiz, M. Teresa",
         "Vote": "Yes",
         "Position": "",
@@ -227113,11 +227721,29 @@
         "AgendaSequence": 0
       },
       {
+        "FullName": "Sweeney, Marisa",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "ALA",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
         "FullName": "Testa, Michael L.",
         "Vote": "Yes",
         "Position": "",
         "AgendaDate": "2026-06-04T13:00:00.000Z",
         "CommitteeHouse": "SBA",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Tully, Chris",
+        "Vote": "Not Voting",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "ALA",
         "AgendaType": "M",
         "AgendaSequence": 0
       },
@@ -254284,13 +254910,13 @@
     "governor_action": null
   },
   {
-    "content_hash": "df73cd3a50dfd9f936c37987ff4c60eb",
+    "content_hash": "7f02d894d6483314f9fe2cb024a1efc9",
     "bill_id": "S3421",
     "session": 2026,
     "url": "https://www.njleg.state.nj.us/bill-search/2026/S3421",
     "synopsis": "Requires, or sanctions, as appropriate, financial institutions to take certain action when senior or vulnerable customers make certain financial transactions.",
-    "committee": "Commerce",
-    "current_status": "SCM",
+    "committee": "2nd Reading in the Senate",
+    "current_status": "2RS",
     "fiscal_note": "This bill has not been certified by OLS for a fiscal note.",
     "identical_bill": "A4541",
     "last_session_bill": null,
@@ -254298,10 +254924,14 @@
       {
         "ActionDate": "2/9/2026",
         "HistoryAction": "Introduced in the Senate, Referred to Senate Commerce Committee"
+      },
+      {
+        "ActionDate": "12/7/2026",
+        "HistoryAction": "Reported from Senate Committee with Amendments, 2nd Reading"
       }
     ],
-    "last_action": "Introduced in the Senate, Referred to Senate Commerce Committee",
-    "last_action_date": "2/9/2026",
+    "last_action": "Reported from Senate Committee with Amendments, 2nd Reading",
+    "last_action_date": "12/7/2026",
     "prime_sponsors": [
       {
         "Full_Name": "Moriarty, Paul D.",
@@ -254330,9 +254960,69 @@
         "PDFLink": "/Bills/2026/S3500/3421_I1.PDF"
       }
     ],
-    "committee_votes": [],
+    "committee_votes": [
+      {
+        "House": "SCM",
+        "Agenda_Date": "12/7/2026",
+        "Action": "r/Sca",
+        "Votes_Yes": 5,
+        "Votes_No": 0,
+        "Not_Voting": 0,
+        "Abstains": 0,
+        "Vote_Type": "Roll Call",
+        "Agenda_Date_for_Votes": "2026-12-07T10:00:00.000Z",
+        "Agenda_Type": "M",
+        "Agenda_Sequence": 0
+      }
+    ],
     "floor_votes": [],
-    "committee_roll_calls": [],
+    "committee_roll_calls": [
+      {
+        "FullName": "Lagana, Joseph A.",
+        "Vote": "Yes",
+        "Position": "(C)",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SCM",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Cryan, Joseph P.",
+        "Vote": "Yes",
+        "Position": "(V)",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SCM",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Bramnick, Jon M.",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SCM",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Johnson, Gordon M.",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SCM",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Singer, Robert W.",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SCM",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      }
+    ],
     "floor_roll_calls": [],
     "bill_type": "S",
     "num_prime_sponsors": 2,
@@ -304541,13 +305231,13 @@
     "governor_action": null
   },
   {
-    "content_hash": "ef415d69f9709cc351d3a79aaee16d4e",
+    "content_hash": "86992c97be9f254b2877470c38af885e",
     "bill_id": "S4033",
     "session": 2026,
     "url": "https://www.njleg.state.nj.us/bill-search/2026/S4033",
     "synopsis": "Increases penalties for certain prohibited sales of tobacco and vapor products.",
-    "committee": "2nd Reading in the Senate",
-    "current_status": "2RS",
+    "committee": "Budget and Appropriations",
+    "current_status": "SBA",
     "fiscal_note": "This bill has been certified by OLS for a fiscal note.",
     "identical_bill": "A425 (1R)",
     "last_session_bill": "A3992 (1R) S4828",
@@ -304559,10 +305249,14 @@
       {
         "ActionDate": "12/3/2026",
         "HistoryAction": "Reported from Senate Committee with Amendments, 2nd Reading"
+      },
+      {
+        "ActionDate": "12/7/2026",
+        "HistoryAction": "Referred to Senate Budget and Appropriations Committee"
       }
     ],
-    "last_action": "Reported from Senate Committee with Amendments, 2nd Reading",
-    "last_action_date": "12/3/2026",
+    "last_action": "Referred to Senate Budget and Appropriations Committee",
+    "last_action_date": "12/7/2026",
     "prime_sponsors": [
       {
         "Full_Name": "Vitale, Joseph F.",
@@ -309889,15 +310583,15 @@
     "governor_action": null
   },
   {
-    "content_hash": "0c176ec85657615cc996a4c2e48d8230",
+    "content_hash": "6e0c31711fe4411ffc6000b19d6dc454",
     "bill_id": "S4102",
     "session": 2026,
     "url": "https://www.njleg.state.nj.us/bill-search/2026/S4102",
     "synopsis": "Requires school districts to establish procedures for online reporting of harassment, intimidation, and bullying.",
-    "committee": "Education",
-    "current_status": "AED",
+    "committee": "Children, Families and Food Security",
+    "current_status": "ACF",
     "fiscal_note": "This bill has not been certified by OLS for a fiscal note.",
-    "identical_bill": "A4538",
+    "identical_bill": "A4538 (1R)",
     "last_session_bill": "A1197",
     "history": [
       {
@@ -309915,10 +310609,14 @@
       {
         "ActionDate": "10/29/2026",
         "HistoryAction": "Received in the Assembly, Referred to Assembly Education Committee"
+      },
+      {
+        "ActionDate": "12/7/2026",
+        "HistoryAction": "Reported out of Asm. Comm. with Amendments, and Referred to Assembly Children, Families and Food Security Committee"
       }
     ],
-    "last_action": "Received in the Assembly, Referred to Assembly Education Committee",
-    "last_action_date": "10/29/2026",
+    "last_action": "Reported out of Asm. Comm. with Amendments, and Referred to Assembly Children, Families and Food Security Committee",
+    "last_action_date": "12/7/2026",
     "prime_sponsors": [
       {
         "Full_Name": "McKnight, Angela V.",
@@ -309972,6 +310670,19 @@
         "Agenda_Date_for_Votes": "2026-10-01T11:00:00.000Z",
         "Agenda_Type": "M",
         "Agenda_Sequence": 0
+      },
+      {
+        "House": "AED",
+        "Agenda_Date": "12/7/2026",
+        "Action": "r/Aca",
+        "Votes_Yes": 6,
+        "Votes_No": 0,
+        "Not_Voting": 1,
+        "Abstains": 0,
+        "Vote_Type": "Roll Call",
+        "Agenda_Date_for_Votes": "2026-12-07T10:00:00.000Z",
+        "Agenda_Type": "M",
+        "Agenda_Sequence": 0
       }
     ],
     "floor_votes": [
@@ -310001,6 +310712,15 @@
         "AgendaSequence": 0
       },
       {
+        "FullName": "Reynolds-Jackson, Verlina",
+        "Vote": "Yes",
+        "Position": "(C)",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "AED",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
         "FullName": "Turner, Shirley K.",
         "Vote": "Yes",
         "Position": "(V)",
@@ -310010,11 +310730,38 @@
         "AgendaSequence": 0
       },
       {
+        "FullName": "Bagolie, Rosaura",
+        "Vote": "Yes",
+        "Position": "(V)",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "AED",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Brennan, Katie",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "AED",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
         "FullName": "Corrado, Kristin M.",
         "Vote": "Yes",
         "Position": "",
         "AgendaDate": "2026-10-01T11:00:00.000Z",
         "CommitteeHouse": "SED",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Fantasia, Dawn",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "AED",
         "AgendaType": "M",
         "AgendaSequence": 0
       },
@@ -310033,6 +310780,33 @@
         "Position": "",
         "AgendaDate": "2026-10-01T11:00:00.000Z",
         "CommitteeHouse": "SED",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Simonsen, Erik K.",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "AED",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Swain, Lisa",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "AED",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Venezia, Michael",
+        "Vote": "Not Voting",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "AED",
         "AgendaType": "M",
         "AgendaSequence": 0
       }
@@ -316487,13 +317261,13 @@
     "governor_action": null
   },
   {
-    "content_hash": "e6c98344fe234a7ff60facea92135a6d",
+    "content_hash": "f30dd123b4e136c4467438c107661423",
     "bill_id": "S4161",
     "session": 2026,
     "url": "https://www.njleg.state.nj.us/bill-search/2026/S4161",
     "synopsis": "Increase allowable amount of farmland preservation grants to nonprofit organizations. ",
-    "committee": "Economic Growth",
-    "current_status": "SEG",
+    "committee": "Budget and Appropriations",
+    "current_status": "SBA",
     "fiscal_note": "This bill has been certified by OLS for a fiscal note.",
     "identical_bill": "A5139",
     "last_session_bill": null,
@@ -316501,10 +317275,18 @@
       {
         "ActionDate": "5/11/2026",
         "HistoryAction": "Introduced in the Senate, Referred to Senate Economic Growth Committee"
+      },
+      {
+        "ActionDate": "12/7/2026",
+        "HistoryAction": "Reported from Senate Committee with Amendments, 2nd Reading"
+      },
+      {
+        "ActionDate": "12/7/2026",
+        "HistoryAction": "Referred to Senate Budget and Appropriations Committee"
       }
     ],
-    "last_action": "Introduced in the Senate, Referred to Senate Economic Growth Committee",
-    "last_action_date": "5/11/2026",
+    "last_action": "Referred to Senate Budget and Appropriations Committee",
+    "last_action_date": "12/7/2026",
     "prime_sponsors": [
       {
         "Full_Name": "Burzichelli, John J.",
@@ -316517,6 +317299,11 @@
         "Full_Name": "Henry, Owen",
         "SponsorDescription": " as Co-Sponsor",
         "BioLink": "/legislative-roster/470/senator-henry"
+      },
+      {
+        "Full_Name": "Greenstein, Linda R.",
+        "SponsorDescription": " as Co-Sponsor",
+        "BioLink": "/legislative-roster/329/senator-greenstein"
       }
     ],
     "documents": [
@@ -316528,9 +317315,69 @@
         "PDFLink": "/Bills/2026/S4500/4161_I1.PDF"
       }
     ],
-    "committee_votes": [],
+    "committee_votes": [
+      {
+        "House": "SEG",
+        "Agenda_Date": "12/7/2026",
+        "Action": "r/Sca",
+        "Votes_Yes": 5,
+        "Votes_No": 0,
+        "Not_Voting": 0,
+        "Abstains": 0,
+        "Vote_Type": "Roll Call",
+        "Agenda_Date_for_Votes": "2026-12-07T10:30:00.000Z",
+        "Agenda_Type": "M",
+        "Agenda_Sequence": 0
+      }
+    ],
     "floor_votes": [],
-    "committee_roll_calls": [],
+    "committee_roll_calls": [
+      {
+        "FullName": "Cruz-Perez, Nilsa I.",
+        "Vote": "Yes",
+        "Position": "(C)",
+        "AgendaDate": "2026-12-07T10:30:00.000Z",
+        "CommitteeHouse": "SEG",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Turner, Shirley K.",
+        "Vote": "Yes",
+        "Position": "(V)",
+        "AgendaDate": "2026-12-07T10:30:00.000Z",
+        "CommitteeHouse": "SEG",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Corrado, Kristin M.",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:30:00.000Z",
+        "CommitteeHouse": "SEG",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Pennacchio, Joseph",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:30:00.000Z",
+        "CommitteeHouse": "SEG",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Timberlake, Britnee N.",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:30:00.000Z",
+        "CommitteeHouse": "SEG",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      }
+    ],
     "floor_roll_calls": [],
     "bill_type": "S",
     "num_prime_sponsors": 1,
@@ -327005,24 +327852,32 @@
     "governor_action": null
   },
   {
-    "content_hash": "97ecaab84df9628c83238c4393f5b5ea",
+    "content_hash": "5740a0e8f24c7ce28582a309727cd0c2",
     "bill_id": "S4226",
     "session": 2026,
     "url": "https://www.njleg.state.nj.us/bill-search/2026/S4226",
     "synopsis": "Increases amount of certain grant funds available to local governments and non-profit organizations for recreation and conservation purposes.",
-    "committee": "Environment and Energy",
-    "current_status": "SEN",
+    "committee": "Budget and Appropriations",
+    "current_status": "SBA",
     "fiscal_note": "This bill has been certified by OLS for a fiscal note.",
-    "identical_bill": null,
+    "identical_bill": "A5740  ",
     "last_session_bill": null,
     "history": [
       {
         "ActionDate": "5/14/2026",
         "HistoryAction": "Introduced in the Senate, Referred to Senate Environment and Energy Committee"
+      },
+      {
+        "ActionDate": "12/7/2026",
+        "HistoryAction": "Reported from Senate Committee, 2nd Reading"
+      },
+      {
+        "ActionDate": "12/7/2026",
+        "HistoryAction": "Referred to Senate Budget and Appropriations Committee"
       }
     ],
-    "last_action": "Introduced in the Senate, Referred to Senate Environment and Energy Committee",
-    "last_action_date": "5/14/2026",
+    "last_action": "Referred to Senate Budget and Appropriations Committee",
+    "last_action_date": "12/7/2026",
     "prime_sponsors": [
       {
         "Full_Name": "Zwicker, Andrew",
@@ -327040,9 +327895,69 @@
         "PDFLink": "/Bills/2026/S4500/4226_I1.PDF"
       }
     ],
-    "committee_votes": [],
+    "committee_votes": [
+      {
+        "House": "SEN",
+        "Agenda_Date": "12/7/2026",
+        "Action": "r/favorably",
+        "Votes_Yes": 4,
+        "Votes_No": 0,
+        "Not_Voting": 1,
+        "Abstains": 0,
+        "Vote_Type": "Roll Call",
+        "Agenda_Date_for_Votes": "2026-12-07T10:00:00.000Z",
+        "Agenda_Type": "M",
+        "Agenda_Sequence": 0
+      }
+    ],
     "floor_votes": [],
-    "committee_roll_calls": [],
+    "committee_roll_calls": [
+      {
+        "FullName": "Smith, Bob",
+        "Vote": "Yes",
+        "Position": "(C)",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SEN",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Greenstein, Linda R.",
+        "Vote": "Yes",
+        "Position": "(V)",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SEN",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Corrado, Kristin M.",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SEN",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "McKeon, John F.",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SEN",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Space, Parker",
+        "Vote": "Not Voting",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SEN",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      }
+    ],
     "floor_roll_calls": [],
     "bill_type": "S",
     "num_prime_sponsors": null,
@@ -332679,24 +333594,32 @@
     "governor_action": null
   },
   {
-    "content_hash": "2b4c0b9b83a29241a3baf111d0b848e3",
+    "content_hash": "41092e5e1203bca7ad2379f7d39321dc",
     "bill_id": "S4295",
     "session": 2026,
     "url": "https://www.njleg.state.nj.us/bill-search/2026/S4295",
     "synopsis": "Allows certain parties to sue construction company for commission of or alleged commission of various actions.",
-    "committee": "Commerce",
-    "current_status": "SCM",
+    "committee": "Budget and Appropriations",
+    "current_status": "SBA",
     "fiscal_note": "This bill has not been certified by OLS for a fiscal note.",
-    "identical_bill": "A5052  ",
+    "identical_bill": "A5052",
     "last_session_bill": null,
     "history": [
       {
         "ActionDate": "5/14/2026",
         "HistoryAction": "Introduced in the Senate, Referred to Senate Commerce Committee"
+      },
+      {
+        "ActionDate": "12/7/2026",
+        "HistoryAction": "Reported from Senate Committee with Amendments, 2nd Reading"
+      },
+      {
+        "ActionDate": "12/7/2026",
+        "HistoryAction": "Referred to Senate Budget and Appropriations Committee"
       }
     ],
-    "last_action": "Introduced in the Senate, Referred to Senate Commerce Committee",
-    "last_action_date": "5/14/2026",
+    "last_action": "Referred to Senate Budget and Appropriations Committee",
+    "last_action_date": "12/7/2026",
     "prime_sponsors": [
       {
         "Full_Name": "Ruiz, M. Teresa",
@@ -332714,9 +333637,69 @@
         "PDFLink": "/Bills/2026/S4500/4295_I1.PDF"
       }
     ],
-    "committee_votes": [],
+    "committee_votes": [
+      {
+        "House": "SCM",
+        "Agenda_Date": "12/7/2026",
+        "Action": "r/Sca",
+        "Votes_Yes": 3,
+        "Votes_No": 2,
+        "Not_Voting": 0,
+        "Abstains": 0,
+        "Vote_Type": "Roll Call",
+        "Agenda_Date_for_Votes": "2026-12-07T10:00:00.000Z",
+        "Agenda_Type": "M",
+        "Agenda_Sequence": 0
+      }
+    ],
     "floor_votes": [],
-    "committee_roll_calls": [],
+    "committee_roll_calls": [
+      {
+        "FullName": "Lagana, Joseph A.",
+        "Vote": "Yes",
+        "Position": "(C)",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SCM",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Cryan, Joseph P.",
+        "Vote": "Yes",
+        "Position": "(V)",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SCM",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Bramnick, Jon M.",
+        "Vote": "No",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SCM",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Johnson, Gordon M.",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SCM",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Singer, Robert W.",
+        "Vote": "No",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SCM",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      }
+    ],
     "floor_roll_calls": [],
     "bill_type": "S",
     "num_prime_sponsors": null,
@@ -341991,13 +342974,13 @@
     "governor_action": null
   },
   {
-    "content_hash": "f0dc8f59ccde69c74091c9fad0d7c50d",
+    "content_hash": "418a782a7d89d5be297a6c4d336def25",
     "bill_id": "S4380",
     "session": 2026,
     "url": "https://www.njleg.state.nj.us/bill-search/2026/S4380",
     "synopsis": "Requires automobile insurers to provide notice that Medicare and Medicaid may not be used as primary coverage for PIP benefits. ",
-    "committee": "Commerce",
-    "current_status": "SCM",
+    "committee": "2nd Reading in the Senate",
+    "current_status": "2RS",
     "fiscal_note": "This bill has not been certified by OLS for a fiscal note.",
     "identical_bill": null,
     "last_session_bill": null,
@@ -342005,10 +342988,14 @@
       {
         "ActionDate": "6/1/2026",
         "HistoryAction": "Introduced in the Senate, Referred to Senate Commerce Committee"
+      },
+      {
+        "ActionDate": "12/7/2026",
+        "HistoryAction": "Reported from Senate Committee as a Substitute, 2nd Reading"
       }
     ],
-    "last_action": "Introduced in the Senate, Referred to Senate Commerce Committee",
-    "last_action_date": "6/1/2026",
+    "last_action": "Reported from Senate Committee as a Substitute, 2nd Reading",
+    "last_action_date": "12/7/2026",
     "prime_sponsors": [
       {
         "Full_Name": "Singer, Robert W.",
@@ -342031,9 +343018,69 @@
         "PDFLink": "/Bills/2026/S4500/4380_I1.PDF"
       }
     ],
-    "committee_votes": [],
+    "committee_votes": [
+      {
+        "House": "SCM",
+        "Agenda_Date": "12/7/2026",
+        "Action": "r/SCS",
+        "Votes_Yes": 5,
+        "Votes_No": 0,
+        "Not_Voting": 0,
+        "Abstains": 0,
+        "Vote_Type": "Roll Call",
+        "Agenda_Date_for_Votes": "2026-12-07T10:00:00.000Z",
+        "Agenda_Type": "M",
+        "Agenda_Sequence": 0
+      }
+    ],
     "floor_votes": [],
-    "committee_roll_calls": [],
+    "committee_roll_calls": [
+      {
+        "FullName": "Lagana, Joseph A.",
+        "Vote": "Yes",
+        "Position": "(C)",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SCM",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Cryan, Joseph P.",
+        "Vote": "Yes",
+        "Position": "(V)",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SCM",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Bramnick, Jon M.",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SCM",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Johnson, Gordon M.",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SCM",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Singer, Robert W.",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SCM",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      }
+    ],
     "floor_roll_calls": [],
     "bill_type": "S",
     "num_prime_sponsors": null,
@@ -345238,13 +346285,13 @@
     "governor_action": null
   },
   {
-    "content_hash": "f0dc8f59ccde69c74091c9fad0d7c50d",
+    "content_hash": "ea798dfd2c6da09f60e9fcc14fa397e1",
     "bill_id": "S4396",
     "session": 2026,
     "url": "https://www.njleg.state.nj.us/bill-search/2026/S4396",
     "synopsis": "Modifies certain provisions of law concerning speech-language specialists.",
-    "committee": "Commerce",
-    "current_status": "SCM",
+    "committee": "Budget and Appropriations",
+    "current_status": "SBA",
     "fiscal_note": "This bill has been certified by OLS for a fiscal note.",
     "identical_bill": "A4954",
     "last_session_bill": null,
@@ -345252,10 +346299,18 @@
       {
         "ActionDate": "6/1/2026",
         "HistoryAction": "Introduced in the Senate, Referred to Senate Commerce Committee"
+      },
+      {
+        "ActionDate": "12/7/2026",
+        "HistoryAction": "Reported from Senate Committee, 2nd Reading"
+      },
+      {
+        "ActionDate": "12/7/2026",
+        "HistoryAction": "Referred to Senate Budget and Appropriations Committee"
       }
     ],
-    "last_action": "Introduced in the Senate, Referred to Senate Commerce Committee",
-    "last_action_date": "6/1/2026",
+    "last_action": "Referred to Senate Budget and Appropriations Committee",
+    "last_action_date": "12/7/2026",
     "prime_sponsors": [
       {
         "Full_Name": "McKnight, Angela V.",
@@ -345273,9 +346328,69 @@
         "PDFLink": "/Bills/2026/S4500/4396_I1.PDF"
       }
     ],
-    "committee_votes": [],
+    "committee_votes": [
+      {
+        "House": "SCM",
+        "Agenda_Date": "12/7/2026",
+        "Action": "r/favorably",
+        "Votes_Yes": 4,
+        "Votes_No": 0,
+        "Not_Voting": 0,
+        "Abstains": 1,
+        "Vote_Type": "Roll Call",
+        "Agenda_Date_for_Votes": "2026-12-07T10:00:00.000Z",
+        "Agenda_Type": "M",
+        "Agenda_Sequence": 0
+      }
+    ],
     "floor_votes": [],
-    "committee_roll_calls": [],
+    "committee_roll_calls": [
+      {
+        "FullName": "Lagana, Joseph A.",
+        "Vote": "Yes",
+        "Position": "(C)",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SCM",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Cryan, Joseph P.",
+        "Vote": "Yes",
+        "Position": "(V)",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SCM",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Bramnick, Jon M.",
+        "Vote": "Abstain",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SCM",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Johnson, Gordon M.",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SCM",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Singer, Robert W.",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SCM",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      }
+    ],
     "floor_roll_calls": [],
     "bill_type": "S",
     "num_prime_sponsors": null,
@@ -375519,24 +376634,32 @@
     "governor_action": null
   },
   {
-    "content_hash": "62b6b06664a72f0bc821d58fb5a7242a",
+    "content_hash": "34ee8e67690b77e7cdc19e0ed52cedcc",
     "bill_id": "S4578",
     "session": 2026,
     "url": "https://www.njleg.state.nj.us/bill-search/2026/S4578",
     "synopsis": "Authorizes local governments and nonprofit organizations to utilize certain constitutionally dedicated CBT revenues for administrative expenses.",
-    "committee": "Environment and Energy",
-    "current_status": "SEN",
-    "fiscal_note": null,
+    "committee": "Budget and Appropriations",
+    "current_status": "SBA",
+    "fiscal_note": "This bill has not been certified by OLS for a fiscal note.",
     "identical_bill": "A5101",
     "last_session_bill": null,
     "history": [
       {
         "ActionDate": "9/28/2026",
         "HistoryAction": "Introduced in the Senate, Referred to Senate Environment and Energy Committee"
+      },
+      {
+        "ActionDate": "12/7/2026",
+        "HistoryAction": "Reported from Senate Committee, 2nd Reading"
+      },
+      {
+        "ActionDate": "12/7/2026",
+        "HistoryAction": "Referred to Senate Budget and Appropriations Committee"
       }
     ],
-    "last_action": "Introduced in the Senate, Referred to Senate Environment and Energy Committee",
-    "last_action_date": "9/28/2026",
+    "last_action": "Referred to Senate Budget and Appropriations Committee",
+    "last_action_date": "12/7/2026",
     "prime_sponsors": [
       {
         "Full_Name": "Burzichelli, John J.",
@@ -375544,14 +376667,88 @@
         "BioLink": "/legislative-roster/458/senator-burzichelli"
       }
     ],
-    "cosponsors": [],
-    "documents": [],
-    "committee_votes": [],
+    "cosponsors": [
+      {
+        "Full_Name": "Greenstein, Linda R.",
+        "SponsorDescription": " as Co-Sponsor",
+        "BioLink": "/legislative-roster/329/senator-greenstein"
+      }
+    ],
+    "documents": [
+      {
+        "Description": "Introduced",
+        "DocumentComment": "",
+        "Number_Of_Pages": 5,
+        "HTML_Link": "/Bills/2026/S5000/4578_I1.HTM",
+        "PDFLink": "/Bills/2026/S5000/4578_I1.PDF"
+      }
+    ],
+    "committee_votes": [
+      {
+        "House": "SEN",
+        "Agenda_Date": "12/7/2026",
+        "Action": "r/favorably",
+        "Votes_Yes": 4,
+        "Votes_No": 0,
+        "Not_Voting": 1,
+        "Abstains": 0,
+        "Vote_Type": "Roll Call",
+        "Agenda_Date_for_Votes": "2026-12-07T10:00:00.000Z",
+        "Agenda_Type": "M",
+        "Agenda_Sequence": 0
+      }
+    ],
     "floor_votes": [],
-    "committee_roll_calls": [],
+    "committee_roll_calls": [
+      {
+        "FullName": "Smith, Bob",
+        "Vote": "Yes",
+        "Position": "(C)",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SEN",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Greenstein, Linda R.",
+        "Vote": "Yes",
+        "Position": "(V)",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SEN",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Corrado, Kristin M.",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SEN",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "McKeon, John F.",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SEN",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Space, Parker",
+        "Vote": "Not Voting",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SEN",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      }
+    ],
     "floor_roll_calls": [],
     "bill_type": "S",
-    "num_prime_sponsors": null,
+    "num_prime_sponsors": 1,
     "governor_action": null
   },
   {
@@ -378215,13 +379412,13 @@
     "governor_action": null
   },
   {
-    "content_hash": "918535f702ae9fb31cfd055b418c9304",
+    "content_hash": "16fb92f5ad1f9972eb6ea68d92c872f6",
     "bill_id": "S4631",
     "session": 2026,
     "url": "https://www.njleg.state.nj.us/bill-search/2026/S4631",
     "synopsis": "Amends FY2027 appropriations act to reassign a portion of appropriation for Eid Committee of New Jersey to Cultural Society of Bergen County to support Mom's Food Pantry.",
-    "committee": "Passed both Houses",
-    "current_status": "PBH",
+    "committee": "Bills and Joint Resolutions Signed by the Governor",
+    "current_status": "APP",
     "fiscal_note": "This bill has not been certified by OLS for a fiscal note.",
     "identical_bill": "A5442",
     "last_session_bill": null,
@@ -378249,10 +379446,14 @@
       {
         "ActionDate": "10/29/2026",
         "HistoryAction": "Passed Assembly (Passed Both Houses) (55-17-3)"
+      },
+      {
+        "ActionDate": "12/7/2026",
+        "HistoryAction": "Approved P.L.2026, c.111."
       }
     ],
-    "last_action": "Passed Assembly (Passed Both Houses) (55-17-3)",
-    "last_action_date": "10/29/2026",
+    "last_action": "Approved P.L.2026, c.111.",
+    "last_action_date": "12/7/2026",
     "prime_sponsors": [
       {
         "Full_Name": "Johnson, Gordon M.",
@@ -379310,7 +380511,7 @@
     ],
     "bill_type": "S",
     "num_prime_sponsors": 2,
-    "governor_action": null
+    "governor_action": "APP"
   },
   {
     "content_hash": "4900475e9dd7a52ff1a39657d63b234f",
@@ -381289,39 +382490,120 @@
     "governor_action": null
   },
   {
-    "content_hash": "e48c6320cc9fd26583beb05b54091b1e",
+    "content_hash": "8e72cd30d0b5d8aca917016dfec1de96",
     "bill_id": "S4650",
     "session": 2026,
     "url": "https://www.njleg.state.nj.us/bill-search/2026/S4650",
     "synopsis": "Establishes farm pesticide, herbicide, and fertilizer collection and disposal program.",
-    "committee": "Economic Growth",
-    "current_status": "SEG",
-    "fiscal_note": null,
+    "committee": "Budget and Appropriations",
+    "current_status": "SBA",
+    "fiscal_note": "This bill has been certified by OLS for a fiscal note.",
     "identical_bill": "A1541",
     "last_session_bill": "A5357 (1R) S1576",
     "history": [
       {
         "ActionDate": "10/1/2026",
         "HistoryAction": "Introduced in the Senate, Referred to Senate Economic Growth Committee"
+      },
+      {
+        "ActionDate": "12/7/2026",
+        "HistoryAction": "Reported from Senate Committee with Amendments, 2nd Reading"
+      },
+      {
+        "ActionDate": "12/7/2026",
+        "HistoryAction": "Referred to Senate Budget and Appropriations Committee"
       }
     ],
-    "last_action": "Introduced in the Senate, Referred to Senate Economic Growth Committee",
-    "last_action_date": "10/1/2026",
+    "last_action": "Referred to Senate Budget and Appropriations Committee",
+    "last_action_date": "12/7/2026",
     "prime_sponsors": [
       {
         "Full_Name": "Turner, Shirley K.",
         "SponsorDescription": " as Primary Sponsor",
         "BioLink": "/legislative-roster/47/senator-turner"
+      },
+      {
+        "Full_Name": "Greenstein, Linda R.",
+        "SponsorDescription": " as Primary Sponsor",
+        "BioLink": "/legislative-roster/329/senator-greenstein"
       }
     ],
     "cosponsors": [],
-    "documents": [],
-    "committee_votes": [],
+    "documents": [
+      {
+        "Description": "Introduced",
+        "DocumentComment": "",
+        "Number_Of_Pages": 4,
+        "HTML_Link": "/Bills/2026/S5000/4650_I1.HTM",
+        "PDFLink": "/Bills/2026/S5000/4650_I1.PDF"
+      }
+    ],
+    "committee_votes": [
+      {
+        "House": "SEG",
+        "Agenda_Date": "12/7/2026",
+        "Action": "r/Sca",
+        "Votes_Yes": 5,
+        "Votes_No": 0,
+        "Not_Voting": 0,
+        "Abstains": 0,
+        "Vote_Type": "Roll Call",
+        "Agenda_Date_for_Votes": "2026-12-07T10:30:00.000Z",
+        "Agenda_Type": "M",
+        "Agenda_Sequence": 0
+      }
+    ],
     "floor_votes": [],
-    "committee_roll_calls": [],
+    "committee_roll_calls": [
+      {
+        "FullName": "Cruz-Perez, Nilsa I.",
+        "Vote": "Yes",
+        "Position": "(C)",
+        "AgendaDate": "2026-12-07T10:30:00.000Z",
+        "CommitteeHouse": "SEG",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Turner, Shirley K.",
+        "Vote": "Yes",
+        "Position": "(V)",
+        "AgendaDate": "2026-12-07T10:30:00.000Z",
+        "CommitteeHouse": "SEG",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Corrado, Kristin M.",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:30:00.000Z",
+        "CommitteeHouse": "SEG",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Pennacchio, Joseph",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:30:00.000Z",
+        "CommitteeHouse": "SEG",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Timberlake, Britnee N.",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:30:00.000Z",
+        "CommitteeHouse": "SEG",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      }
+    ],
     "floor_roll_calls": [],
     "bill_type": "S",
-    "num_prime_sponsors": null,
+    "num_prime_sponsors": 2,
     "governor_action": null
   },
   {
@@ -389430,39 +390712,116 @@
     "governor_action": null
   },
   {
-    "content_hash": "2548f58c69cfa432d7676bd69c444c9d",
+    "content_hash": "fd2f862f7dc91885f922ee32f6535b47",
     "bill_id": "S4799",
     "session": 2026,
     "url": "https://www.njleg.state.nj.us/bill-search/2026/S4799",
     "synopsis": "Establishes electronic delivery as default method for health insurance communications.",
-    "committee": "Commerce",
-    "current_status": "SCM",
-    "fiscal_note": null,
+    "committee": "2nd Reading in the Senate",
+    "current_status": "2RS",
+    "fiscal_note": "This bill has not been certified by OLS for a fiscal note.",
     "identical_bill": null,
     "last_session_bill": null,
     "history": [
       {
         "ActionDate": "10/8/2026",
         "HistoryAction": "Introduced in the Senate, Referred to Senate Commerce Committee"
+      },
+      {
+        "ActionDate": "12/7/2026",
+        "HistoryAction": "Reported from Senate Committee with Amendments, 2nd Reading"
       }
     ],
-    "last_action": "Introduced in the Senate, Referred to Senate Commerce Committee",
-    "last_action_date": "10/8/2026",
+    "last_action": "Reported from Senate Committee with Amendments, 2nd Reading",
+    "last_action_date": "12/7/2026",
     "prime_sponsors": [
       {
         "Full_Name": "Lagana, Joseph A.",
         "SponsorDescription": " as Primary Sponsor",
         "BioLink": "/legislative-roster/411/senator-lagana"
+      },
+      {
+        "Full_Name": "Singer, Robert W.",
+        "SponsorDescription": " as Primary Sponsor",
+        "BioLink": "/legislative-roster/93/senator-singer"
       }
     ],
     "cosponsors": [],
-    "documents": [],
-    "committee_votes": [],
+    "documents": [
+      {
+        "Description": "Introduced",
+        "DocumentComment": "",
+        "Number_Of_Pages": 6,
+        "HTML_Link": "/Bills/2026/S5000/4799_I1.HTM",
+        "PDFLink": "/Bills/2026/S5000/4799_I1.PDF"
+      }
+    ],
+    "committee_votes": [
+      {
+        "House": "SCM",
+        "Agenda_Date": "12/7/2026",
+        "Action": "r/Sca",
+        "Votes_Yes": 3,
+        "Votes_No": 2,
+        "Not_Voting": 0,
+        "Abstains": 0,
+        "Vote_Type": "Roll Call",
+        "Agenda_Date_for_Votes": "2026-12-07T10:00:00.000Z",
+        "Agenda_Type": "M",
+        "Agenda_Sequence": 0
+      }
+    ],
     "floor_votes": [],
-    "committee_roll_calls": [],
+    "committee_roll_calls": [
+      {
+        "FullName": "Lagana, Joseph A.",
+        "Vote": "Yes",
+        "Position": "(C)",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SCM",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Cryan, Joseph P.",
+        "Vote": "No",
+        "Position": "(V)",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SCM",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Bramnick, Jon M.",
+        "Vote": "No",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SCM",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Johnson, Gordon M.",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SCM",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Singer, Robert W.",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SCM",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      }
+    ],
     "floor_roll_calls": [],
     "bill_type": "S",
-    "num_prime_sponsors": null,
+    "num_prime_sponsors": 2,
     "governor_action": null
   },
   {
@@ -390597,13 +391956,13 @@
     "governor_action": null
   },
   {
-    "content_hash": "ffdb5806b0780ec45f675bccc02e3687",
+    "content_hash": "8fb5330d2f1703cdb6f2dce22c273b9b",
     "bill_id": "S4821",
     "session": 2026,
     "url": "https://www.njleg.state.nj.us/bill-search/2026/S4821",
     "synopsis": "Aligns criteria for designating endangered and threatened wildlife and plant species with federal standards.",
-    "committee": "Environment and Energy",
-    "current_status": "SEN",
+    "committee": "2nd Reading in the Senate",
+    "current_status": "2RS",
     "fiscal_note": "This bill has not been certified by OLS for a fiscal note.",
     "identical_bill": "A5638",
     "last_session_bill": null,
@@ -390611,15 +391970,24 @@
       {
         "ActionDate": "10/15/2026",
         "HistoryAction": "Introduced in the Senate, Referred to Senate Environment and Energy Committee"
+      },
+      {
+        "ActionDate": "12/7/2026",
+        "HistoryAction": "Reported from Senate Committee with Amendments, 2nd Reading"
       }
     ],
-    "last_action": "Introduced in the Senate, Referred to Senate Environment and Energy Committee",
-    "last_action_date": "10/15/2026",
+    "last_action": "Reported from Senate Committee with Amendments, 2nd Reading",
+    "last_action_date": "12/7/2026",
     "prime_sponsors": [
       {
         "Full_Name": "Smith, Bob",
         "SponsorDescription": " as Primary Sponsor",
         "BioLink": "/legislative-roster/53/senator-smith"
+      },
+      {
+        "Full_Name": "Zwicker, Andrew",
+        "SponsorDescription": " as Primary Sponsor",
+        "BioLink": "/legislative-roster/436/senator-zwicker"
       }
     ],
     "cosponsors": [],
@@ -390632,22 +392000,82 @@
         "PDFLink": "/Bills/2026/S5000/4821_I1.PDF"
       }
     ],
-    "committee_votes": [],
+    "committee_votes": [
+      {
+        "House": "SEN",
+        "Agenda_Date": "12/7/2026",
+        "Action": "r/Sca",
+        "Votes_Yes": 4,
+        "Votes_No": 0,
+        "Not_Voting": 1,
+        "Abstains": 0,
+        "Vote_Type": "Roll Call",
+        "Agenda_Date_for_Votes": "2026-12-07T10:00:00.000Z",
+        "Agenda_Type": "M",
+        "Agenda_Sequence": 0
+      }
+    ],
     "floor_votes": [],
-    "committee_roll_calls": [],
+    "committee_roll_calls": [
+      {
+        "FullName": "Smith, Bob",
+        "Vote": "Yes",
+        "Position": "(C)",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SEN",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Greenstein, Linda R.",
+        "Vote": "Yes",
+        "Position": "(V)",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SEN",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Corrado, Kristin M.",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SEN",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "McKeon, John F.",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SEN",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Space, Parker",
+        "Vote": "Not Voting",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SEN",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      }
+    ],
     "floor_roll_calls": [],
     "bill_type": "S",
-    "num_prime_sponsors": null,
+    "num_prime_sponsors": 2,
     "governor_action": null
   },
   {
-    "content_hash": "7b0c81ea835afc8850f37a63a7dc10d7",
+    "content_hash": "6cdb28a37fc7ead632369942f62c8f02",
     "bill_id": "S4822",
     "session": 2026,
     "url": "https://www.njleg.state.nj.us/bill-search/2026/S4822",
     "synopsis": "Modifies certain requirements of corporation business tax benefit certificate transfer program.",
-    "committee": "Economic Growth",
-    "current_status": "SEG",
+    "committee": "Budget and Appropriations",
+    "current_status": "SBA",
     "fiscal_note": "This bill has been certified by OLS for a fiscal note.",
     "identical_bill": "A5693",
     "last_session_bill": null,
@@ -390655,10 +392083,18 @@
       {
         "ActionDate": "10/15/2026",
         "HistoryAction": "Introduced in the Senate, Referred to Senate Economic Growth Committee"
+      },
+      {
+        "ActionDate": "12/7/2026",
+        "HistoryAction": "Reported from Senate Committee, 2nd Reading"
+      },
+      {
+        "ActionDate": "12/7/2026",
+        "HistoryAction": "Referred to Senate Budget and Appropriations Committee"
       }
     ],
-    "last_action": "Introduced in the Senate, Referred to Senate Economic Growth Committee",
-    "last_action_date": "10/15/2026",
+    "last_action": "Referred to Senate Budget and Appropriations Committee",
+    "last_action_date": "12/7/2026",
     "prime_sponsors": [
       {
         "Full_Name": "Zwicker, Andrew",
@@ -390676,9 +392112,69 @@
         "PDFLink": "/Bills/2026/S5000/4822_I1.PDF"
       }
     ],
-    "committee_votes": [],
+    "committee_votes": [
+      {
+        "House": "SEG",
+        "Agenda_Date": "12/7/2026",
+        "Action": "r/favorably",
+        "Votes_Yes": 5,
+        "Votes_No": 0,
+        "Not_Voting": 0,
+        "Abstains": 0,
+        "Vote_Type": "Roll Call",
+        "Agenda_Date_for_Votes": "2026-12-07T10:30:00.000Z",
+        "Agenda_Type": "M",
+        "Agenda_Sequence": 0
+      }
+    ],
     "floor_votes": [],
-    "committee_roll_calls": [],
+    "committee_roll_calls": [
+      {
+        "FullName": "Cruz-Perez, Nilsa I.",
+        "Vote": "Yes",
+        "Position": "(C)",
+        "AgendaDate": "2026-12-07T10:30:00.000Z",
+        "CommitteeHouse": "SEG",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Turner, Shirley K.",
+        "Vote": "Yes",
+        "Position": "(V)",
+        "AgendaDate": "2026-12-07T10:30:00.000Z",
+        "CommitteeHouse": "SEG",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Corrado, Kristin M.",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:30:00.000Z",
+        "CommitteeHouse": "SEG",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Pennacchio, Joseph",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:30:00.000Z",
+        "CommitteeHouse": "SEG",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Timberlake, Britnee N.",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:30:00.000Z",
+        "CommitteeHouse": "SEG",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      }
+    ],
     "floor_roll_calls": [],
     "bill_type": "S",
     "num_prime_sponsors": null,
@@ -390905,13 +392401,13 @@
     "governor_action": null
   },
   {
-    "content_hash": "7b0c81ea835afc8850f37a63a7dc10d7",
+    "content_hash": "6cdb28a37fc7ead632369942f62c8f02",
     "bill_id": "S4828",
     "session": 2026,
     "url": "https://www.njleg.state.nj.us/bill-search/2026/S4828",
     "synopsis": "Extends eligibility for sales and use tax exemption certificate program administered by EDA to include certain projects undertaken by clean energy product manufacturers.",
-    "committee": "Economic Growth",
-    "current_status": "SEG",
+    "committee": "Budget and Appropriations",
+    "current_status": "SBA",
     "fiscal_note": "This bill has been certified by OLS for a fiscal note.",
     "identical_bill": "A5694",
     "last_session_bill": null,
@@ -390919,10 +392415,18 @@
       {
         "ActionDate": "10/15/2026",
         "HistoryAction": "Introduced in the Senate, Referred to Senate Economic Growth Committee"
+      },
+      {
+        "ActionDate": "12/7/2026",
+        "HistoryAction": "Reported from Senate Committee, 2nd Reading"
+      },
+      {
+        "ActionDate": "12/7/2026",
+        "HistoryAction": "Referred to Senate Budget and Appropriations Committee"
       }
     ],
-    "last_action": "Introduced in the Senate, Referred to Senate Economic Growth Committee",
-    "last_action_date": "10/15/2026",
+    "last_action": "Referred to Senate Budget and Appropriations Committee",
+    "last_action_date": "12/7/2026",
     "prime_sponsors": [
       {
         "Full_Name": "Zwicker, Andrew",
@@ -390940,22 +392444,82 @@
         "PDFLink": "/Bills/2026/S5000/4828_I1.PDF"
       }
     ],
-    "committee_votes": [],
+    "committee_votes": [
+      {
+        "House": "SEG",
+        "Agenda_Date": "12/7/2026",
+        "Action": "r/favorably",
+        "Votes_Yes": 5,
+        "Votes_No": 0,
+        "Not_Voting": 0,
+        "Abstains": 0,
+        "Vote_Type": "Roll Call",
+        "Agenda_Date_for_Votes": "2026-12-07T10:30:00.000Z",
+        "Agenda_Type": "M",
+        "Agenda_Sequence": 0
+      }
+    ],
     "floor_votes": [],
-    "committee_roll_calls": [],
+    "committee_roll_calls": [
+      {
+        "FullName": "Cruz-Perez, Nilsa I.",
+        "Vote": "Yes",
+        "Position": "(C)",
+        "AgendaDate": "2026-12-07T10:30:00.000Z",
+        "CommitteeHouse": "SEG",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Turner, Shirley K.",
+        "Vote": "Yes",
+        "Position": "(V)",
+        "AgendaDate": "2026-12-07T10:30:00.000Z",
+        "CommitteeHouse": "SEG",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Corrado, Kristin M.",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:30:00.000Z",
+        "CommitteeHouse": "SEG",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Pennacchio, Joseph",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:30:00.000Z",
+        "CommitteeHouse": "SEG",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Timberlake, Britnee N.",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:30:00.000Z",
+        "CommitteeHouse": "SEG",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      }
+    ],
     "floor_roll_calls": [],
     "bill_type": "S",
     "num_prime_sponsors": null,
     "governor_action": null
   },
   {
-    "content_hash": "f789f51c6cba3919237581e227d6a706",
+    "content_hash": "ad61b42f6c8bb24e6826a296fb415d20",
     "bill_id": "S4829",
     "session": 2026,
     "url": "https://www.njleg.state.nj.us/bill-search/2026/S4829",
     "synopsis": "Authorizes Secretary of Higher Education to impose a fine against an institution of higher education that fails to appropriately respond to a student's allegation of sexual assault by another student.",
-    "committee": "Higher Education",
-    "current_status": "SHI",
+    "committee": "Budget and Appropriations",
+    "current_status": "SBA",
     "fiscal_note": "This bill has not been certified by OLS for a fiscal note.",
     "identical_bill": "A3091",
     "last_session_bill": "A2302",
@@ -390963,18 +392527,37 @@
       {
         "ActionDate": "10/15/2026",
         "HistoryAction": "Introduced in the Senate, Referred to Senate Higher Education Committee"
+      },
+      {
+        "ActionDate": "12/7/2026",
+        "HistoryAction": "Reported from Senate Committee with Amendments, 2nd Reading"
+      },
+      {
+        "ActionDate": "12/7/2026",
+        "HistoryAction": "Referred to Senate Budget and Appropriations Committee"
       }
     ],
-    "last_action": "Introduced in the Senate, Referred to Senate Higher Education Committee",
-    "last_action_date": "10/15/2026",
+    "last_action": "Referred to Senate Budget and Appropriations Committee",
+    "last_action_date": "12/7/2026",
     "prime_sponsors": [
       {
         "Full_Name": "Cryan, Joseph P.",
         "SponsorDescription": " as Primary Sponsor",
         "BioLink": "/legislative-roster/406/senator-cryan"
+      },
+      {
+        "Full_Name": "Moriarty, Paul D.",
+        "SponsorDescription": " as Primary Sponsor",
+        "BioLink": "/legislative-roster/461/senator-moriarty"
       }
     ],
-    "cosponsors": [],
+    "cosponsors": [
+      {
+        "Full_Name": "Diegnan, Patrick J., Jr.",
+        "SponsorDescription": " as Co-Sponsor",
+        "BioLink": "/legislative-roster/387/senator-diegnan"
+      }
+    ],
     "documents": [
       {
         "Description": "Introduced",
@@ -390984,12 +392567,72 @@
         "PDFLink": "/Bills/2026/S5000/4829_I1.PDF"
       }
     ],
-    "committee_votes": [],
+    "committee_votes": [
+      {
+        "House": "SHI",
+        "Agenda_Date": "12/7/2026",
+        "Action": "r/Sca",
+        "Votes_Yes": 4,
+        "Votes_No": 0,
+        "Not_Voting": 1,
+        "Abstains": 0,
+        "Vote_Type": "Roll Call",
+        "Agenda_Date_for_Votes": "2026-12-07T13:00:00.000Z",
+        "Agenda_Type": "M",
+        "Agenda_Sequence": 0
+      }
+    ],
     "floor_votes": [],
-    "committee_roll_calls": [],
+    "committee_roll_calls": [
+      {
+        "FullName": "Cryan, Joseph P.",
+        "Vote": "Yes",
+        "Position": "(C)",
+        "AgendaDate": "2026-12-07T13:00:00.000Z",
+        "CommitteeHouse": "SHI",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Zwicker, Andrew",
+        "Vote": "Yes",
+        "Position": "(V)",
+        "AgendaDate": "2026-12-07T13:00:00.000Z",
+        "CommitteeHouse": "SHI",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Amato, Carmen F.",
+        "Vote": "Not Voting",
+        "Position": "",
+        "AgendaDate": "2026-12-07T13:00:00.000Z",
+        "CommitteeHouse": "SHI",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Moriarty, Paul D.",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T13:00:00.000Z",
+        "CommitteeHouse": "SHI",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Singer, Robert W.",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T13:00:00.000Z",
+        "CommitteeHouse": "SHI",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      }
+    ],
     "floor_roll_calls": [],
     "bill_type": "S",
-    "num_prime_sponsors": null,
+    "num_prime_sponsors": 2,
     "governor_action": null
   },
   {
@@ -393856,13 +395499,13 @@
     "governor_action": null
   },
   {
-    "content_hash": "2755b46b2cfb90b9ff3ac8d1ab98e8f7",
+    "content_hash": "ad3d98598dc8855a39fdfe3a5e0ff721",
     "bill_id": "S4894",
     "session": 2026,
     "url": "https://www.njleg.state.nj.us/bill-search/2026/S4894",
     "synopsis": "Requires use of uniform campus climate survey by institutions of higher education.",
-    "committee": "Higher Education",
-    "current_status": "SHI",
+    "committee": "Budget and Appropriations",
+    "current_status": "SBA",
     "fiscal_note": "This bill has been certified by OLS for a fiscal note.",
     "identical_bill": "A5597",
     "last_session_bill": null,
@@ -393870,10 +395513,18 @@
       {
         "ActionDate": "11/23/2026",
         "HistoryAction": "Introduced in the Senate, Referred to Senate Higher Education Committee"
+      },
+      {
+        "ActionDate": "12/7/2026",
+        "HistoryAction": "Reported from Senate Committee with Amendments, 2nd Reading"
+      },
+      {
+        "ActionDate": "12/7/2026",
+        "HistoryAction": "Referred to Senate Budget and Appropriations Committee"
       }
     ],
-    "last_action": "Introduced in the Senate, Referred to Senate Higher Education Committee",
-    "last_action_date": "11/23/2026",
+    "last_action": "Referred to Senate Budget and Appropriations Committee",
+    "last_action_date": "12/7/2026",
     "prime_sponsors": [
       {
         "Full_Name": "Schepisi, Holly T.",
@@ -393887,10 +395538,78 @@
       }
     ],
     "cosponsors": [],
-    "documents": [],
-    "committee_votes": [],
+    "documents": [
+      {
+        "Description": "Introduced",
+        "DocumentComment": "",
+        "Number_Of_Pages": 5,
+        "HTML_Link": "/Bills/2026/S5000/4894_I1.HTM",
+        "PDFLink": "/Bills/2026/S5000/4894_I1.PDF"
+      }
+    ],
+    "committee_votes": [
+      {
+        "House": "SHI",
+        "Agenda_Date": "12/7/2026",
+        "Action": "r/Sca",
+        "Votes_Yes": 4,
+        "Votes_No": 0,
+        "Not_Voting": 1,
+        "Abstains": 0,
+        "Vote_Type": "Roll Call",
+        "Agenda_Date_for_Votes": "2026-12-07T13:00:00.000Z",
+        "Agenda_Type": "M",
+        "Agenda_Sequence": 0
+      }
+    ],
     "floor_votes": [],
-    "committee_roll_calls": [],
+    "committee_roll_calls": [
+      {
+        "FullName": "Cryan, Joseph P.",
+        "Vote": "Yes",
+        "Position": "(C)",
+        "AgendaDate": "2026-12-07T13:00:00.000Z",
+        "CommitteeHouse": "SHI",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Zwicker, Andrew",
+        "Vote": "Yes",
+        "Position": "(V)",
+        "AgendaDate": "2026-12-07T13:00:00.000Z",
+        "CommitteeHouse": "SHI",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Amato, Carmen F.",
+        "Vote": "Not Voting",
+        "Position": "",
+        "AgendaDate": "2026-12-07T13:00:00.000Z",
+        "CommitteeHouse": "SHI",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Moriarty, Paul D.",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T13:00:00.000Z",
+        "CommitteeHouse": "SHI",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Singer, Robert W.",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T13:00:00.000Z",
+        "CommitteeHouse": "SHI",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      }
+    ],
     "floor_roll_calls": [],
     "bill_type": "S",
     "num_prime_sponsors": null,
@@ -395740,24 +397459,28 @@
     "governor_action": null
   },
   {
-    "content_hash": "5d4c1fd4d6bac96a9b1281f53486f349",
+    "content_hash": "740efdda5fadd85b7c888a49801c061d",
     "bill_id": "S4943",
     "session": 2026,
     "url": "https://www.njleg.state.nj.us/bill-search/2026/S4943",
     "synopsis": "Prohibits use of lapse in automobile insurance coverage as rating factor in automobile insurance underwriting following death of policyholder.",
-    "committee": "Commerce",
-    "current_status": "SCM",
-    "fiscal_note": null,
+    "committee": "2nd Reading in the Senate",
+    "current_status": "2RS",
+    "fiscal_note": "This bill has not been certified by OLS for a fiscal note.",
     "identical_bill": null,
     "last_session_bill": null,
     "history": [
       {
         "ActionDate": "11/23/2026",
         "HistoryAction": "Introduced in the Senate, Referred to Senate Commerce Committee"
+      },
+      {
+        "ActionDate": "12/7/2026",
+        "HistoryAction": "Reported from Senate Committee with Amendments, 2nd Reading"
       }
     ],
-    "last_action": "Introduced in the Senate, Referred to Senate Commerce Committee",
-    "last_action_date": "11/23/2026",
+    "last_action": "Reported from Senate Committee with Amendments, 2nd Reading",
+    "last_action_date": "12/7/2026",
     "prime_sponsors": [
       {
         "Full_Name": "Bramnick, Jon M.",
@@ -395770,14 +397493,88 @@
         "BioLink": "/legislative-roster/411/senator-lagana"
       }
     ],
-    "cosponsors": [],
-    "documents": [],
-    "committee_votes": [],
+    "cosponsors": [
+      {
+        "Full_Name": "McKnight, Angela V.",
+        "SponsorDescription": " as Co-Sponsor",
+        "BioLink": "/legislative-roster/483/senator-mcknight"
+      }
+    ],
+    "documents": [
+      {
+        "Description": "Introduced",
+        "DocumentComment": "",
+        "Number_Of_Pages": 3,
+        "HTML_Link": "/Bills/2026/S5000/4943_I1.HTM",
+        "PDFLink": "/Bills/2026/S5000/4943_I1.PDF"
+      }
+    ],
+    "committee_votes": [
+      {
+        "House": "SCM",
+        "Agenda_Date": "12/7/2026",
+        "Action": "r/Sca",
+        "Votes_Yes": 5,
+        "Votes_No": 0,
+        "Not_Voting": 0,
+        "Abstains": 0,
+        "Vote_Type": "Roll Call",
+        "Agenda_Date_for_Votes": "2026-12-07T10:00:00.000Z",
+        "Agenda_Type": "M",
+        "Agenda_Sequence": 0
+      }
+    ],
     "floor_votes": [],
-    "committee_roll_calls": [],
+    "committee_roll_calls": [
+      {
+        "FullName": "Lagana, Joseph A.",
+        "Vote": "Yes",
+        "Position": "(C)",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SCM",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Cryan, Joseph P.",
+        "Vote": "Yes",
+        "Position": "(V)",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SCM",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Bramnick, Jon M.",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SCM",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Johnson, Gordon M.",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SCM",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Singer, Robert W.",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SCM",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      }
+    ],
     "floor_roll_calls": [],
     "bill_type": "S",
-    "num_prime_sponsors": null,
+    "num_prime_sponsors": 2,
     "governor_action": null
   },
   {
@@ -397375,13 +399172,13 @@
     "governor_action": null
   },
   {
-    "content_hash": "2e86a1cc045aa11ffa1eaf190936ad96",
+    "content_hash": "c812703a9343a8a2e8276427182c2734",
     "bill_id": "S4983",
     "session": 2026,
     "url": "https://www.njleg.state.nj.us/bill-search/2026/S4983",
     "synopsis": "Requires Campus Sexual Assault Commission to host certain educational events; requires Office of Secretary of Higher Education to build capacity for coordinated community response to campus sexual assault.",
-    "committee": "Higher Education",
-    "current_status": "SHI",
+    "committee": "Budget and Appropriations",
+    "current_status": "SBA",
     "fiscal_note": "This bill has been certified by OLS for a fiscal note.",
     "identical_bill": "A5599",
     "last_session_bill": null,
@@ -397389,10 +399186,18 @@
       {
         "ActionDate": "11/30/2026",
         "HistoryAction": "Introduced in the Senate, Referred to Senate Higher Education Committee"
+      },
+      {
+        "ActionDate": "12/7/2026",
+        "HistoryAction": "Reported from Senate Committee, 2nd Reading"
+      },
+      {
+        "ActionDate": "12/7/2026",
+        "HistoryAction": "Referred to Senate Budget and Appropriations Committee"
       }
     ],
-    "last_action": "Introduced in the Senate, Referred to Senate Higher Education Committee",
-    "last_action_date": "11/30/2026",
+    "last_action": "Referred to Senate Budget and Appropriations Committee",
+    "last_action_date": "12/7/2026",
     "prime_sponsors": [
       {
         "Full_Name": "Greenstein, Linda R.",
@@ -397401,23 +399206,91 @@
       }
     ],
     "cosponsors": [],
-    "documents": [],
-    "committee_votes": [],
+    "documents": [
+      {
+        "Description": "Introduced",
+        "DocumentComment": "",
+        "Number_Of_Pages": 4,
+        "HTML_Link": "/Bills/2026/S5000/4983_I1.HTM",
+        "PDFLink": "/Bills/2026/S5000/4983_I1.PDF"
+      }
+    ],
+    "committee_votes": [
+      {
+        "House": "SHI",
+        "Agenda_Date": "12/7/2026",
+        "Action": "r/favorably",
+        "Votes_Yes": 4,
+        "Votes_No": 0,
+        "Not_Voting": 1,
+        "Abstains": 0,
+        "Vote_Type": "Roll Call",
+        "Agenda_Date_for_Votes": "2026-12-07T13:00:00.000Z",
+        "Agenda_Type": "M",
+        "Agenda_Sequence": 0
+      }
+    ],
     "floor_votes": [],
-    "committee_roll_calls": [],
+    "committee_roll_calls": [
+      {
+        "FullName": "Cryan, Joseph P.",
+        "Vote": "Yes",
+        "Position": "(C)",
+        "AgendaDate": "2026-12-07T13:00:00.000Z",
+        "CommitteeHouse": "SHI",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Zwicker, Andrew",
+        "Vote": "Yes",
+        "Position": "(V)",
+        "AgendaDate": "2026-12-07T13:00:00.000Z",
+        "CommitteeHouse": "SHI",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Amato, Carmen F.",
+        "Vote": "Not Voting",
+        "Position": "",
+        "AgendaDate": "2026-12-07T13:00:00.000Z",
+        "CommitteeHouse": "SHI",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Moriarty, Paul D.",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T13:00:00.000Z",
+        "CommitteeHouse": "SHI",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Singer, Robert W.",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T13:00:00.000Z",
+        "CommitteeHouse": "SHI",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      }
+    ],
     "floor_roll_calls": [],
     "bill_type": "S",
     "num_prime_sponsors": null,
     "governor_action": null
   },
   {
-    "content_hash": "2e86a1cc045aa11ffa1eaf190936ad96",
+    "content_hash": "43c8e307dbcd4fc2ef6d09c024d0f4e2",
     "bill_id": "S4984",
     "session": 2026,
     "url": "https://www.njleg.state.nj.us/bill-search/2026/S4984",
     "synopsis": "Expands duties of Campus Sexual Assault Commission; requires Secretary of Higher Education and institutions of higher education to designate certain safety-related liaisons.",
-    "committee": "Higher Education",
-    "current_status": "SHI",
+    "committee": "Budget and Appropriations",
+    "current_status": "SBA",
     "fiscal_note": "This bill has been certified by OLS for a fiscal note.",
     "identical_bill": "A5598 (1R)",
     "last_session_bill": null,
@@ -397425,25 +399298,122 @@
       {
         "ActionDate": "11/30/2026",
         "HistoryAction": "Introduced in the Senate, Referred to Senate Higher Education Committee"
+      },
+      {
+        "ActionDate": "12/7/2026",
+        "HistoryAction": "Reported from Senate Committee with Amendments, 2nd Reading"
+      },
+      {
+        "ActionDate": "12/7/2026",
+        "HistoryAction": "Referred to Senate Budget and Appropriations Committee"
       }
     ],
-    "last_action": "Introduced in the Senate, Referred to Senate Higher Education Committee",
-    "last_action_date": "11/30/2026",
+    "last_action": "Referred to Senate Budget and Appropriations Committee",
+    "last_action_date": "12/7/2026",
     "prime_sponsors": [
       {
         "Full_Name": "Greenstein, Linda R.",
         "SponsorDescription": " as Primary Sponsor",
         "BioLink": "/legislative-roster/329/senator-greenstein"
+      },
+      {
+        "Full_Name": "Bucco, Anthony M.",
+        "SponsorDescription": " as Primary Sponsor",
+        "BioLink": "/legislative-roster/419/senator-bucco"
       }
     ],
-    "cosponsors": [],
-    "documents": [],
-    "committee_votes": [],
+    "cosponsors": [
+      {
+        "Full_Name": "Turner, Shirley K.",
+        "SponsorDescription": " as Co-Sponsor",
+        "BioLink": "/legislative-roster/47/senator-turner"
+      },
+      {
+        "Full_Name": "McKnight, Angela V.",
+        "SponsorDescription": " as Co-Sponsor",
+        "BioLink": "/legislative-roster/483/senator-mcknight"
+      },
+      {
+        "Full_Name": "Cryan, Joseph P.",
+        "SponsorDescription": " as Co-Sponsor",
+        "BioLink": "/legislative-roster/406/senator-cryan"
+      }
+    ],
+    "documents": [
+      {
+        "Description": "Introduced",
+        "DocumentComment": "",
+        "Number_Of_Pages": 4,
+        "HTML_Link": "/Bills/2026/S5000/4984_I1.HTM",
+        "PDFLink": "/Bills/2026/S5000/4984_I1.PDF"
+      }
+    ],
+    "committee_votes": [
+      {
+        "House": "SHI",
+        "Agenda_Date": "12/7/2026",
+        "Action": "r/Sca",
+        "Votes_Yes": 4,
+        "Votes_No": 0,
+        "Not_Voting": 1,
+        "Abstains": 0,
+        "Vote_Type": "Roll Call",
+        "Agenda_Date_for_Votes": "2026-12-07T13:00:00.000Z",
+        "Agenda_Type": "M",
+        "Agenda_Sequence": 0
+      }
+    ],
     "floor_votes": [],
-    "committee_roll_calls": [],
+    "committee_roll_calls": [
+      {
+        "FullName": "Cryan, Joseph P.",
+        "Vote": "Yes",
+        "Position": "(C)",
+        "AgendaDate": "2026-12-07T13:00:00.000Z",
+        "CommitteeHouse": "SHI",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Zwicker, Andrew",
+        "Vote": "Yes",
+        "Position": "(V)",
+        "AgendaDate": "2026-12-07T13:00:00.000Z",
+        "CommitteeHouse": "SHI",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Amato, Carmen F.",
+        "Vote": "Not Voting",
+        "Position": "",
+        "AgendaDate": "2026-12-07T13:00:00.000Z",
+        "CommitteeHouse": "SHI",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Moriarty, Paul D.",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T13:00:00.000Z",
+        "CommitteeHouse": "SHI",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Singer, Robert W.",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T13:00:00.000Z",
+        "CommitteeHouse": "SHI",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      }
+    ],
     "floor_roll_calls": [],
     "bill_type": "S",
-    "num_prime_sponsors": null,
+    "num_prime_sponsors": 2,
     "governor_action": null
   },
   {
@@ -398199,13 +400169,13 @@
     "governor_action": null
   },
   {
-    "content_hash": "2e86a1cc045aa11ffa1eaf190936ad96",
+    "content_hash": "73d9444ce7a260849383a770fa209271",
     "bill_id": "S5006",
     "session": 2026,
     "url": "https://www.njleg.state.nj.us/bill-search/2026/S5006",
     "synopsis": "Requires four-year institutions of higher education to provide training on affirmative consent and certain federal Title IX requirements to first-year and transfer students.",
-    "committee": "Higher Education",
-    "current_status": "SHI",
+    "committee": "Budget and Appropriations",
+    "current_status": "SBA",
     "fiscal_note": "This bill has been certified by OLS for a fiscal note.",
     "identical_bill": "A5640",
     "last_session_bill": null,
@@ -398213,46 +400183,146 @@
       {
         "ActionDate": "11/30/2026",
         "HistoryAction": "Introduced in the Senate, Referred to Senate Higher Education Committee"
+      },
+      {
+        "ActionDate": "12/7/2026",
+        "HistoryAction": "Reported from Senate Committee as a Substitute, 2nd Reading"
+      },
+      {
+        "ActionDate": "12/7/2026",
+        "HistoryAction": "Referred to Senate Budget and Appropriations Committee"
       }
     ],
-    "last_action": "Introduced in the Senate, Referred to Senate Higher Education Committee",
-    "last_action_date": "11/30/2026",
+    "last_action": "Referred to Senate Budget and Appropriations Committee",
+    "last_action_date": "12/7/2026",
     "prime_sponsors": [
       {
         "Full_Name": "Ruiz, M. Teresa",
         "SponsorDescription": " as Primary Sponsor",
         "BioLink": "/legislative-roster/287/senator-ruiz"
+      },
+      {
+        "Full_Name": "Turner, Shirley K.",
+        "SponsorDescription": " as Primary Sponsor",
+        "BioLink": "/legislative-roster/47/senator-turner"
       }
     ],
-    "cosponsors": [],
-    "documents": [],
-    "committee_votes": [],
+    "cosponsors": [
+      {
+        "Full_Name": "McKnight, Angela V.",
+        "SponsorDescription": " as Co-Sponsor",
+        "BioLink": "/legislative-roster/483/senator-mcknight"
+      },
+      {
+        "Full_Name": "Cryan, Joseph P.",
+        "SponsorDescription": " as Co-Sponsor",
+        "BioLink": "/legislative-roster/406/senator-cryan"
+      }
+    ],
+    "documents": [
+      {
+        "Description": "Introduced",
+        "DocumentComment": "",
+        "Number_Of_Pages": 3,
+        "HTML_Link": "/Bills/2026/S5500/5006_I1.HTM",
+        "PDFLink": "/Bills/2026/S5500/5006_I1.PDF"
+      }
+    ],
+    "committee_votes": [
+      {
+        "House": "SHI",
+        "Agenda_Date": "12/7/2026",
+        "Action": "r/SCS",
+        "Votes_Yes": 4,
+        "Votes_No": 0,
+        "Not_Voting": 1,
+        "Abstains": 0,
+        "Vote_Type": "Roll Call",
+        "Agenda_Date_for_Votes": "2026-12-07T13:00:00.000Z",
+        "Agenda_Type": "M",
+        "Agenda_Sequence": 0
+      }
+    ],
     "floor_votes": [],
-    "committee_roll_calls": [],
+    "committee_roll_calls": [
+      {
+        "FullName": "Cryan, Joseph P.",
+        "Vote": "Yes",
+        "Position": "(C)",
+        "AgendaDate": "2026-12-07T13:00:00.000Z",
+        "CommitteeHouse": "SHI",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Zwicker, Andrew",
+        "Vote": "Yes",
+        "Position": "(V)",
+        "AgendaDate": "2026-12-07T13:00:00.000Z",
+        "CommitteeHouse": "SHI",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Amato, Carmen F.",
+        "Vote": "Not Voting",
+        "Position": "",
+        "AgendaDate": "2026-12-07T13:00:00.000Z",
+        "CommitteeHouse": "SHI",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Moriarty, Paul D.",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T13:00:00.000Z",
+        "CommitteeHouse": "SHI",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Singer, Robert W.",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T13:00:00.000Z",
+        "CommitteeHouse": "SHI",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      }
+    ],
     "floor_roll_calls": [],
     "bill_type": "S",
-    "num_prime_sponsors": null,
+    "num_prime_sponsors": 2,
     "governor_action": null
   },
   {
-    "content_hash": "faff0d46eb10c4a54488344e656b83c5",
+    "content_hash": "38ac86df30ecdcd15cfb248cd2e9a35c",
     "bill_id": "S5007",
     "session": 2026,
     "url": "https://www.njleg.state.nj.us/bill-search/2026/S5007",
     "synopsis": "Provides gross income tax deduction for amounts paid to taxpayers for sale of certain real property interests for conservation purposes; authorizes carryforward of allowable deduction for 15 years.",
-    "committee": "Environment and Energy",
-    "current_status": "SEN",
-    "fiscal_note": null,
-    "identical_bill": null,
+    "committee": "Budget and Appropriations",
+    "current_status": "SBA",
+    "fiscal_note": "This bill has been certified by OLS for a fiscal note.",
+    "identical_bill": "A5909",
     "last_session_bill": null,
     "history": [
       {
         "ActionDate": "11/30/2026",
         "HistoryAction": "Introduced in the Senate, Referred to Senate Environment and Energy Committee"
+      },
+      {
+        "ActionDate": "12/7/2026",
+        "HistoryAction": "Reported from Senate Committee, 2nd Reading"
+      },
+      {
+        "ActionDate": "12/7/2026",
+        "HistoryAction": "Referred to Senate Budget and Appropriations Committee"
       }
     ],
-    "last_action": "Introduced in the Senate, Referred to Senate Environment and Energy Committee",
-    "last_action_date": "11/30/2026",
+    "last_action": "Referred to Senate Budget and Appropriations Committee",
+    "last_action_date": "12/7/2026",
     "prime_sponsors": [
       {
         "Full_Name": "Smith, Bob",
@@ -398261,34 +400331,106 @@
       }
     ],
     "cosponsors": [],
-    "documents": [],
-    "committee_votes": [],
+    "documents": [
+      {
+        "Description": "Introduced",
+        "DocumentComment": "",
+        "Number_Of_Pages": 4,
+        "HTML_Link": "/Bills/2026/S5500/5007_I1.HTM",
+        "PDFLink": "/Bills/2026/S5500/5007_I1.PDF"
+      }
+    ],
+    "committee_votes": [
+      {
+        "House": "SEN",
+        "Agenda_Date": "12/7/2026",
+        "Action": "r/favorably",
+        "Votes_Yes": 4,
+        "Votes_No": 0,
+        "Not_Voting": 1,
+        "Abstains": 0,
+        "Vote_Type": "Roll Call",
+        "Agenda_Date_for_Votes": "2026-12-07T10:00:00.000Z",
+        "Agenda_Type": "M",
+        "Agenda_Sequence": 0
+      }
+    ],
     "floor_votes": [],
-    "committee_roll_calls": [],
+    "committee_roll_calls": [
+      {
+        "FullName": "Smith, Bob",
+        "Vote": "Yes",
+        "Position": "(C)",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SEN",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Greenstein, Linda R.",
+        "Vote": "Yes",
+        "Position": "(V)",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SEN",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Corrado, Kristin M.",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SEN",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "McKeon, John F.",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SEN",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Space, Parker",
+        "Vote": "Not Voting",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SEN",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      }
+    ],
     "floor_roll_calls": [],
     "bill_type": "S",
     "num_prime_sponsors": null,
     "governor_action": null
   },
   {
-    "content_hash": "faff0d46eb10c4a54488344e656b83c5",
+    "content_hash": "7d0bb7239f23e03cbe6c0029d4444ea2",
     "bill_id": "S5008",
     "session": 2026,
     "url": "https://www.njleg.state.nj.us/bill-search/2026/S5008",
     "synopsis": "Amends lists of projects eligible to receive loans for environmental infrastructure projects from NJ Infrastructure Bank for FY2027.",
-    "committee": "Environment and Energy",
-    "current_status": "SEN",
-    "fiscal_note": null,
+    "committee": "2nd Reading in the Senate",
+    "current_status": "2RS",
+    "fiscal_note": "This bill has not been certified by OLS for a fiscal note.",
     "identical_bill": null,
     "last_session_bill": null,
     "history": [
       {
         "ActionDate": "11/30/2026",
         "HistoryAction": "Introduced in the Senate, Referred to Senate Environment and Energy Committee"
+      },
+      {
+        "ActionDate": "12/7/2026",
+        "HistoryAction": "Reported from Senate Committee, 2nd Reading"
       }
     ],
-    "last_action": "Introduced in the Senate, Referred to Senate Environment and Energy Committee",
-    "last_action_date": "11/30/2026",
+    "last_action": "Reported from Senate Committee, 2nd Reading",
+    "last_action_date": "12/7/2026",
     "prime_sponsors": [
       {
         "Full_Name": "Singleton, Troy",
@@ -398302,70 +400444,219 @@
       }
     ],
     "cosponsors": [],
-    "documents": [],
-    "committee_votes": [],
+    "documents": [
+      {
+        "Description": "Introduced",
+        "DocumentComment": "",
+        "Number_Of_Pages": 30,
+        "HTML_Link": "/Bills/2026/S5500/5008_I1.HTM",
+        "PDFLink": "/Bills/2026/S5500/5008_I1.PDF"
+      }
+    ],
+    "committee_votes": [
+      {
+        "House": "SEN",
+        "Agenda_Date": "12/7/2026",
+        "Action": "r/favorably",
+        "Votes_Yes": 4,
+        "Votes_No": 0,
+        "Not_Voting": 1,
+        "Abstains": 0,
+        "Vote_Type": "Roll Call",
+        "Agenda_Date_for_Votes": "2026-12-07T10:00:00.000Z",
+        "Agenda_Type": "M",
+        "Agenda_Sequence": 0
+      }
+    ],
     "floor_votes": [],
-    "committee_roll_calls": [],
+    "committee_roll_calls": [
+      {
+        "FullName": "Smith, Bob",
+        "Vote": "Yes",
+        "Position": "(C)",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SEN",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Greenstein, Linda R.",
+        "Vote": "Yes",
+        "Position": "(V)",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SEN",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Corrado, Kristin M.",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SEN",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "McKeon, John F.",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SEN",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Space, Parker",
+        "Vote": "Not Voting",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SEN",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      }
+    ],
     "floor_roll_calls": [],
     "bill_type": "S",
     "num_prime_sponsors": 2,
     "governor_action": null
   },
   {
-    "content_hash": "faff0d46eb10c4a54488344e656b83c5",
+    "content_hash": "7d0bb7239f23e03cbe6c0029d4444ea2",
     "bill_id": "S5009",
     "session": 2026,
     "url": "https://www.njleg.state.nj.us/bill-search/2026/S5009",
     "synopsis": "Amends lists of environmental infrastructure projects approved for long-term funding by DEP under FY2027 environmental infrastructure funding program.",
-    "committee": "Environment and Energy",
-    "current_status": "SEN",
-    "fiscal_note": null,
+    "committee": "2nd Reading in the Senate",
+    "current_status": "2RS",
+    "fiscal_note": "This bill has not been certified by OLS for a fiscal note.",
     "identical_bill": null,
     "last_session_bill": null,
     "history": [
       {
         "ActionDate": "11/30/2026",
         "HistoryAction": "Introduced in the Senate, Referred to Senate Environment and Energy Committee"
+      },
+      {
+        "ActionDate": "12/7/2026",
+        "HistoryAction": "Reported from Senate Committee, 2nd Reading"
       }
     ],
-    "last_action": "Introduced in the Senate, Referred to Senate Environment and Energy Committee",
-    "last_action_date": "11/30/2026",
+    "last_action": "Reported from Senate Committee, 2nd Reading",
+    "last_action_date": "12/7/2026",
     "prime_sponsors": [
       {
         "Full_Name": "Gopal, Vin",
         "SponsorDescription": " as Primary Sponsor",
         "BioLink": "/legislative-roster/405/senator-gopal"
+      },
+      {
+        "Full_Name": "Polistina, Vincent J.",
+        "SponsorDescription": " as Primary Sponsor",
+        "BioLink": "/legislative-roster/432/senator-polistina"
       }
     ],
     "cosponsors": [],
-    "documents": [],
-    "committee_votes": [],
+    "documents": [
+      {
+        "Description": "Introduced",
+        "DocumentComment": "",
+        "Number_Of_Pages": 38,
+        "HTML_Link": "/Bills/2026/S5500/5009_I1.HTM",
+        "PDFLink": "/Bills/2026/S5500/5009_I1.PDF"
+      }
+    ],
+    "committee_votes": [
+      {
+        "House": "SEN",
+        "Agenda_Date": "12/7/2026",
+        "Action": "r/favorably",
+        "Votes_Yes": 4,
+        "Votes_No": 0,
+        "Not_Voting": 1,
+        "Abstains": 0,
+        "Vote_Type": "Roll Call",
+        "Agenda_Date_for_Votes": "2026-12-07T10:00:00.000Z",
+        "Agenda_Type": "M",
+        "Agenda_Sequence": 0
+      }
+    ],
     "floor_votes": [],
-    "committee_roll_calls": [],
+    "committee_roll_calls": [
+      {
+        "FullName": "Smith, Bob",
+        "Vote": "Yes",
+        "Position": "(C)",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SEN",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Greenstein, Linda R.",
+        "Vote": "Yes",
+        "Position": "(V)",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SEN",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Corrado, Kristin M.",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SEN",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "McKeon, John F.",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SEN",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Space, Parker",
+        "Vote": "Not Voting",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SEN",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      }
+    ],
     "floor_roll_calls": [],
     "bill_type": "S",
-    "num_prime_sponsors": null,
+    "num_prime_sponsors": 2,
     "governor_action": null
   },
   {
-    "content_hash": "faff0d46eb10c4a54488344e656b83c5",
+    "content_hash": "7d0bb7239f23e03cbe6c0029d4444ea2",
     "bill_id": "S5010",
     "session": 2026,
     "url": "https://www.njleg.state.nj.us/bill-search/2026/S5010",
     "synopsis": "Amends list of hazard mitigation and resilience projects approved for funding by NJ Infrastructure Bank under FY2027 Community Hazard Assistance Mitigation Program.",
-    "committee": "Environment and Energy",
-    "current_status": "SEN",
-    "fiscal_note": null,
+    "committee": "2nd Reading in the Senate",
+    "current_status": "2RS",
+    "fiscal_note": "This bill has not been certified by OLS for a fiscal note.",
     "identical_bill": null,
     "last_session_bill": null,
     "history": [
       {
         "ActionDate": "11/30/2026",
         "HistoryAction": "Introduced in the Senate, Referred to Senate Environment and Energy Committee"
+      },
+      {
+        "ActionDate": "12/7/2026",
+        "HistoryAction": "Reported from Senate Committee, 2nd Reading"
       }
     ],
-    "last_action": "Introduced in the Senate, Referred to Senate Environment and Energy Committee",
-    "last_action_date": "11/30/2026",
+    "last_action": "Reported from Senate Committee, 2nd Reading",
+    "last_action_date": "12/7/2026",
     "prime_sponsors": [
       {
         "Full_Name": "McKnight, Angela V.",
@@ -398379,10 +400670,78 @@
       }
     ],
     "cosponsors": [],
-    "documents": [],
-    "committee_votes": [],
+    "documents": [
+      {
+        "Description": "Introduced",
+        "DocumentComment": "",
+        "Number_Of_Pages": 7,
+        "HTML_Link": "/Bills/2026/S5500/5010_I1.HTM",
+        "PDFLink": "/Bills/2026/S5500/5010_I1.PDF"
+      }
+    ],
+    "committee_votes": [
+      {
+        "House": "SEN",
+        "Agenda_Date": "12/7/2026",
+        "Action": "r/favorably",
+        "Votes_Yes": 4,
+        "Votes_No": 0,
+        "Not_Voting": 1,
+        "Abstains": 0,
+        "Vote_Type": "Roll Call",
+        "Agenda_Date_for_Votes": "2026-12-07T10:00:00.000Z",
+        "Agenda_Type": "M",
+        "Agenda_Sequence": 0
+      }
+    ],
     "floor_votes": [],
-    "committee_roll_calls": [],
+    "committee_roll_calls": [
+      {
+        "FullName": "Smith, Bob",
+        "Vote": "Yes",
+        "Position": "(C)",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SEN",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Greenstein, Linda R.",
+        "Vote": "Yes",
+        "Position": "(V)",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SEN",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Corrado, Kristin M.",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SEN",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "McKeon, John F.",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SEN",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Space, Parker",
+        "Vote": "Not Voting",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SEN",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      }
+    ],
     "floor_roll_calls": [],
     "bill_type": "S",
     "num_prime_sponsors": 2,
@@ -399431,13 +401790,13 @@
     "governor_action": null
   },
   {
-    "content_hash": "1490529634664dd05eff353099d8de15",
+    "content_hash": "28799438d17ddf8f1415fe39d2892fbe",
     "bill_id": "S5032",
     "session": 2026,
     "url": "https://www.njleg.state.nj.us/bill-search/2026/S5032",
     "synopsis": "Revises penalties for certain fish and wildlife violations.",
-    "committee": "Environment and Energy",
-    "current_status": "SEN",
+    "committee": "Budget and Appropriations",
+    "current_status": "SBA",
     "fiscal_note": "This bill has been certified by OLS for a fiscal note.",
     "identical_bill": null,
     "last_session_bill": null,
@@ -399445,10 +401804,18 @@
       {
         "ActionDate": "12/3/2026",
         "HistoryAction": "Introduced in the Senate, Referred to Senate Environment and Energy Committee"
+      },
+      {
+        "ActionDate": "12/7/2026",
+        "HistoryAction": "Reported from Senate Committee with Amendments, 2nd Reading"
+      },
+      {
+        "ActionDate": "12/7/2026",
+        "HistoryAction": "Referred to Senate Budget and Appropriations Committee"
       }
     ],
-    "last_action": "Introduced in the Senate, Referred to Senate Environment and Energy Committee",
-    "last_action_date": "12/3/2026",
+    "last_action": "Referred to Senate Budget and Appropriations Committee",
+    "last_action_date": "12/7/2026",
     "prime_sponsors": [
       {
         "Full_Name": "Burzichelli, John J.",
@@ -399466,9 +401833,69 @@
         "PDFLink": "/Bills/2026/S5500/5032_I1.PDF"
       }
     ],
-    "committee_votes": [],
+    "committee_votes": [
+      {
+        "House": "SEN",
+        "Agenda_Date": "12/7/2026",
+        "Action": "r/Sca",
+        "Votes_Yes": 4,
+        "Votes_No": 0,
+        "Not_Voting": 1,
+        "Abstains": 0,
+        "Vote_Type": "Roll Call",
+        "Agenda_Date_for_Votes": "2026-12-07T10:00:00.000Z",
+        "Agenda_Type": "M",
+        "Agenda_Sequence": 0
+      }
+    ],
     "floor_votes": [],
-    "committee_roll_calls": [],
+    "committee_roll_calls": [
+      {
+        "FullName": "Smith, Bob",
+        "Vote": "Yes",
+        "Position": "(C)",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SEN",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Greenstein, Linda R.",
+        "Vote": "Yes",
+        "Position": "(V)",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SEN",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Corrado, Kristin M.",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SEN",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "McKeon, John F.",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SEN",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Space, Parker",
+        "Vote": "Not Voting",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SEN",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      }
+    ],
     "floor_roll_calls": [],
     "bill_type": "S",
     "num_prime_sponsors": null,
@@ -399798,24 +402225,28 @@
     "governor_action": null
   },
   {
-    "content_hash": "faff0d46eb10c4a54488344e656b83c5",
+    "content_hash": "7d0bb7239f23e03cbe6c0029d4444ea2",
     "bill_id": "S5040",
     "session": 2026,
     "url": "https://www.njleg.state.nj.us/bill-search/2026/S5040",
     "synopsis": "Appropriates $44,250,000 from constitutionally dedicated CBT revenues for recreation and conservation purposes to DEP for State capital and park development projects.",
-    "committee": "Environment and Energy",
-    "current_status": "SEN",
-    "fiscal_note": null,
+    "committee": "2nd Reading in the Senate",
+    "current_status": "2RS",
+    "fiscal_note": "This bill has not been certified by OLS for a fiscal note.",
     "identical_bill": null,
     "last_session_bill": null,
     "history": [
       {
         "ActionDate": "11/30/2026",
         "HistoryAction": "Introduced in the Senate, Referred to Senate Environment and Energy Committee"
+      },
+      {
+        "ActionDate": "12/7/2026",
+        "HistoryAction": "Reported from Senate Committee, 2nd Reading"
       }
     ],
-    "last_action": "Introduced in the Senate, Referred to Senate Environment and Energy Committee",
-    "last_action_date": "11/30/2026",
+    "last_action": "Reported from Senate Committee, 2nd Reading",
+    "last_action_date": "12/7/2026",
     "prime_sponsors": [
       {
         "Full_Name": "Smith, Bob",
@@ -399828,24 +402259,103 @@
         "BioLink": "/legislative-roster/470/senator-henry"
       }
     ],
-    "cosponsors": [],
-    "documents": [],
-    "committee_votes": [],
+    "cosponsors": [
+      {
+        "Full_Name": "McKnight, Angela V.",
+        "SponsorDescription": " as Co-Sponsor",
+        "BioLink": "/legislative-roster/483/senator-mcknight"
+      },
+      {
+        "Full_Name": "Space, Parker",
+        "SponsorDescription": " as Co-Sponsor",
+        "BioLink": "/legislative-roster/473/senator-space"
+      }
+    ],
+    "documents": [
+      {
+        "Description": "Introduced",
+        "DocumentComment": "",
+        "Number_Of_Pages": 4,
+        "HTML_Link": "/Bills/2026/S5500/5040_I1.HTM",
+        "PDFLink": "/Bills/2026/S5500/5040_I1.PDF"
+      }
+    ],
+    "committee_votes": [
+      {
+        "House": "SEN",
+        "Agenda_Date": "12/7/2026",
+        "Action": "r/favorably",
+        "Votes_Yes": 4,
+        "Votes_No": 0,
+        "Not_Voting": 1,
+        "Abstains": 0,
+        "Vote_Type": "Roll Call",
+        "Agenda_Date_for_Votes": "2026-12-07T10:00:00.000Z",
+        "Agenda_Type": "M",
+        "Agenda_Sequence": 0
+      }
+    ],
     "floor_votes": [],
-    "committee_roll_calls": [],
+    "committee_roll_calls": [
+      {
+        "FullName": "Smith, Bob",
+        "Vote": "Yes",
+        "Position": "(C)",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SEN",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Greenstein, Linda R.",
+        "Vote": "Yes",
+        "Position": "(V)",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SEN",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Corrado, Kristin M.",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SEN",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "McKeon, John F.",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SEN",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Space, Parker",
+        "Vote": "Not Voting",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SEN",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      }
+    ],
     "floor_roll_calls": [],
     "bill_type": "S",
-    "num_prime_sponsors": null,
+    "num_prime_sponsors": 2,
     "governor_action": null
   },
   {
-    "content_hash": "faff0d46eb10c4a54488344e656b83c5",
+    "content_hash": "7d0bb7239f23e03cbe6c0029d4444ea2",
     "bill_id": "S5041",
     "session": 2026,
     "url": "https://www.njleg.state.nj.us/bill-search/2026/S5041",
-    "synopsis": "Appropriates $7,663,000 to DEP from constitutionally dedicated CBT revenues for grants to certain nonprofit entities to develop lands for recreation and conservation purposes, and for certain administistrative expenses. ",
-    "committee": "Environment and Energy",
-    "current_status": "SEN",
+    "synopsis": "Appropriates $7,663,000 to DEP from constitutionally dedicated CBT revenues for grants to certain nonprofit entities to develop lands for recreation and conservation purposes, and for certain administrative expenses. ",
+    "committee": "2nd Reading in the Senate",
+    "current_status": "2RS",
     "fiscal_note": "This bill has not been certified by OLS for a fiscal note.",
     "identical_bill": null,
     "last_session_bill": null,
@@ -399853,10 +402363,14 @@
       {
         "ActionDate": "11/30/2026",
         "HistoryAction": "Introduced in the Senate, Referred to Senate Environment and Energy Committee"
+      },
+      {
+        "ActionDate": "12/7/2026",
+        "HistoryAction": "Reported from Senate Committee, 2nd Reading"
       }
     ],
-    "last_action": "Introduced in the Senate, Referred to Senate Environment and Energy Committee",
-    "last_action_date": "11/30/2026",
+    "last_action": "Reported from Senate Committee, 2nd Reading",
+    "last_action_date": "12/7/2026",
     "prime_sponsors": [
       {
         "Full_Name": "McKeon, John F.",
@@ -399869,7 +402383,13 @@
         "BioLink": "/legislative-roster/464/senator-tiver"
       }
     ],
-    "cosponsors": [],
+    "cosponsors": [
+      {
+        "Full_Name": "Space, Parker",
+        "SponsorDescription": " as Co-Sponsor",
+        "BioLink": "/legislative-roster/473/senator-space"
+      }
+    ],
     "documents": [
       {
         "Description": "Introduced",
@@ -399879,22 +402399,82 @@
         "PDFLink": "/Bills/2026/S5500/5041_I1.PDF"
       }
     ],
-    "committee_votes": [],
+    "committee_votes": [
+      {
+        "House": "SEN",
+        "Agenda_Date": "12/7/2026",
+        "Action": "r/favorably",
+        "Votes_Yes": 4,
+        "Votes_No": 0,
+        "Not_Voting": 1,
+        "Abstains": 0,
+        "Vote_Type": "Roll Call",
+        "Agenda_Date_for_Votes": "2026-12-07T10:00:00.000Z",
+        "Agenda_Type": "M",
+        "Agenda_Sequence": 0
+      }
+    ],
     "floor_votes": [],
-    "committee_roll_calls": [],
+    "committee_roll_calls": [
+      {
+        "FullName": "Smith, Bob",
+        "Vote": "Yes",
+        "Position": "(C)",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SEN",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Greenstein, Linda R.",
+        "Vote": "Yes",
+        "Position": "(V)",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SEN",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Corrado, Kristin M.",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SEN",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "McKeon, John F.",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SEN",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Space, Parker",
+        "Vote": "Not Voting",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SEN",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      }
+    ],
     "floor_roll_calls": [],
     "bill_type": "S",
-    "num_prime_sponsors": null,
+    "num_prime_sponsors": 2,
     "governor_action": null
   },
   {
-    "content_hash": "faff0d46eb10c4a54488344e656b83c5",
+    "content_hash": "7d0bb7239f23e03cbe6c0029d4444ea2",
     "bill_id": "S5042",
     "session": 2026,
     "url": "https://www.njleg.state.nj.us/bill-search/2026/S5042",
-    "synopsis": "Appropriates $38.15 million from consitutionally dedicated CBT revenues to DEP for State acquisition of lands for recreation and conservation purposes, including Blue Acres projects, and Green Acres and Blue Acres Program administrative costs.",
-    "committee": "Environment and Energy",
-    "current_status": "SEN",
+    "synopsis": "Appropriates $38.15 million from constitutionally dedicated CBT revenues to DEP for State acquisition of lands for recreation and conservation purposes, including Blue Acres projects, and Green Acres and Blue Acres Program administrative costs.",
+    "committee": "2nd Reading in the Senate",
+    "current_status": "2RS",
     "fiscal_note": "This bill has not been certified by OLS for a fiscal note.",
     "identical_bill": null,
     "last_session_bill": null,
@@ -399902,10 +402482,14 @@
       {
         "ActionDate": "11/30/2026",
         "HistoryAction": "Introduced in the Senate, Referred to Senate Environment and Energy Committee"
+      },
+      {
+        "ActionDate": "12/7/2026",
+        "HistoryAction": "Reported from Senate Committee, 2nd Reading"
       }
     ],
-    "last_action": "Introduced in the Senate, Referred to Senate Environment and Energy Committee",
-    "last_action_date": "11/30/2026",
+    "last_action": "Reported from Senate Committee, 2nd Reading",
+    "last_action_date": "12/7/2026",
     "prime_sponsors": [
       {
         "Full_Name": "Greenstein, Linda R.",
@@ -399918,7 +402502,13 @@
         "BioLink": "/legislative-roster/392/senator-corrado"
       }
     ],
-    "cosponsors": [],
+    "cosponsors": [
+      {
+        "Full_Name": "Space, Parker",
+        "SponsorDescription": " as Co-Sponsor",
+        "BioLink": "/legislative-roster/473/senator-space"
+      }
+    ],
     "documents": [
       {
         "Description": "Introduced",
@@ -399928,12 +402518,72 @@
         "PDFLink": "/Bills/2026/S5500/5042_I1.PDF"
       }
     ],
-    "committee_votes": [],
+    "committee_votes": [
+      {
+        "House": "SEN",
+        "Agenda_Date": "12/7/2026",
+        "Action": "r/favorably",
+        "Votes_Yes": 4,
+        "Votes_No": 0,
+        "Not_Voting": 1,
+        "Abstains": 0,
+        "Vote_Type": "Roll Call",
+        "Agenda_Date_for_Votes": "2026-12-07T10:00:00.000Z",
+        "Agenda_Type": "M",
+        "Agenda_Sequence": 0
+      }
+    ],
     "floor_votes": [],
-    "committee_roll_calls": [],
+    "committee_roll_calls": [
+      {
+        "FullName": "Smith, Bob",
+        "Vote": "Yes",
+        "Position": "(C)",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SEN",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Greenstein, Linda R.",
+        "Vote": "Yes",
+        "Position": "(V)",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SEN",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Corrado, Kristin M.",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SEN",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "McKeon, John F.",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SEN",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Space, Parker",
+        "Vote": "Not Voting",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SEN",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      }
+    ],
     "floor_roll_calls": [],
     "bill_type": "S",
-    "num_prime_sponsors": null,
+    "num_prime_sponsors": 2,
     "governor_action": null
   },
   {
@@ -400025,29 +402675,42 @@
     "governor_action": null
   },
   {
-    "content_hash": "0566370f5029b59c5c5c6573d732747d",
+    "content_hash": "949ccccbe7fe841117d3dfceace8c7c4",
     "bill_id": "S5045",
     "session": 2026,
     "url": "https://www.njleg.state.nj.us/bill-search/2026/S5045",
     "synopsis": "Revises law on data brokers and disclosure of personal information.",
-    "committee": "Commerce",
-    "current_status": "SCM",
+    "committee": "Budget and Appropriations",
+    "current_status": "SBA",
     "fiscal_note": "This bill has been certified by OLS for a fiscal note.",
-    "identical_bill": "A5828  ",
+    "identical_bill": "A5828",
     "last_session_bill": null,
     "history": [
       {
         "ActionDate": "12/3/2026",
         "HistoryAction": "Introduced in the Senate, Referred to Senate Commerce Committee"
+      },
+      {
+        "ActionDate": "12/7/2026",
+        "HistoryAction": "Reported from Senate Committee with Amendments, 2nd Reading"
+      },
+      {
+        "ActionDate": "12/7/2026",
+        "HistoryAction": "Referred to Senate Budget and Appropriations Committee"
       }
     ],
-    "last_action": "Introduced in the Senate, Referred to Senate Commerce Committee",
-    "last_action_date": "12/3/2026",
+    "last_action": "Referred to Senate Budget and Appropriations Committee",
+    "last_action_date": "12/7/2026",
     "prime_sponsors": [
       {
         "Full_Name": "McKeon, John F.",
         "SponsorDescription": " as Primary Sponsor",
         "BioLink": "/legislative-roster/478/senator-mckeon"
+      },
+      {
+        "Full_Name": "Mukherji, Raj",
+        "SponsorDescription": " as Primary Sponsor",
+        "BioLink": "/legislative-roster/485/senator-mukherji"
       }
     ],
     "cosponsors": [],
@@ -400060,12 +402723,72 @@
         "PDFLink": "/Bills/2026/S5500/5045_I1.PDF"
       }
     ],
-    "committee_votes": [],
+    "committee_votes": [
+      {
+        "House": "SCM",
+        "Agenda_Date": "12/7/2026",
+        "Action": "r/Sca",
+        "Votes_Yes": 3,
+        "Votes_No": 2,
+        "Not_Voting": 0,
+        "Abstains": 0,
+        "Vote_Type": "Roll Call",
+        "Agenda_Date_for_Votes": "2026-12-07T10:00:00.000Z",
+        "Agenda_Type": "M",
+        "Agenda_Sequence": 0
+      }
+    ],
     "floor_votes": [],
-    "committee_roll_calls": [],
+    "committee_roll_calls": [
+      {
+        "FullName": "Lagana, Joseph A.",
+        "Vote": "Yes",
+        "Position": "(C)",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SCM",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Cryan, Joseph P.",
+        "Vote": "Yes",
+        "Position": "(V)",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SCM",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Bramnick, Jon M.",
+        "Vote": "No",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SCM",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Johnson, Gordon M.",
+        "Vote": "Yes",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SCM",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      },
+      {
+        "FullName": "Singer, Robert W.",
+        "Vote": "No",
+        "Position": "",
+        "AgendaDate": "2026-12-07T10:00:00.000Z",
+        "CommitteeHouse": "SCM",
+        "AgendaType": "M",
+        "AgendaSequence": 0
+      }
+    ],
     "floor_roll_calls": [],
     "bill_type": "S",
-    "num_prime_sponsors": null,
+    "num_prime_sponsors": 2,
     "governor_action": null
   },
   {
@@ -400475,17 +403198,24 @@
     "governor_action": null
   },
   {
-    "content_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "content_hash": "15ab20297d4c32adda5852ef7e57265d",
     "bill_id": "S5055",
     "session": 2026,
     "url": "https://www.njleg.state.nj.us/bill-search/2026/S5055",
     "synopsis": "Modifies cost thresholds for reimbursement of extraordinary special education costs; requires State to bear full cost of nonpublic school transportation for certain school districts.",
-    "committee": "",
-    "current_status": null,
+    "committee": "Education",
+    "current_status": "SED",
     "fiscal_note": null,
     "identical_bill": "A2921",
     "last_session_bill": "A5177",
-    "history": [],
+    "history": [
+      {
+        "ActionDate": "12/7/2026",
+        "HistoryAction": "Introduced in the Senate, Referred to Senate Education Committee"
+      }
+    ],
+    "last_action": "Introduced in the Senate, Referred to Senate Education Committee",
+    "last_action_date": "12/7/2026",
     "prime_sponsors": [
       {
         "Full_Name": "Henry, Owen",
@@ -400504,17 +403234,24 @@
     "governor_action": null
   },
   {
-    "content_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "content_hash": "0824f7a6b25542ddf949dddd7376f4bf",
     "bill_id": "S5056",
     "session": 2026,
     "url": "https://www.njleg.state.nj.us/bill-search/2026/S5056",
     "synopsis": "Requires DCA to develop training course on handling and response procedures of suspected child abuse and neglect activities for owners, operators, and staff of hotels and motels.",
-    "committee": "",
-    "current_status": null,
+    "committee": "Community and Urban Affairs",
+    "current_status": "SCU",
     "fiscal_note": null,
     "identical_bill": "A5822",
     "last_session_bill": null,
-    "history": [],
+    "history": [
+      {
+        "ActionDate": "12/7/2026",
+        "HistoryAction": "Introduced in the Senate, Referred to Senate Community and Urban Affairs Committee"
+      }
+    ],
+    "last_action": "Introduced in the Senate, Referred to Senate Community and Urban Affairs Committee",
+    "last_action_date": "12/7/2026",
     "prime_sponsors": [
       {
         "Full_Name": "Greenstein, Linda R.",
@@ -400533,17 +403270,24 @@
     "governor_action": null
   },
   {
-    "content_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "content_hash": "39dcb602f2e1c61ed8390371e444a203",
     "bill_id": "S5057",
     "session": 2026,
     "url": "https://www.njleg.state.nj.us/bill-search/2026/S5057",
     "synopsis": "Establishes Emergency Notification Systems signage requirement; creates certain penalties related to Emergency Notification Systems signs.",
-    "committee": "",
-    "current_status": null,
+    "committee": "Transportation",
+    "current_status": "STR",
     "fiscal_note": null,
     "identical_bill": null,
     "last_session_bill": null,
-    "history": [],
+    "history": [
+      {
+        "ActionDate": "12/7/2026",
+        "HistoryAction": "Introduced in the Senate, Referred to Senate Transportation Committee"
+      }
+    ],
+    "last_action": "Introduced in the Senate, Referred to Senate Transportation Committee",
+    "last_action_date": "12/7/2026",
     "prime_sponsors": [
       {
         "Full_Name": "Diegnan, Patrick J., Jr.",
@@ -400562,17 +403306,24 @@
     "governor_action": null
   },
   {
-    "content_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "content_hash": "e50f782fe8c2a12c5020eacd23fd9f15",
     "bill_id": "S5058",
     "session": 2026,
     "url": "https://www.njleg.state.nj.us/bill-search/2026/S5058",
     "synopsis": "\"Buy Now Pay Later Act\"; regulates buy now pay later lenders.",
-    "committee": "",
-    "current_status": null,
+    "committee": "Commerce",
+    "current_status": "SCM",
     "fiscal_note": null,
     "identical_bill": "A5664",
     "last_session_bill": null,
-    "history": [],
+    "history": [
+      {
+        "ActionDate": "12/7/2026",
+        "HistoryAction": "Introduced in the Senate, Referred to Senate Commerce Committee"
+      }
+    ],
+    "last_action": "Introduced in the Senate, Referred to Senate Commerce Committee",
+    "last_action_date": "12/7/2026",
     "prime_sponsors": [
       {
         "Full_Name": "McKeon, John F.",
@@ -400591,17 +403342,24 @@
     "governor_action": null
   },
   {
-    "content_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "content_hash": "f70b457ae60ef4cd2bab06701aed867b",
     "bill_id": "S5059",
     "session": 2026,
     "url": "https://www.njleg.state.nj.us/bill-search/2026/S5059",
     "synopsis": "Requires Chief Administrator of MVC to establish Statewide Blue Envelope Program and Police Training Commission to develop training program.",
-    "committee": "",
-    "current_status": null,
+    "committee": "Law and Public Safety",
+    "current_status": "SLP",
     "fiscal_note": null,
     "identical_bill": "A5911",
     "last_session_bill": null,
-    "history": [],
+    "history": [
+      {
+        "ActionDate": "12/7/2026",
+        "HistoryAction": "Introduced in the Senate, Referred to Senate Law and Public Safety Committee"
+      }
+    ],
+    "last_action": "Introduced in the Senate, Referred to Senate Law and Public Safety Committee",
+    "last_action_date": "12/7/2026",
     "prime_sponsors": [
       {
         "Full_Name": "Vitale, Joseph F.",
@@ -400620,17 +403378,24 @@
     "governor_action": null
   },
   {
-    "content_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "content_hash": "e50f782fe8c2a12c5020eacd23fd9f15",
     "bill_id": "S5060",
     "session": 2026,
     "url": "https://www.njleg.state.nj.us/bill-search/2026/S5060",
     "synopsis": "Requires coverage of clinician-administered drugs without additional financial penalties or certain limitations on location of administration of drugs.",
-    "committee": "",
-    "current_status": null,
+    "committee": "Commerce",
+    "current_status": "SCM",
     "fiscal_note": null,
     "identical_bill": "A5270",
     "last_session_bill": null,
-    "history": [],
+    "history": [
+      {
+        "ActionDate": "12/7/2026",
+        "HistoryAction": "Introduced in the Senate, Referred to Senate Commerce Committee"
+      }
+    ],
+    "last_action": "Introduced in the Senate, Referred to Senate Commerce Committee",
+    "last_action_date": "12/7/2026",
     "prime_sponsors": [
       {
         "Full_Name": "Vitale, Joseph F.",
@@ -400649,17 +403414,24 @@
     "governor_action": null
   },
   {
-    "content_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "content_hash": "c15134dfe0cedc37e023c37cab9ee65c",
     "bill_id": "S5061",
     "session": 2026,
     "url": "https://www.njleg.state.nj.us/bill-search/2026/S5061",
     "synopsis": "Requires unrestricted Medicaid coverage for ovulation enhancing drugs and medical services related to administering such drugs for certain beneficiaries experiencing infertility.",
-    "committee": "",
-    "current_status": null,
+    "committee": "Health, Human Services and Senior Citizens",
+    "current_status": "SHH",
     "fiscal_note": null,
     "identical_bill": "A1207 (1R) w/c",
     "last_session_bill": "A5383 (1R) S4294",
-    "history": [],
+    "history": [
+      {
+        "ActionDate": "12/7/2026",
+        "HistoryAction": "Introduced in the Senate, Referred to Senate Health, Human Services and Senior Citizens Committee"
+      }
+    ],
+    "last_action": "Introduced in the Senate, Referred to Senate Health, Human Services and Senior Citizens Committee",
+    "last_action_date": "12/7/2026",
     "prime_sponsors": [
       {
         "Full_Name": "Vitale, Joseph F.",
@@ -400678,17 +403450,24 @@
     "governor_action": null
   },
   {
-    "content_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "content_hash": "39dcb602f2e1c61ed8390371e444a203",
     "bill_id": "S5062",
     "session": 2026,
     "url": "https://www.njleg.state.nj.us/bill-search/2026/S5062",
     "synopsis": "Requires DOT to publish information concerning vertical clearances of certain bridges overpassing certain waterways.",
-    "committee": "",
-    "current_status": null,
+    "committee": "Transportation",
+    "current_status": "STR",
     "fiscal_note": null,
     "identical_bill": "A2376",
     "last_session_bill": "A2189",
-    "history": [],
+    "history": [
+      {
+        "ActionDate": "12/7/2026",
+        "HistoryAction": "Introduced in the Senate, Referred to Senate Transportation Committee"
+      }
+    ],
+    "last_action": "Introduced in the Senate, Referred to Senate Transportation Committee",
+    "last_action_date": "12/7/2026",
     "prime_sponsors": [
       {
         "Full_Name": "Diegnan, Patrick J., Jr.",
@@ -400707,17 +403486,24 @@
     "governor_action": null
   },
   {
-    "content_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "content_hash": "39dcb602f2e1c61ed8390371e444a203",
     "bill_id": "S5063",
     "session": 2026,
     "url": "https://www.njleg.state.nj.us/bill-search/2026/S5063",
     "synopsis": "Requires driver education and testing and first responder training on Emergency Notification System signs at highway-rail grade crossings.",
-    "committee": "",
-    "current_status": null,
+    "committee": "Transportation",
+    "current_status": "STR",
     "fiscal_note": null,
     "identical_bill": null,
     "last_session_bill": null,
-    "history": [],
+    "history": [
+      {
+        "ActionDate": "12/7/2026",
+        "HistoryAction": "Introduced in the Senate, Referred to Senate Transportation Committee"
+      }
+    ],
+    "last_action": "Introduced in the Senate, Referred to Senate Transportation Committee",
+    "last_action_date": "12/7/2026",
     "prime_sponsors": [
       {
         "Full_Name": "Diegnan, Patrick J., Jr.",
@@ -400736,17 +403522,24 @@
     "governor_action": null
   },
   {
-    "content_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "content_hash": "7eb7d97d8575a8786357cd517964879b",
     "bill_id": "S5064",
     "session": 2026,
     "url": "https://www.njleg.state.nj.us/bill-search/2026/S5064",
     "synopsis": "Establishes \"State House Flag Program\"; makes appropriation.",
-    "committee": "",
-    "current_status": null,
+    "committee": "State Government, Wagering, Tourism & Historic Preservation",
+    "current_status": "SSG",
     "fiscal_note": null,
     "identical_bill": "A2368",
     "last_session_bill": "A2170 S1604",
-    "history": [],
+    "history": [
+      {
+        "ActionDate": "12/7/2026",
+        "HistoryAction": "Introduced in the Senate, Referred to Senate State Government, Wagering, Tourism & Historic Preservation Committee"
+      }
+    ],
+    "last_action": "Introduced in the Senate, Referred to Senate State Government, Wagering, Tourism & Historic Preservation Committee",
+    "last_action_date": "12/7/2026",
     "prime_sponsors": [
       {
         "Full_Name": "Zwicker, Andrew",
@@ -400765,17 +403558,24 @@
     "governor_action": null
   },
   {
-    "content_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "content_hash": "7eb7d97d8575a8786357cd517964879b",
     "bill_id": "S5065",
     "session": 2026,
     "url": "https://www.njleg.state.nj.us/bill-search/2026/S5065",
     "synopsis": "\"COLA Relief for JRS Retirees Act\"; reinstates automatic COLAs for retirement benefits of certain JRS members who have been retired for 10 or more years.",
-    "committee": "",
-    "current_status": null,
+    "committee": "State Government, Wagering, Tourism & Historic Preservation",
+    "current_status": "SSG",
     "fiscal_note": null,
     "identical_bill": "A5851",
     "last_session_bill": null,
-    "history": [],
+    "history": [
+      {
+        "ActionDate": "12/7/2026",
+        "HistoryAction": "Introduced in the Senate, Referred to Senate State Government, Wagering, Tourism & Historic Preservation Committee"
+      }
+    ],
+    "last_action": "Introduced in the Senate, Referred to Senate State Government, Wagering, Tourism & Historic Preservation Committee",
+    "last_action_date": "12/7/2026",
     "prime_sponsors": [
       {
         "Full_Name": "Polistina, Vincent J.",
@@ -400799,17 +403599,24 @@
     "governor_action": null
   },
   {
-    "content_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "content_hash": "39dcb602f2e1c61ed8390371e444a203",
     "bill_id": "S5066",
     "session": 2026,
     "url": "https://www.njleg.state.nj.us/bill-search/2026/S5066",
     "synopsis": "Establishes certain mentoring programs for small businesses and disabled veterans' businesses within NJTA and NJT.",
-    "committee": "",
-    "current_status": null,
+    "committee": "Transportation",
+    "current_status": "STR",
     "fiscal_note": null,
     "identical_bill": "A5866  ",
     "last_session_bill": null,
-    "history": [],
+    "history": [
+      {
+        "ActionDate": "12/7/2026",
+        "HistoryAction": "Introduced in the Senate, Referred to Senate Transportation Committee"
+      }
+    ],
+    "last_action": "Introduced in the Senate, Referred to Senate Transportation Committee",
+    "last_action_date": "12/7/2026",
     "prime_sponsors": [
       {
         "Full_Name": "Turner, Shirley K.",
@@ -400828,17 +403635,24 @@
     "governor_action": null
   },
   {
-    "content_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "content_hash": "e50f782fe8c2a12c5020eacd23fd9f15",
     "bill_id": "S5067",
     "session": 2026,
     "url": "https://www.njleg.state.nj.us/bill-search/2026/S5067",
     "synopsis": "Exempts certain food descriptions from mandatory kosher disclaimers.",
-    "committee": "",
-    "current_status": null,
+    "committee": "Commerce",
+    "current_status": "SCM",
     "fiscal_note": null,
     "identical_bill": "A5905",
     "last_session_bill": null,
-    "history": [],
+    "history": [
+      {
+        "ActionDate": "12/7/2026",
+        "HistoryAction": "Introduced in the Senate, Referred to Senate Commerce Committee"
+      }
+    ],
+    "last_action": "Introduced in the Senate, Referred to Senate Commerce Committee",
+    "last_action_date": "12/7/2026",
     "prime_sponsors": [
       {
         "Full_Name": "Beach, James",
@@ -400857,22 +403671,401 @@
     "governor_action": null
   },
   {
-    "content_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "content_hash": "39dcb602f2e1c61ed8390371e444a203",
     "bill_id": "S5068",
     "session": 2026,
     "url": "https://www.njleg.state.nj.us/bill-search/2026/S5068",
     "synopsis": "\"Poll Access for Voters in Elections Act (PAVE Act)\"; prohibits counties and municipalities from conducting road work that obstructs access to polling places on election day.",
-    "committee": "",
-    "current_status": null,
+    "committee": "Transportation",
+    "current_status": "STR",
     "fiscal_note": null,
     "identical_bill": "A5894",
     "last_session_bill": null,
-    "history": [],
+    "history": [
+      {
+        "ActionDate": "12/7/2026",
+        "HistoryAction": "Introduced in the Senate, Referred to Senate Transportation Committee"
+      }
+    ],
+    "last_action": "Introduced in the Senate, Referred to Senate Transportation Committee",
+    "last_action_date": "12/7/2026",
     "prime_sponsors": [
       {
         "Full_Name": "Wimberly, Benjie E.",
         "SponsorDescription": " as Primary Sponsor",
         "BioLink": "/legislative-roster/499/senator-wimberly"
+      }
+    ],
+    "cosponsors": [],
+    "documents": [],
+    "committee_votes": [],
+    "floor_votes": [],
+    "committee_roll_calls": [],
+    "floor_roll_calls": [],
+    "bill_type": "S",
+    "num_prime_sponsors": null,
+    "governor_action": null
+  },
+  {
+    "content_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "bill_id": "S5069",
+    "session": 2026,
+    "url": "https://www.njleg.state.nj.us/bill-search/2026/S5069",
+    "synopsis": "Increases gross income tax credit for child and dependent care expenses.",
+    "committee": "",
+    "current_status": null,
+    "fiscal_note": null,
+    "identical_bill": null,
+    "last_session_bill": null,
+    "history": [],
+    "prime_sponsors": [
+      {
+        "Full_Name": "Corrado, Kristin M.",
+        "SponsorDescription": " as Primary Sponsor",
+        "BioLink": "/legislative-roster/392/senator-corrado"
+      }
+    ],
+    "cosponsors": [],
+    "documents": [],
+    "committee_votes": [],
+    "floor_votes": [],
+    "committee_roll_calls": [],
+    "floor_roll_calls": [],
+    "bill_type": "S",
+    "num_prime_sponsors": null,
+    "governor_action": null
+  },
+  {
+    "content_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "bill_id": "S5070",
+    "session": 2026,
+    "url": "https://www.njleg.state.nj.us/bill-search/2026/S5070",
+    "synopsis": "Establishes period during which eligible caregivers may file amended tax returns to claim gross income tax exemptions for certain difficulty of care payments for certain taxable years.",
+    "committee": "",
+    "current_status": null,
+    "fiscal_note": null,
+    "identical_bill": null,
+    "last_session_bill": null,
+    "history": [],
+    "prime_sponsors": [
+      {
+        "Full_Name": "Bucco, Anthony M.",
+        "SponsorDescription": " as Primary Sponsor",
+        "BioLink": "/legislative-roster/419/senator-bucco"
+      },
+      {
+        "Full_Name": "Vitale, Joseph F.",
+        "SponsorDescription": " as Primary Sponsor",
+        "BioLink": "/legislative-roster/175/senator-vitale"
+      }
+    ],
+    "cosponsors": [],
+    "documents": [],
+    "committee_votes": [],
+    "floor_votes": [],
+    "committee_roll_calls": [],
+    "floor_roll_calls": [],
+    "bill_type": "S",
+    "num_prime_sponsors": null,
+    "governor_action": null
+  },
+  {
+    "content_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "bill_id": "S5071",
+    "session": 2026,
+    "url": "https://www.njleg.state.nj.us/bill-search/2026/S5071",
+    "synopsis": "Establishes Division of Equity and Inclusion in DOE to identify racial and socioeconomic segregation of school districts and ensure better integration in public schools; appropriates $5 million.",
+    "committee": "",
+    "current_status": null,
+    "fiscal_note": null,
+    "identical_bill": null,
+    "last_session_bill": null,
+    "history": [],
+    "prime_sponsors": [
+      {
+        "Full_Name": "Cryan, Joseph P.",
+        "SponsorDescription": " as Primary Sponsor",
+        "BioLink": "/legislative-roster/406/senator-cryan"
+      }
+    ],
+    "cosponsors": [],
+    "documents": [],
+    "committee_votes": [],
+    "floor_votes": [],
+    "committee_roll_calls": [],
+    "floor_roll_calls": [],
+    "bill_type": "S",
+    "num_prime_sponsors": null,
+    "governor_action": null
+  },
+  {
+    "content_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "bill_id": "S5072",
+    "session": 2026,
+    "url": "https://www.njleg.state.nj.us/bill-search/2026/S5072",
+    "synopsis": "Establishes civil cause of action for holders of alcoholic beverage licenses against certain underage persons.",
+    "committee": "",
+    "current_status": null,
+    "fiscal_note": null,
+    "identical_bill": null,
+    "last_session_bill": "A5312",
+    "history": [],
+    "prime_sponsors": [
+      {
+        "Full_Name": "Cryan, Joseph P.",
+        "SponsorDescription": " as Primary Sponsor",
+        "BioLink": "/legislative-roster/406/senator-cryan"
+      }
+    ],
+    "cosponsors": [],
+    "documents": [],
+    "committee_votes": [],
+    "floor_votes": [],
+    "committee_roll_calls": [],
+    "floor_roll_calls": [],
+    "bill_type": "S",
+    "num_prime_sponsors": null,
+    "governor_action": null
+  },
+  {
+    "content_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "bill_id": "S5073",
+    "session": 2026,
+    "url": "https://www.njleg.state.nj.us/bill-search/2026/S5073",
+    "synopsis": "Requires consideration of mitigating circumstances before revoking or suspending alcoholic beverage license.",
+    "committee": "",
+    "current_status": null,
+    "fiscal_note": null,
+    "identical_bill": null,
+    "last_session_bill": "A5311",
+    "history": [],
+    "prime_sponsors": [
+      {
+        "Full_Name": "Cryan, Joseph P.",
+        "SponsorDescription": " as Primary Sponsor",
+        "BioLink": "/legislative-roster/406/senator-cryan"
+      }
+    ],
+    "cosponsors": [],
+    "documents": [],
+    "committee_votes": [],
+    "floor_votes": [],
+    "committee_roll_calls": [],
+    "floor_roll_calls": [],
+    "bill_type": "S",
+    "num_prime_sponsors": null,
+    "governor_action": null
+  },
+  {
+    "content_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "bill_id": "S5074",
+    "session": 2026,
+    "url": "https://www.njleg.state.nj.us/bill-search/2026/S5074",
+    "synopsis": "Concerns health insurance cost exemption from local property tax levy and appropriation caps.",
+    "committee": "",
+    "current_status": null,
+    "fiscal_note": null,
+    "identical_bill": null,
+    "last_session_bill": null,
+    "history": [],
+    "prime_sponsors": [
+      {
+        "Full_Name": "Cryan, Joseph P.",
+        "SponsorDescription": " as Primary Sponsor",
+        "BioLink": "/legislative-roster/406/senator-cryan"
+      },
+      {
+        "Full_Name": "Lagana, Joseph A.",
+        "SponsorDescription": " as Primary Sponsor",
+        "BioLink": "/legislative-roster/411/senator-lagana"
+      }
+    ],
+    "cosponsors": [],
+    "documents": [],
+    "committee_votes": [],
+    "floor_votes": [],
+    "committee_roll_calls": [],
+    "floor_roll_calls": [],
+    "bill_type": "S",
+    "num_prime_sponsors": null,
+    "governor_action": null
+  },
+  {
+    "content_hash": "2a0ef4c497e7162d3b5b7679ac68b184",
+    "bill_id": "S5075",
+    "session": 2026,
+    "url": "https://www.njleg.state.nj.us/bill-search/2026/S5075",
+    "synopsis": "Amends statutes concerning attempted human trafficking and duty to report child abuse.",
+    "committee": "2nd Reading in the Senate",
+    "current_status": "2RS",
+    "fiscal_note": null,
+    "identical_bill": null,
+    "last_session_bill": null,
+    "history": [
+      {
+        "ActionDate": "12/7/2026",
+        "HistoryAction": "Introduced, 1st Reading without Reference, 2nd Reading"
+      }
+    ],
+    "last_action": "Introduced, 1st Reading without Reference, 2nd Reading",
+    "last_action_date": "12/7/2026",
+    "prime_sponsors": [
+      {
+        "Full_Name": "McKnight, Angela V.",
+        "SponsorDescription": " as Primary Sponsor",
+        "BioLink": "/legislative-roster/483/senator-mcknight"
+      }
+    ],
+    "cosponsors": [],
+    "documents": [],
+    "committee_votes": [],
+    "floor_votes": [],
+    "committee_roll_calls": [],
+    "floor_roll_calls": [],
+    "bill_type": "S",
+    "num_prime_sponsors": null,
+    "governor_action": null
+  },
+  {
+    "content_hash": "f10d01f1803ef0321267fc95830a3b40",
+    "bill_id": "S5076",
+    "session": 2026,
+    "url": "https://www.njleg.state.nj.us/bill-search/2026/S5076",
+    "synopsis": "Amends certain cannabis statutes concerning sales, product handling, and employee practices; establishes retailer trade credit compliance system.",
+    "committee": "Judiciary",
+    "current_status": "SJU",
+    "fiscal_note": null,
+    "identical_bill": "A5829",
+    "last_session_bill": null,
+    "history": [
+      {
+        "ActionDate": "12/7/2026",
+        "HistoryAction": "Introduced in the Senate, Referred to Senate Judiciary Committee"
+      }
+    ],
+    "last_action": "Introduced in the Senate, Referred to Senate Judiciary Committee",
+    "last_action_date": "12/7/2026",
+    "prime_sponsors": [
+      {
+        "Full_Name": "Scutari, Nicholas P.",
+        "SponsorDescription": " as Primary Sponsor",
+        "BioLink": "/legislative-roster/237/senator-scutari"
+      }
+    ],
+    "cosponsors": [],
+    "documents": [],
+    "committee_votes": [],
+    "floor_votes": [],
+    "committee_roll_calls": [],
+    "floor_roll_calls": [],
+    "bill_type": "S",
+    "num_prime_sponsors": null,
+    "governor_action": null
+  },
+  {
+    "content_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "bill_id": "S5077",
+    "session": 2026,
+    "url": "https://www.njleg.state.nj.us/bill-search/2026/S5077",
+    "synopsis": "Waives business formation and registration fees for establishment of businesses owned by veterans.",
+    "committee": "",
+    "current_status": null,
+    "fiscal_note": null,
+    "identical_bill": "A941",
+    "last_session_bill": "A1172",
+    "history": [],
+    "prime_sponsors": [
+      {
+        "Full_Name": "Amato, Carmen F., Jr.",
+        "SponsorDescription": " as Primary Sponsor",
+        "BioLink": "/legislative-roster/465/senator-amato"
+      }
+    ],
+    "cosponsors": [],
+    "documents": [],
+    "committee_votes": [],
+    "floor_votes": [],
+    "committee_roll_calls": [],
+    "floor_roll_calls": [],
+    "bill_type": "S",
+    "num_prime_sponsors": null,
+    "governor_action": null
+  },
+  {
+    "content_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "bill_id": "S5078",
+    "session": 2026,
+    "url": "https://www.njleg.state.nj.us/bill-search/2026/S5078",
+    "synopsis": "Establishes the Artificial Intelligence Data Center Impact Study Commission in DCA.",
+    "committee": "",
+    "current_status": null,
+    "fiscal_note": null,
+    "identical_bill": null,
+    "last_session_bill": null,
+    "history": [],
+    "prime_sponsors": [
+      {
+        "Full_Name": "Stack, Brian P.",
+        "SponsorDescription": " as Primary Sponsor",
+        "BioLink": "/legislative-roster/306/senator-stack"
+      }
+    ],
+    "cosponsors": [],
+    "documents": [],
+    "committee_votes": [],
+    "floor_votes": [],
+    "committee_roll_calls": [],
+    "floor_roll_calls": [],
+    "bill_type": "S",
+    "num_prime_sponsors": null,
+    "governor_action": null
+  },
+  {
+    "content_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "bill_id": "S5079",
+    "session": 2026,
+    "url": "https://www.njleg.state.nj.us/bill-search/2026/S5079",
+    "synopsis": "Concerns alcoholic beverage liability insurance and liability for serving alcohol under certain circumstances.",
+    "committee": "",
+    "current_status": null,
+    "fiscal_note": null,
+    "identical_bill": null,
+    "last_session_bill": null,
+    "history": [],
+    "prime_sponsors": [
+      {
+        "Full_Name": "Cryan, Joseph P.",
+        "SponsorDescription": " as Primary Sponsor",
+        "BioLink": "/legislative-roster/406/senator-cryan"
+      }
+    ],
+    "cosponsors": [],
+    "documents": [],
+    "committee_votes": [],
+    "floor_votes": [],
+    "committee_roll_calls": [],
+    "floor_roll_calls": [],
+    "bill_type": "S",
+    "num_prime_sponsors": null,
+    "governor_action": null
+  },
+  {
+    "content_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "bill_id": "S5080",
+    "session": 2026,
+    "url": "https://www.njleg.state.nj.us/bill-search/2026/S5080",
+    "synopsis": "Makes FY2027 supplemental appropriation of $5 million to DHS to support Code Blue severe cold weather response.",
+    "committee": "",
+    "current_status": null,
+    "fiscal_note": null,
+    "identical_bill": null,
+    "last_session_bill": null,
+    "history": [],
+    "prime_sponsors": [
+      {
+        "Full_Name": "Zwicker, Andrew",
+        "SponsorDescription": " as Primary Sponsor",
+        "BioLink": "/legislative-roster/436/senator-zwicker"
       }
     ],
     "cosponsors": [],
