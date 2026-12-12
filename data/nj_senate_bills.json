@@ -407439,5 +407439,41 @@
     "bill_type": "S",
     "num_prime_sponsors": null,
     "governor_action": null
+  },
+  {
+    "content_hash": "87f3c6540d0593b6f3d739ff779ae1a6",
+    "bill_id": "S5095",
+    "session": 2026,
+    "url": "https://www.njleg.state.nj.us/bill-search/2026/S5095",
+    "synopsis": "Directs EDA to disburse grants to farmers affected by April 2026 crop freeze; appropriates $10 million.",
+    "committee": "Budget and Appropriations",
+    "current_status": "SBA",
+    "fiscal_note": null,
+    "identical_bill": "A5940",
+    "last_session_bill": null,
+    "history": [
+      {
+        "ActionDate": "12/10/2026",
+        "HistoryAction": "Introduced in the Senate, Referred to Senate Budget and Appropriations Committee"
+      }
+    ],
+    "last_action": "Introduced in the Senate, Referred to Senate Budget and Appropriations Committee",
+    "last_action_date": "12/10/2026",
+    "prime_sponsors": [
+      {
+        "Full_Name": "Burzichelli, John J.",
+        "SponsorDescription": " as Primary Sponsor",
+        "BioLink": "/legislative-roster/458/senator-burzichelli"
+      }
+    ],
+    "cosponsors": [],
+    "documents": [],
+    "committee_votes": [],
+    "floor_votes": [],
+    "committee_roll_calls": [],
+    "floor_roll_calls": [],
+    "bill_type": "S",
+    "num_prime_sponsors": null,
+    "governor_action": null
   }
 ]
