@@ -160567,13 +160567,13 @@
     "governor_action": null
   },
   {
-    "content_hash": "8c03f23156463a5c90fa048e936a8906",
+    "content_hash": "6bc06bcdfd8f6343e76aabf0c0fe24a4",
     "bill_id": "S2243",
     "session": 2026,
     "url": "https://www.njleg.state.nj.us/bill-search/2026/S2243",
     "synopsis": "Requires each public institution of higher education to develop menstrual plan.*",
-    "committee": "2nd Reading in the Assembly",
-    "current_status": "2RA",
+    "committee": "Passed Assembly",
+    "current_status": "PA",
     "fiscal_note": "This bill has not been certified by OLS for a fiscal note.",
     "identical_bill": "A4723 (1R)",
     "last_session_bill": "S2611 (SCS) A3567",
@@ -160605,10 +160605,18 @@
       {
         "ActionDate": "12/3/2026",
         "HistoryAction": "Reported out of Assembly Committee, 2nd Reading"
+      },
+      {
+        "ActionDate": "12/17/2026",
+        "HistoryAction": "Substituted for A4723 (1R)"
+      },
+      {
+        "ActionDate": "12/17/2026",
+        "HistoryAction": "Passed by the Assembly (71-0-0)"
       }
     ],
-    "last_action": "Reported out of Assembly Committee, 2nd Reading",
-    "last_action_date": "12/3/2026",
+    "last_action": "Passed by the Assembly (71-0-0)",
+    "last_action_date": "12/17/2026",
     "prime_sponsors": [
       {
         "Full_Name": "Ruiz, M. Teresa",
@@ -160727,6 +160735,34 @@
         "Sequence_Number": 18,
         "HouseForVotes": "S",
         "SessionDate": "2026-02-24T00:00:00.000Z"
+      },
+      {
+        "House": "Asm.",
+        "Agenda_Date": "12/17/2026",
+        "Action": "SUB FOR A-4723",
+        "Votes_Yes": 0,
+        "Votes_No": 0,
+        "Not_Voting": 80,
+        "Abstains": 0,
+        "Vote_Type": "Voice Vote Passed",
+        "VoteTypeCode": "V",
+        "Sequence_Number": 415,
+        "HouseForVotes": "A",
+        "SessionDate": "2026-12-17T00:00:00.000Z"
+      },
+      {
+        "House": "Asm.",
+        "Agenda_Date": "12/17/2026",
+        "Action": "3RDG FINAL PASSAGE",
+        "Votes_Yes": 71,
+        "Votes_No": 0,
+        "Not_Voting": 9,
+        "Abstains": 0,
+        "Vote_Type": "Roll Call",
+        "VoteTypeCode": "R",
+        "Sequence_Number": 416,
+        "HouseForVotes": "A",
+        "SessionDate": "2026-12-17T00:00:00.000Z"
       }
     ],
     "committee_roll_calls": [
@@ -338343,13 +338379,13 @@
     "governor_action": null
   },
   {
-    "content_hash": "8e95bcc34ea66b37514459dbce682510",
+    "content_hash": "1e6ca799aaa3e53326570e33c3871af8",
     "bill_id": "S4304",
     "session": 2026,
     "url": "https://www.njleg.state.nj.us/bill-search/2026/S4304",
     "synopsis": "Establishes certain notice requirements and prohibits agreements intended to conceal certain information concerning development of large-scale data centers under MLUL.*",
-    "committee": "2nd Reading in the Assembly",
-    "current_status": "2RA",
+    "committee": "Passed Assembly",
+    "current_status": "PA",
     "fiscal_note": "This bill has not been certified by OLS for a fiscal note.",
     "identical_bill": "A2774/5224 (ACS)",
     "last_session_bill": "A6181",
@@ -338373,10 +338409,18 @@
       {
         "ActionDate": "11/16/2026",
         "HistoryAction": "Reported out of Assembly Comm. with Amendments, 2nd Reading"
+      },
+      {
+        "ActionDate": "12/17/2026",
+        "HistoryAction": "Substituted for A2774/5224 (ACS)"
+      },
+      {
+        "ActionDate": "12/17/2026",
+        "HistoryAction": "Passed by the Assembly (74-2-0)"
       }
     ],
-    "last_action": "Reported out of Assembly Comm. with Amendments, 2nd Reading",
-    "last_action_date": "11/16/2026",
+    "last_action": "Passed by the Assembly (74-2-0)",
+    "last_action_date": "12/17/2026",
     "prime_sponsors": [
       {
         "Full_Name": "Greenstein, Linda R.",
@@ -338493,6 +338537,34 @@
         "Sequence_Number": 357,
         "HouseForVotes": "S",
         "SessionDate": "2026-10-22T00:00:00.000Z"
+      },
+      {
+        "House": "Asm.",
+        "Agenda_Date": "12/17/2026",
+        "Action": "SUB FOR A-2774",
+        "Votes_Yes": 0,
+        "Votes_No": 0,
+        "Not_Voting": 80,
+        "Abstains": 0,
+        "Vote_Type": "Voice Vote Passed",
+        "VoteTypeCode": "V",
+        "Sequence_Number": 437,
+        "HouseForVotes": "A",
+        "SessionDate": "2026-12-17T00:00:00.000Z"
+      },
+      {
+        "House": "Asm.",
+        "Agenda_Date": "12/17/2026",
+        "Action": "3RDG FINAL PASSAGE",
+        "Votes_Yes": 74,
+        "Votes_No": 2,
+        "Not_Voting": 4,
+        "Abstains": 0,
+        "Vote_Type": "Roll Call",
+        "VoteTypeCode": "R",
+        "Sequence_Number": 438,
+        "HouseForVotes": "A",
+        "SessionDate": "2026-12-17T00:00:00.000Z"
       }
     ],
     "committee_roll_calls": [

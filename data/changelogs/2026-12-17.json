@@ -1,0 +1,305 @@
+{
+  "date": "2026-12-17",
+  "additions": [],
+  "deletions": [],
+  "modifications": [
+    {
+      "bill_id": "S2243",
+      "changes": {
+        "content_hash": {
+          "from": "8c03f23156463a5c90fa048e936a8906",
+          "to": "6bc06bcdfd8f6343e76aabf0c0fe24a4"
+        },
+        "committee": {
+          "from": "2nd Reading in the Assembly",
+          "to": "Passed Assembly"
+        },
+        "current_status": {
+          "from": "2RA",
+          "to": "PA"
+        },
+        "history": {
+          "from": [
+            {
+              "ActionDate": "1/13/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Higher Education Committee"
+            },
+            {
+              "ActionDate": "2/12/2026",
+              "HistoryAction": "Reported from Senate Committee with Amendments, 2nd Reading"
+            },
+            {
+              "ActionDate": "2/24/2026",
+              "HistoryAction": "Passed by the Senate (38-0)"
+            },
+            {
+              "ActionDate": "2/24/2026",
+              "HistoryAction": "Received in the Assembly, Referred to Assembly Aging and Human Services Committee"
+            },
+            {
+              "ActionDate": "9/14/2026",
+              "HistoryAction": "Reported out of Assembly Comm. with Amendments, 2nd Reading"
+            },
+            {
+              "ActionDate": "12/3/2026",
+              "HistoryAction": "Recommitted to Assembly Higher Education Committee"
+            },
+            {
+              "ActionDate": "12/3/2026",
+              "HistoryAction": "Reported out of Assembly Committee, 2nd Reading"
+            }
+          ],
+          "to": [
+            {
+              "ActionDate": "1/13/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Higher Education Committee"
+            },
+            {
+              "ActionDate": "2/12/2026",
+              "HistoryAction": "Reported from Senate Committee with Amendments, 2nd Reading"
+            },
+            {
+              "ActionDate": "2/24/2026",
+              "HistoryAction": "Passed by the Senate (38-0)"
+            },
+            {
+              "ActionDate": "2/24/2026",
+              "HistoryAction": "Received in the Assembly, Referred to Assembly Aging and Human Services Committee"
+            },
+            {
+              "ActionDate": "9/14/2026",
+              "HistoryAction": "Reported out of Assembly Comm. with Amendments, 2nd Reading"
+            },
+            {
+              "ActionDate": "12/3/2026",
+              "HistoryAction": "Recommitted to Assembly Higher Education Committee"
+            },
+            {
+              "ActionDate": "12/3/2026",
+              "HistoryAction": "Reported out of Assembly Committee, 2nd Reading"
+            },
+            {
+              "ActionDate": "12/17/2026",
+              "HistoryAction": "Substituted for A4723 (1R)"
+            },
+            {
+              "ActionDate": "12/17/2026",
+              "HistoryAction": "Passed by the Assembly (71-0-0)"
+            }
+          ]
+        },
+        "last_action": {
+          "from": "Reported out of Assembly Committee, 2nd Reading",
+          "to": "Passed by the Assembly (71-0-0)"
+        },
+        "last_action_date": {
+          "from": "12/3/2026",
+          "to": "12/17/2026"
+        },
+        "floor_votes": {
+          "from": [
+            {
+              "House": "Sen. ",
+              "Agenda_Date": "02/24/2026",
+              "Action": "3RDG FINAL PASSAGE",
+              "Votes_Yes": 38,
+              "Votes_No": 0,
+              "Not_Voting": 2,
+              "Abstains": 0,
+              "Vote_Type": "Roll Call",
+              "VoteTypeCode": "R",
+              "Sequence_Number": 18,
+              "HouseForVotes": "S",
+              "SessionDate": "2026-02-24T00:00:00.000Z"
+            }
+          ],
+          "to": [
+            {
+              "House": "Sen. ",
+              "Agenda_Date": "02/24/2026",
+              "Action": "3RDG FINAL PASSAGE",
+              "Votes_Yes": 38,
+              "Votes_No": 0,
+              "Not_Voting": 2,
+              "Abstains": 0,
+              "Vote_Type": "Roll Call",
+              "VoteTypeCode": "R",
+              "Sequence_Number": 18,
+              "HouseForVotes": "S",
+              "SessionDate": "2026-02-24T00:00:00.000Z"
+            },
+            {
+              "House": "Asm.",
+              "Agenda_Date": "12/17/2026",
+              "Action": "SUB FOR A-4723",
+              "Votes_Yes": 0,
+              "Votes_No": 0,
+              "Not_Voting": 80,
+              "Abstains": 0,
+              "Vote_Type": "Voice Vote Passed",
+              "VoteTypeCode": "V",
+              "Sequence_Number": 415,
+              "HouseForVotes": "A",
+              "SessionDate": "2026-12-17T00:00:00.000Z"
+            },
+            {
+              "House": "Asm.",
+              "Agenda_Date": "12/17/2026",
+              "Action": "3RDG FINAL PASSAGE",
+              "Votes_Yes": 71,
+              "Votes_No": 0,
+              "Not_Voting": 9,
+              "Abstains": 0,
+              "Vote_Type": "Roll Call",
+              "VoteTypeCode": "R",
+              "Sequence_Number": 416,
+              "HouseForVotes": "A",
+              "SessionDate": "2026-12-17T00:00:00.000Z"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bill_id": "S4304",
+      "changes": {
+        "content_hash": {
+          "from": "8e95bcc34ea66b37514459dbce682510",
+          "to": "1e6ca799aaa3e53326570e33c3871af8"
+        },
+        "committee": {
+          "from": "2nd Reading in the Assembly",
+          "to": "Passed Assembly"
+        },
+        "current_status": {
+          "from": "2RA",
+          "to": "PA"
+        },
+        "history": {
+          "from": [
+            {
+              "ActionDate": "5/18/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Community and Urban Affairs Committee"
+            },
+            {
+              "ActionDate": "10/1/2026",
+              "HistoryAction": "Reported from Senate Committee, 2nd Reading"
+            },
+            {
+              "ActionDate": "10/22/2026",
+              "HistoryAction": "Passed by the Senate (38-0)"
+            },
+            {
+              "ActionDate": "10/29/2026",
+              "HistoryAction": "Received in the Assembly, Referred to Assembly Science, Innovation and Technology Committee"
+            },
+            {
+              "ActionDate": "11/16/2026",
+              "HistoryAction": "Reported out of Assembly Comm. with Amendments, 2nd Reading"
+            }
+          ],
+          "to": [
+            {
+              "ActionDate": "5/18/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Community and Urban Affairs Committee"
+            },
+            {
+              "ActionDate": "10/1/2026",
+              "HistoryAction": "Reported from Senate Committee, 2nd Reading"
+            },
+            {
+              "ActionDate": "10/22/2026",
+              "HistoryAction": "Passed by the Senate (38-0)"
+            },
+            {
+              "ActionDate": "10/29/2026",
+              "HistoryAction": "Received in the Assembly, Referred to Assembly Science, Innovation and Technology Committee"
+            },
+            {
+              "ActionDate": "11/16/2026",
+              "HistoryAction": "Reported out of Assembly Comm. with Amendments, 2nd Reading"
+            },
+            {
+              "ActionDate": "12/17/2026",
+              "HistoryAction": "Substituted for A2774/5224 (ACS)"
+            },
+            {
+              "ActionDate": "12/17/2026",
+              "HistoryAction": "Passed by the Assembly (74-2-0)"
+            }
+          ]
+        },
+        "last_action": {
+          "from": "Reported out of Assembly Comm. with Amendments, 2nd Reading",
+          "to": "Passed by the Assembly (74-2-0)"
+        },
+        "last_action_date": {
+          "from": "11/16/2026",
+          "to": "12/17/2026"
+        },
+        "floor_votes": {
+          "from": [
+            {
+              "House": "Sen. ",
+              "Agenda_Date": "10/22/2026",
+              "Action": "3RDG FINAL PASSAGE",
+              "Votes_Yes": 38,
+              "Votes_No": 0,
+              "Not_Voting": 2,
+              "Abstains": 0,
+              "Vote_Type": "Roll Call",
+              "VoteTypeCode": "R",
+              "Sequence_Number": 357,
+              "HouseForVotes": "S",
+              "SessionDate": "2026-10-22T00:00:00.000Z"
+            }
+          ],
+          "to": [
+            {
+              "House": "Sen. ",
+              "Agenda_Date": "10/22/2026",
+              "Action": "3RDG FINAL PASSAGE",
+              "Votes_Yes": 38,
+              "Votes_No": 0,
+              "Not_Voting": 2,
+              "Abstains": 0,
+              "Vote_Type": "Roll Call",
+              "VoteTypeCode": "R",
+              "Sequence_Number": 357,
+              "HouseForVotes": "S",
+              "SessionDate": "2026-10-22T00:00:00.000Z"
+            },
+            {
+              "House": "Asm.",
+              "Agenda_Date": "12/17/2026",
+              "Action": "SUB FOR A-2774",
+              "Votes_Yes": 0,
+              "Votes_No": 0,
+              "Not_Voting": 80,
+              "Abstains": 0,
+              "Vote_Type": "Voice Vote Passed",
+              "VoteTypeCode": "V",
+              "Sequence_Number": 437,
+              "HouseForVotes": "A",
+              "SessionDate": "2026-12-17T00:00:00.000Z"
+            },
+            {
+              "House": "Asm.",
+              "Agenda_Date": "12/17/2026",
+              "Action": "3RDG FINAL PASSAGE",
+              "Votes_Yes": 74,
+              "Votes_No": 2,
+              "Not_Voting": 4,
+              "Abstains": 0,
+              "Vote_Type": "Roll Call",
+              "VoteTypeCode": "R",
+              "Sequence_Number": 438,
+              "HouseForVotes": "A",
+              "SessionDate": "2026-12-17T00:00:00.000Z"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
