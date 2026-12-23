@@ -206851,13 +206851,13 @@
     "governor_action": null
   },
   {
-    "content_hash": "0beaaed611036e33a9c5a6ae43fc7202",
+    "content_hash": "4c23790cef5e82c8339b1c7ec7353065",
     "bill_id": "S2782",
     "session": 2026,
     "url": "https://www.njleg.state.nj.us/bill-search/2026/S2782",
     "synopsis": "Clarifies choice of independent contractor status for certain licensed or regulated professionals.",
-    "committee": "Passed both Houses",
-    "current_status": "PBH",
+    "committee": "Bills and Joint Resolutions Signed by the Governor",
+    "current_status": "APP",
     "fiscal_note": "This bill has been certified by OLS for a fiscal note.",
     "identical_bill": "A1511 (2R)",
     "last_session_bill": "S4839",
@@ -206925,10 +206925,14 @@
       {
         "ActionDate": "12/17/2026",
         "HistoryAction": "Passed Senate (Passed Both Houses) (39-0)"
+      },
+      {
+        "ActionDate": "12/22/2026",
+        "HistoryAction": "Approved P.L.2026, c.117."
       }
     ],
-    "last_action": "Passed Senate (Passed Both Houses) (39-0)",
-    "last_action_date": "12/17/2026",
+    "last_action": "Approved P.L.2026, c.117.",
+    "last_action_date": "12/22/2026",
     "prime_sponsors": [
       {
         "Full_Name": "Johnson, Gordon M.",
@@ -207065,6 +207069,13 @@
         "Number_Of_Pages": 22,
         "HTML_Link": "/Bills/2026/S3000/2782_R3.HTM",
         "PDFLink": "/Bills/2026/S3000/2782_R3.PDF"
+      },
+      {
+        "Description": "Fiscal Estimate",
+        "DocumentComment": "12/21/26; 3R",
+        "Number_Of_Pages": 2,
+        "HTML_Link": "/Bills/2026/S3000/2782_E4.HTM",
+        "PDFLink": "/Bills/2026/S3000/2782_E4.PDF"
       }
     ],
     "committee_votes": [
@@ -209112,7 +209123,7 @@
     ],
     "bill_type": "S",
     "num_prime_sponsors": 4,
-    "governor_action": null
+    "governor_action": "APP"
   },
   {
     "content_hash": "d6d15017112682afb2b53c406e8fae6a",
@@ -382908,13 +382919,13 @@
     "governor_action": null
   },
   {
-    "content_hash": "9e4a1ac5ae8e5ad4237065028c722d78",
+    "content_hash": "c5ce4ab01fe08270c0e8fc902c991ca2",
     "bill_id": "S4477",
     "session": 2026,
     "url": "https://www.njleg.state.nj.us/bill-search/2026/S4477",
     "synopsis": "Authorizes creation of pilot program to offer residential mental health treatment services under specified hospital affiliation and clinical support criteria.*",
-    "committee": "Passed both Houses",
-    "current_status": "PBH",
+    "committee": "Bills and Joint Resolutions Signed by the Governor",
+    "current_status": "APP",
     "fiscal_note": "This bill has not been certified by OLS for a fiscal note.",
     "identical_bill": "A4535",
     "last_session_bill": null,
@@ -382962,10 +382973,14 @@
       {
         "ActionDate": "12/17/2026",
         "HistoryAction": "Passed Assembly (Passed Both Houses) (74-0-0)"
+      },
+      {
+        "ActionDate": "12/22/2026",
+        "HistoryAction": "Approved P.L.2026, c.118."
       }
     ],
-    "last_action": "Passed Assembly (Passed Both Houses) (74-0-0)",
-    "last_action_date": "12/17/2026",
+    "last_action": "Approved P.L.2026, c.118.",
+    "last_action_date": "12/22/2026",
     "prime_sponsors": [
       {
         "Full_Name": "Beach, James",

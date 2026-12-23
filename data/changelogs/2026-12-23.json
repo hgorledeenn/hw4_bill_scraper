@@ -1,0 +1,464 @@
+{
+  "date": "2026-12-23",
+  "additions": [],
+  "deletions": [],
+  "modifications": [
+    {
+      "bill_id": "S2782",
+      "changes": {
+        "content_hash": {
+          "from": "0beaaed611036e33a9c5a6ae43fc7202",
+          "to": "4c23790cef5e82c8339b1c7ec7353065"
+        },
+        "committee": {
+          "from": "Passed both Houses",
+          "to": "Bills and Joint Resolutions Signed by the Governor"
+        },
+        "current_status": {
+          "from": "PBH",
+          "to": "APP"
+        },
+        "history": {
+          "from": [
+            {
+              "ActionDate": "1/13/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Labor Committee"
+            },
+            {
+              "ActionDate": "6/1/2026",
+              "HistoryAction": "Transferred to Senate Budget and Appropriations Committee"
+            },
+            {
+              "ActionDate": "6/4/2026",
+              "HistoryAction": "Reported from Senate Committee with Amendments, 2nd Reading"
+            },
+            {
+              "ActionDate": "6/18/2026",
+              "HistoryAction": "Motion To Sa (Schepisi) "
+            },
+            {
+              "ActionDate": "6/18/2026",
+              "HistoryAction": "Motion To Table Sa (24-13) (Ruiz)"
+            },
+            {
+              "ActionDate": "6/18/2026",
+              "HistoryAction": "Passed by the Senate (34-2)"
+            },
+            {
+              "ActionDate": "6/18/2026",
+              "HistoryAction": "Received in the Assembly, Referred to Assembly Regulated Professions Committee"
+            },
+            {
+              "ActionDate": "9/17/2026",
+              "HistoryAction": "Transferred to Assembly Financial Institutions and Insurance Committee"
+            },
+            {
+              "ActionDate": "9/17/2026",
+              "HistoryAction": "Reported out of Asm. Comm. with Amendments, and Referred to Assembly Appropriations Committee"
+            },
+            {
+              "ActionDate": "9/17/2026",
+              "HistoryAction": "Reported out of Assembly Committee, 2nd Reading"
+            },
+            {
+              "ActionDate": "12/3/2026",
+              "HistoryAction": "Recommitted to Assembly Appropriations Committee"
+            },
+            {
+              "ActionDate": "12/14/2026",
+              "HistoryAction": "Reported out of Assembly Comm. with Amendments, 2nd Reading"
+            },
+            {
+              "ActionDate": "12/17/2026",
+              "HistoryAction": "Substituted for A1511 (2R)"
+            },
+            {
+              "ActionDate": "12/17/2026",
+              "HistoryAction": "Passed by the Assembly (76-0-0)"
+            },
+            {
+              "ActionDate": "12/17/2026",
+              "HistoryAction": "Received in the Senate, 2nd Reading on Concurrence"
+            },
+            {
+              "ActionDate": "12/17/2026",
+              "HistoryAction": "Passed Senate (Passed Both Houses) (39-0)"
+            }
+          ],
+          "to": [
+            {
+              "ActionDate": "1/13/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Labor Committee"
+            },
+            {
+              "ActionDate": "6/1/2026",
+              "HistoryAction": "Transferred to Senate Budget and Appropriations Committee"
+            },
+            {
+              "ActionDate": "6/4/2026",
+              "HistoryAction": "Reported from Senate Committee with Amendments, 2nd Reading"
+            },
+            {
+              "ActionDate": "6/18/2026",
+              "HistoryAction": "Motion To Sa (Schepisi) "
+            },
+            {
+              "ActionDate": "6/18/2026",
+              "HistoryAction": "Motion To Table Sa (24-13) (Ruiz)"
+            },
+            {
+              "ActionDate": "6/18/2026",
+              "HistoryAction": "Passed by the Senate (34-2)"
+            },
+            {
+              "ActionDate": "6/18/2026",
+              "HistoryAction": "Received in the Assembly, Referred to Assembly Regulated Professions Committee"
+            },
+            {
+              "ActionDate": "9/17/2026",
+              "HistoryAction": "Transferred to Assembly Financial Institutions and Insurance Committee"
+            },
+            {
+              "ActionDate": "9/17/2026",
+              "HistoryAction": "Reported out of Asm. Comm. with Amendments, and Referred to Assembly Appropriations Committee"
+            },
+            {
+              "ActionDate": "9/17/2026",
+              "HistoryAction": "Reported out of Assembly Committee, 2nd Reading"
+            },
+            {
+              "ActionDate": "12/3/2026",
+              "HistoryAction": "Recommitted to Assembly Appropriations Committee"
+            },
+            {
+              "ActionDate": "12/14/2026",
+              "HistoryAction": "Reported out of Assembly Comm. with Amendments, 2nd Reading"
+            },
+            {
+              "ActionDate": "12/17/2026",
+              "HistoryAction": "Substituted for A1511 (2R)"
+            },
+            {
+              "ActionDate": "12/17/2026",
+              "HistoryAction": "Passed by the Assembly (76-0-0)"
+            },
+            {
+              "ActionDate": "12/17/2026",
+              "HistoryAction": "Received in the Senate, 2nd Reading on Concurrence"
+            },
+            {
+              "ActionDate": "12/17/2026",
+              "HistoryAction": "Passed Senate (Passed Both Houses) (39-0)"
+            },
+            {
+              "ActionDate": "12/22/2026",
+              "HistoryAction": "Approved P.L.2026, c.117."
+            }
+          ]
+        },
+        "last_action": {
+          "from": "Passed Senate (Passed Both Houses) (39-0)",
+          "to": "Approved P.L.2026, c.117."
+        },
+        "last_action_date": {
+          "from": "12/17/2026",
+          "to": "12/22/2026"
+        },
+        "documents": {
+          "from": [
+            {
+              "Description": "Introduced",
+              "DocumentComment": "",
+              "Number_Of_Pages": 3,
+              "HTML_Link": "/Bills/2026/S3000/2782_I1.HTM",
+              "PDFLink": "/Bills/2026/S3000/2782_I1.PDF"
+            },
+            {
+              "Description": "Fiscal Estimate",
+              "DocumentComment": "6/5/26; as introduced",
+              "Number_Of_Pages": 2,
+              "HTML_Link": "/Bills/2026/S3000/2782_E1.HTM",
+              "PDFLink": "/Bills/2026/S3000/2782_E1.PDF"
+            },
+            {
+              "Description": "Statement",
+              "DocumentComment": "SBA 6/4/26",
+              "Number_Of_Pages": 2,
+              "HTML_Link": "/Bills/2026/S3000/2782_S1.HTM",
+              "PDFLink": "/Bills/2026/S3000/2782_S1.PDF"
+            },
+            {
+              "Description": "Fiscal Estimate",
+              "DocumentComment": "6/16/26; 1R",
+              "Number_Of_Pages": 2,
+              "HTML_Link": "/Bills/2026/S3000/2782_E2.HTM",
+              "PDFLink": "/Bills/2026/S3000/2782_E2.PDF"
+            },
+            {
+              "Description": "Reprint",
+              "DocumentComment": "SBA 6/4/26 1R",
+              "Number_Of_Pages": 3,
+              "HTML_Link": "/Bills/2026/S3000/2782_R1.HTM",
+              "PDFLink": "/Bills/2026/S3000/2782_R1.PDF"
+            },
+            {
+              "Description": "Statement",
+              "DocumentComment": "AAP 9/17/26 2R",
+              "Number_Of_Pages": 1,
+              "HTML_Link": "/Bills/2026/S3000/2782_S2.HTM",
+              "PDFLink": "/Bills/2026/S3000/2782_S2.PDF"
+            },
+            {
+              "Description": "Reprint",
+              "DocumentComment": "AFI 9/17/26 2R",
+              "Number_Of_Pages": 3,
+              "HTML_Link": "/Bills/2026/S3000/2782_R2.HTM",
+              "PDFLink": "/Bills/2026/S3000/2782_R2.PDF"
+            },
+            {
+              "Description": "Statement",
+              "DocumentComment": "AFI 9/17/26 1R",
+              "Number_Of_Pages": 2,
+              "HTML_Link": "/Bills/2026/S3000/2782_S3.HTM",
+              "PDFLink": "/Bills/2026/S3000/2782_S3.PDF"
+            },
+            {
+              "Description": "Fiscal Estimate",
+              "DocumentComment": "12/11/26; 2R",
+              "Number_Of_Pages": 2,
+              "HTML_Link": "/Bills/2026/S3000/2782_E3.HTM",
+              "PDFLink": "/Bills/2026/S3000/2782_E3.PDF"
+            },
+            {
+              "Description": "Statement",
+              "DocumentComment": "AAP 12/14/26 2R",
+              "Number_Of_Pages": 2,
+              "HTML_Link": "/Bills/2026/S3000/2782_S4.HTM",
+              "PDFLink": "/Bills/2026/S3000/2782_S4.PDF"
+            },
+            {
+              "Description": "Reprint",
+              "DocumentComment": "AAP 12/14/26 3R",
+              "Number_Of_Pages": 22,
+              "HTML_Link": "/Bills/2026/S3000/2782_R3.HTM",
+              "PDFLink": "/Bills/2026/S3000/2782_R3.PDF"
+            }
+          ],
+          "to": [
+            {
+              "Description": "Introduced",
+              "DocumentComment": "",
+              "Number_Of_Pages": 3,
+              "HTML_Link": "/Bills/2026/S3000/2782_I1.HTM",
+              "PDFLink": "/Bills/2026/S3000/2782_I1.PDF"
+            },
+            {
+              "Description": "Fiscal Estimate",
+              "DocumentComment": "6/5/26; as introduced",
+              "Number_Of_Pages": 2,
+              "HTML_Link": "/Bills/2026/S3000/2782_E1.HTM",
+              "PDFLink": "/Bills/2026/S3000/2782_E1.PDF"
+            },
+            {
+              "Description": "Statement",
+              "DocumentComment": "SBA 6/4/26",
+              "Number_Of_Pages": 2,
+              "HTML_Link": "/Bills/2026/S3000/2782_S1.HTM",
+              "PDFLink": "/Bills/2026/S3000/2782_S1.PDF"
+            },
+            {
+              "Description": "Fiscal Estimate",
+              "DocumentComment": "6/16/26; 1R",
+              "Number_Of_Pages": 2,
+              "HTML_Link": "/Bills/2026/S3000/2782_E2.HTM",
+              "PDFLink": "/Bills/2026/S3000/2782_E2.PDF"
+            },
+            {
+              "Description": "Reprint",
+              "DocumentComment": "SBA 6/4/26 1R",
+              "Number_Of_Pages": 3,
+              "HTML_Link": "/Bills/2026/S3000/2782_R1.HTM",
+              "PDFLink": "/Bills/2026/S3000/2782_R1.PDF"
+            },
+            {
+              "Description": "Statement",
+              "DocumentComment": "AAP 9/17/26 2R",
+              "Number_Of_Pages": 1,
+              "HTML_Link": "/Bills/2026/S3000/2782_S2.HTM",
+              "PDFLink": "/Bills/2026/S3000/2782_S2.PDF"
+            },
+            {
+              "Description": "Reprint",
+              "DocumentComment": "AFI 9/17/26 2R",
+              "Number_Of_Pages": 3,
+              "HTML_Link": "/Bills/2026/S3000/2782_R2.HTM",
+              "PDFLink": "/Bills/2026/S3000/2782_R2.PDF"
+            },
+            {
+              "Description": "Statement",
+              "DocumentComment": "AFI 9/17/26 1R",
+              "Number_Of_Pages": 2,
+              "HTML_Link": "/Bills/2026/S3000/2782_S3.HTM",
+              "PDFLink": "/Bills/2026/S3000/2782_S3.PDF"
+            },
+            {
+              "Description": "Fiscal Estimate",
+              "DocumentComment": "12/11/26; 2R",
+              "Number_Of_Pages": 2,
+              "HTML_Link": "/Bills/2026/S3000/2782_E3.HTM",
+              "PDFLink": "/Bills/2026/S3000/2782_E3.PDF"
+            },
+            {
+              "Description": "Statement",
+              "DocumentComment": "AAP 12/14/26 2R",
+              "Number_Of_Pages": 2,
+              "HTML_Link": "/Bills/2026/S3000/2782_S4.HTM",
+              "PDFLink": "/Bills/2026/S3000/2782_S4.PDF"
+            },
+            {
+              "Description": "Reprint",
+              "DocumentComment": "AAP 12/14/26 3R",
+              "Number_Of_Pages": 22,
+              "HTML_Link": "/Bills/2026/S3000/2782_R3.HTM",
+              "PDFLink": "/Bills/2026/S3000/2782_R3.PDF"
+            },
+            {
+              "Description": "Fiscal Estimate",
+              "DocumentComment": "12/21/26; 3R",
+              "Number_Of_Pages": 2,
+              "HTML_Link": "/Bills/2026/S3000/2782_E4.HTM",
+              "PDFLink": "/Bills/2026/S3000/2782_E4.PDF"
+            }
+          ]
+        },
+        "governor_action": {
+          "from": null,
+          "to": "APP"
+        }
+      }
+    },
+    {
+      "bill_id": "S4477",
+      "changes": {
+        "content_hash": {
+          "from": "9e4a1ac5ae8e5ad4237065028c722d78",
+          "to": "c5ce4ab01fe08270c0e8fc902c991ca2"
+        },
+        "committee": {
+          "from": "Passed both Houses",
+          "to": "Bills and Joint Resolutions Signed by the Governor"
+        },
+        "current_status": {
+          "from": "PBH",
+          "to": "APP"
+        },
+        "history": {
+          "from": [
+            {
+              "ActionDate": "6/18/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Budget and Appropriations Committee"
+            },
+            {
+              "ActionDate": "6/24/2026",
+              "HistoryAction": "Reported from Senate Committee, 2nd Reading"
+            },
+            {
+              "ActionDate": "6/30/2026",
+              "HistoryAction": "Passed by the Senate (40-0)"
+            },
+            {
+              "ActionDate": "6/30/2026",
+              "HistoryAction": "Received in the Assembly without Reference, 2nd Reading"
+            },
+            {
+              "ActionDate": "6/30/2026",
+              "HistoryAction": "Substituted for A4535"
+            },
+            {
+              "ActionDate": "6/30/2026",
+              "HistoryAction": "Passed Assembly (Passed Both Houses) (79-0-0)"
+            },
+            {
+              "ActionDate": "9/28/2026",
+              "HistoryAction": "Conditional Veto, Received in the Senate"
+            },
+            {
+              "ActionDate": "10/22/2026",
+              "HistoryAction": "2nd Reading in the Senate on Concur. w/Governor's Recommend. (38-0)"
+            },
+            {
+              "ActionDate": "12/17/2026",
+              "HistoryAction": "Passed by the Senate (39-0)"
+            },
+            {
+              "ActionDate": "12/17/2026",
+              "HistoryAction": "Received in the Assembly on Concurrence with Gov. Recommend."
+            },
+            {
+              "ActionDate": "12/17/2026",
+              "HistoryAction": "Passed Assembly (Passed Both Houses) (74-0-0)"
+            }
+          ],
+          "to": [
+            {
+              "ActionDate": "6/18/2026",
+              "HistoryAction": "Introduced in the Senate, Referred to Senate Budget and Appropriations Committee"
+            },
+            {
+              "ActionDate": "6/24/2026",
+              "HistoryAction": "Reported from Senate Committee, 2nd Reading"
+            },
+            {
+              "ActionDate": "6/30/2026",
+              "HistoryAction": "Passed by the Senate (40-0)"
+            },
+            {
+              "ActionDate": "6/30/2026",
+              "HistoryAction": "Received in the Assembly without Reference, 2nd Reading"
+            },
+            {
+              "ActionDate": "6/30/2026",
+              "HistoryAction": "Substituted for A4535"
+            },
+            {
+              "ActionDate": "6/30/2026",
+              "HistoryAction": "Passed Assembly (Passed Both Houses) (79-0-0)"
+            },
+            {
+              "ActionDate": "9/28/2026",
+              "HistoryAction": "Conditional Veto, Received in the Senate"
+            },
+            {
+              "ActionDate": "10/22/2026",
+              "HistoryAction": "2nd Reading in the Senate on Concur. w/Governor's Recommend. (38-0)"
+            },
+            {
+              "ActionDate": "12/17/2026",
+              "HistoryAction": "Passed by the Senate (39-0)"
+            },
+            {
+              "ActionDate": "12/17/2026",
+              "HistoryAction": "Received in the Assembly on Concurrence with Gov. Recommend."
+            },
+            {
+              "ActionDate": "12/17/2026",
+              "HistoryAction": "Passed Assembly (Passed Both Houses) (74-0-0)"
+            },
+            {
+              "ActionDate": "12/22/2026",
+              "HistoryAction": "Approved P.L.2026, c.118."
+            }
+          ]
+        },
+        "last_action": {
+          "from": "Passed Assembly (Passed Both Houses) (74-0-0)",
+          "to": "Approved P.L.2026, c.118."
+        },
+        "last_action_date": {
+          "from": "12/17/2026",
+          "to": "12/22/2026"
+        }
+      }
+    }
+  ]
+}
